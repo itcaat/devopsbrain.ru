@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="670" viewBox="0 0 1240 670" role="img" aria-labelledby="title desc">
+  <title id="title">Компоненты платформы ботов</title>
+  <desc id="desc">Общий API платформы управляет задачами и сессиями. Постоянные сервисы используют Deployment, периодические задачи используют CronJob или Job. Для сессий с сохранением состояния платформа использует Agent Substrate.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a70d18"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#187769"/></marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#275d91"/></marker>
+    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#172033"/></marker>
+    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#526073"/></marker>
+  </defs>
+  <rect width="1240" height="670" fill="#f8f6f1"/>
+  <rect width="1240" height="670" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect opacity=".06" x="31" y="33" width="1178" height="178" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
+    <rect x="31" y="28" width="1178" height="178" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
+    <path d="M31 83V40q0 -12 12 -12h1154q12 0 12 12v43Z" fill="#172033"/>
+    <text x="54" y="64.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Bot Platform  /  Management API</text>
+    <rect x="57" y="105" width="549" height="76" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
+    <text x="331.5" y="151.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Scheduler · очередь задач · workflows</text>
+    <rect x="634" y="105" width="549" height="76" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
+    <text x="908.5" y="151.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">LLM gateway · лимиты · аудит</text>
+    <path d="M210 207V275" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+    <path d="M590 207V275" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+    <path d="M1010 207V275" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <rect opacity=".06" x="31" y="286" width="358" height="354" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
+    <rect x="31" y="281" width="358" height="354" rx="12" fill="#fffdfa" stroke="#275d91" stroke-width="2.4"/>
+    <path d="M31 336V293q0 -12 12 -12h334q12 0 12 12v43Z" fill="#275d91"/>
+    <text x="54" y="317.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Постоянные сервисы</text>
+    <rect opacity=".06" x="410" y="286" width="358" height="354" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
+    <rect x="410" y="281" width="358" height="354" rx="12" fill="#fffdfa" stroke="#275d91" stroke-width="2.4"/>
+    <path d="M410 336V293q0 -12 12 -12h334q12 0 12 12v43Z" fill="#275d91"/>
+    <text x="433" y="317.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Фоновые задачи</text>
+    <rect opacity=".06" x="789" y="286" width="420" height="354" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
+    <rect x="789" y="281" width="420" height="354" rx="12" fill="#fffdfa" stroke="#a70d18" stroke-width="2.4"/>
+    <path d="M789 336V293q0 -12 12 -12h396q12 0 12 12v43Z" fill="#a70d18"/>
+    <text x="812" y="317.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Сессии агентов</text>
+    <rect x="55" y="367" width="310" height="95" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
+    <text x="210.0" y="424.82" text-anchor="middle" font-size="30" font-weight="700" fill="#275d91">Deployment</text>
+    <rect x="434" y="367" width="310" height="95" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
+    <text x="589.0" y="424.82" text-anchor="middle" font-size="30" font-weight="700" fill="#275d91">CronJob / Job</text>
+    <rect x="813" y="367" width="372" height="95" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
+    <text x="999.0" y="424.82" text-anchor="middle" font-size="30" font-weight="700" fill="#a70d18">Agent Substrate</text>
+    <text x="210" y="538.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">HTTP API</text>
+    <text x="210" y="579.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Долгие соединения</text>
+    <text x="589" y="538.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Запуск по расписанию</text>
+    <text x="589" y="579.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">или по событию с KEDA</text>
+    <text x="999" y="517.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">Atespaces · ActorTemplates · Actors</text>
+    <text x="999" y="558.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">WorkerPools · sandboxes</text>
+    <text x="999" y="599.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">PostgreSQL · Snapshot Storage</text>
+  </g>
+</svg>
