@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="332" viewBox="0 0 1240 332" role="img" aria-labelledby="title desc">
+  <title id="title">Утро в GitHub, задача shop/api#42</title>
+  <desc id="desc">В 10:00 разработчик упоминает @AgentHub в задаче со ссылкой на упавший тест в GitHub Actions. Агент клонирует репозиторий, воспроизводит ошибку и исправляет код. В 10:02 он показывает пример изменений в той же задаче и спрашивает, можно ли открыть pull request.</desc>
+  <defs>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#a70d18"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="332" fill="#f8f6f1"/>
+  <rect width="1240" height="332" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172033">
+    <!-- The two comments belong to the same issue. -->
+    <g transform="translate(32 28)">
+      <rect y="5" width="336" height="272" rx="12" opacity=".06"/>
+      <rect width="336" height="272" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
+      <path d="M0 60V12Q0 0 12 0H324Q336 0 336 12V60Z"/>
+      <g fill="#fff" font-size="27" font-weight="700">
+        <circle cx="35" cy="30" r="11" fill="none" stroke="#fff" stroke-width="2.5"/>
+        <circle cx="35" cy="30" r="3.6"/>
+        <text x="58" y="39">shop/api#42</text>
+        <text x="313" y="39" text-anchor="end" fill="#cbd7e6" font-size="25">10:00</text>
+      </g>
+      <rect x="22" y="82" width="292" height="58" rx="8" fill="#fff3f1" stroke="#edb9b8" stroke-width="1.6"/>
+      <circle cx="68" cy="111" r="13" fill="#a70d18"/>
+      <path d="M63 106L73 116M73 106L63 116" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/>
+      <text x="93" y="120" font-size="26" font-weight="700" fill="#a70d18">GitHub Actions</text>
+      <g text-anchor="middle" font-size="29">
+        <text x="168" y="191"><tspan fill="#275d91" font-weight="700">@AgentHub</tspan>,</text>
+        <text x="168" y="229">почему упал тест?</text>
+      </g>
+    </g>
+    <g transform="translate(434 28)">
+      <rect y="5" width="352" height="272" rx="12" opacity=".06"/>
+      <rect width="352" height="272" rx="12" fill="#edf4fa" stroke="#275d91" stroke-width="2.4"/>
+      <path d="M0 60V12Q0 0 12 0H340Q352 0 352 12V60Z" fill="#275d91"/>
+      <path d="M102 21L111 30L102 39M115 39H126" stroke="#fff" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="139" y="39" font-size="27" font-weight="700" fill="#fff">AI-агент</text>
+      <g stroke="#b4c9dc" stroke-width="1.6" fill="none">
+        <path d="M23 132H329M23 200H329"/>
+      </g>
+      <g stroke="#275d91" stroke-width="2.7" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M36 91V105M36 105C36 98 51 102 51 91"/>
+        <circle cx="36" cy="87" r="3.6"/><circle cx="51" cy="87" r="3.6"/><circle cx="36" cy="109" r="3.6"/>
+        <path d="M39 154H49M41 154V161L33 175Q32 178 35 178H53Q56 178 55 175L47 161V154M37 168H51"/>
+        <path d="M33 246L35 238L51 222L57 228L41 244ZM47 226L53 232"/>
+      </g>
+      <g font-size="24">
+        <text x="72" y="106">Клонирует shop/api</text>
+        <text x="72" y="174">Воспроизводит сбой</text>
+        <text x="72" y="242">Исправляет код</text>
+      </g>
+    </g>
+    <g transform="translate(852 28)">
+      <rect y="5" width="356" height="272" rx="12" opacity=".06"/>
+      <rect width="356" height="272" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
+      <path d="M0 60V12Q0 0 12 0H344Q356 0 356 12V60Z"/>
+      <path d="M27 19H45Q48 19 48 22V34Q48 37 45 37H36L28 43V37H27Q24 37 24 34V22Q24 19 27 19Z" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+      <text x="60" y="39" font-size="27" font-weight="700" fill="#fff">Ответ в #42</text>
+      <text x="333" y="39" font-size="25" font-weight="700" fill="#cbd7e6" text-anchor="end">10:02</text>
+      <g font-family="Menlo, Monaco, monospace" font-size="23">
+        <path d="M22 133V90Q22 82 30 82H326Q334 82 334 90V133Z" fill="#fce8e6"/>
+        <path d="M22 133H334V176Q334 184 326 184H30Q22 184 22 176Z" fill="#e1f3eb"/>
+        <text x="39" y="116" fill="#a70d18">- if items is None:</text>
+        <text x="39" y="167" fill="#14675c">+ if not items:</text>
+      </g>
+      <text x="178" y="236" text-anchor="middle" font-size="26" font-weight="700">Открыть pull request?</text>
+    </g>
+    <path d="M369 164H427" stroke="#a70d18" stroke-width="4" marker-end="url(#arrow)"/>
+    <path d="M787 164H845" stroke="#a70d18" stroke-width="4" marker-end="url(#arrow)"/>
+  </g>
+</svg>
