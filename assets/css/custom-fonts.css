@@ -59,6 +59,24 @@ body {
   margin: 1em 0;
 }
 
+/* В Archie звёздочка через ::before занимает отдельную строку перед абзацем. */
+.post-content .body ul li {
+  text-indent: 0;
+}
+
+.post-content .body ul > li {
+  list-style: disc outside;
+}
+
+.post-content .body ul > li::before {
+  content: none;
+}
+
+.post-content .body ul > li::marker {
+  content: "*\00a0";
+  font-weight: bold;
+}
+
 .title h1,
 .post-content h1,
 .post-content h2,

@@ -2,7 +2,9 @@
 
 ## Writing and Editing Articles
 
-Apply these rules when drafting, reviewing, restructuring, or editing articles in this repository. The Kafka series is the reference for the intended approach: approachable Russian prose, technical precision, a continuing practical example, and explanations that build on one another.
+Before drafting, reviewing, restructuring, or editing any article in this repository, always read [WRITING_STYLE.md](WRITING_STYLE.md) in the repository root. Apply its guidance alongside the rules below, even for small edits and when the user does not explicitly mention the guide.
+
+The Kafka series illustrates the intended approach with approachable Russian prose, technical precision, a continuing practical example, and explanations that build on one another.
 
 ### Voice and Language
 

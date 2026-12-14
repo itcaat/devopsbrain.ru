@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="508" viewBox="0 0 1200 508" role="img" aria-labelledby="title desc">
-  <title id="title">Один Pod на бота и общий пул Workers</title>
-  <desc id="desc">В обоих случаях работает только первый бот. Слева у каждого бота свой Pod. Справа Actor 1 занимает место на Worker, а для Actor 2 и Actor 3 показаны их сохранённые снимки.</desc>
+  <title id="title">Три сессии на отдельных Pods и в Agent Substrate</title>
+  <desc id="desc">Агент задачи № 43 добавляет в поиск метрику для алерта. Агент задачи № 42 ждёт завершения прогона LT-317, а помощник дежурного ждёт вопроса по инциденту INC-317. Слева у каждой сессии свой Pod. Справа только search-43 занимает место на Worker, а две другие сессии сохранены в снимках.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a70d18"/></marker>
@@ -15,7 +15,7 @@
     <rect opacity=".06" x="32" y="33" width="546" height="448" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
     <rect x="32" y="28" width="546" height="448" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
     <path d="M32 83V40q0 -12 12 -12h522q12 0 12 12v43Z" fill="#172033"/>
-    <text x="55" y="64.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Отдельный Pod для каждого бота</text>
+    <text x="55" y="64.29" text-anchor="start" font-size="27" font-weight="700" fill="white">По одному Pod на сессию</text>
     <rect opacity=".06" x="622" y="33" width="546" height="448" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
     <rect x="622" y="28" width="546" height="448" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
     <path d="M622 83V40q0 -12 12 -12h522q12 0 12 12v43Z" fill="#172033"/>
@@ -23,33 +23,34 @@
     <rect x="58" y="110" width="494" height="99" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="127" y="168.63" text-anchor="middle" font-size="28" font-weight="700" fill="#275d91">Pod 1</text>
     <path d="M195 128v63" fill="none" stroke="#b4c9dc" stroke-width="2" stroke-linejoin="round"/>
-    <text x="225" y="168.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">Бот 1</text>
-    <path d="M357 147l20 12 -20 12Z" fill="#187769"/>
-    <text x="389" y="167.6" text-anchor="start" font-size="25" font-weight="700" fill="#187769">Работает</text>
+    <text x="225" y="168.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">№ 43</text>
+    <path d="M345 147l20 12 -20 12Z" fill="#187769"/>
+    <text x="377" y="152" text-anchor="start" font-size="25" font-weight="700" fill="#187769">Добавляет</text>
+    <text x="377" y="182" text-anchor="start" font-size="25" font-weight="700" fill="#187769">метрику</text>
     <rect x="58" y="231" width="494" height="99" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="127" y="289.63" text-anchor="middle" font-size="28" font-weight="700" fill="#275d91">Pod 2</text>
     <path d="M195 249v63" fill="none" stroke="#b4c9dc" stroke-width="2" stroke-linejoin="round"/>
-    <text x="225" y="289.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">Бот 2</text>
-    <path d="M355 269h7v22h-7Zm13 0h7v22h-7Z" fill="#526073"/>
-    <text x="389" y="288.6" text-anchor="start" font-size="25" font-weight="700" fill="#526073">Ждёт</text>
+    <text x="225" y="289.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">№ 42</text>
+    <path d="M343 269h7v22h-7Zm13 0h7v22h-7Z" fill="#526073"/>
+    <text x="377" y="288.6" text-anchor="start" font-size="25" font-weight="700" fill="#526073">Ждёт тест</text>
     <rect x="58" y="352" width="494" height="99" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="127" y="410.63" text-anchor="middle" font-size="28" font-weight="700" fill="#275d91">Pod 3</text>
     <path d="M195 370v63" fill="none" stroke="#b4c9dc" stroke-width="2" stroke-linejoin="round"/>
-    <text x="225" y="410.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">Бот 3</text>
-    <path d="M355 390h7v22h-7Zm13 0h7v22h-7Z" fill="#526073"/>
-    <text x="389" y="409.6" text-anchor="start" font-size="25" font-weight="700" fill="#526073">Ждёт</text>
+    <text x="225" y="410.63" text-anchor="start" font-size="28" font-weight="700" fill="#172033">INC-317</text>
+    <path d="M343 390h7v22h-7Zm13 0h7v22h-7Z" fill="#526073"/>
+    <text x="377" y="409.6" text-anchor="start" font-size="25" font-weight="700" fill="#526073">Ждёт</text>
     <rect x="648" y="110" width="494" height="99" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="755" y="168.29" text-anchor="middle" font-size="27" font-weight="700" fill="#275d91">Worker Pod</text>
     <rect x="864" y="127" width="254" height="65" rx="8" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <path d="M906 147l20 12 -20 12Z" fill="#187769"/>
-    <text x="1009" y="168.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">Actor 1</text>
+    <text x="1009" y="168.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">search-43</text>
     <rect x="648" y="231" width="494" height="220" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="895" y="279.29" text-anchor="middle" font-size="27" font-weight="700" fill="#a70d18">Snapshot Storage</text>
     <rect x="672" y="303" width="446" height="57" rx="7" fill="#fffdfa" stroke="#debabe" stroke-width="2"/>
-    <g transform="translate(790 331)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
-    <text x="920" y="339.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок Actor 2</text>
+    <g transform="translate(764 331)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
+    <text x="917" y="339.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок search-42</text>
     <rect x="672" y="373" width="446" height="57" rx="7" fill="#fffdfa" stroke="#debabe" stroke-width="2"/>
-    <g transform="translate(790 401)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
-    <text x="920" y="409.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок Actor 3</text>
+    <g transform="translate(750 401)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
+    <text x="917" y="409.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок incident-317</text>
   </g>
 </svg>

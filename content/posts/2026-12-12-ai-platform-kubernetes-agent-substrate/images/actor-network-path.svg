@@ -1,58 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1260" height="660" viewBox="0 0 1260 660" role="img" aria-labelledby="title desc">
-  <title id="title">Как запрос попадает к Actor и как Actor обращается к внешнему API</title>
-  <desc id="desc">Клиент вызывает Actor через atenet-router. Маршрутизатор запрашивает активацию у ate-api-server. Исходящий запрос идёт через atunnel и atenet-egress, который проверяет правила доступа и при необходимости получает учётные данные.</desc>
+  <title id="title">Как search-42 открывает PR через GitHub MCP</title>
+  <desc id="desc">AgentHub передаёт комментарий и ссылку на задачу air/search#42 через atenet-router. При необходимости маршрутизатор запрашивает активацию search-42 у ate-api-server. MCP-клиент агента вызывает инструмент на GitHub MCP через atunnel и atenet-egress. GitHub MCP обращается к API GitHub, чтобы открыть PR № 44.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
-    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a70d18"/></marker>
-    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#187769"/></marker>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#275d91"/></marker>
-    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#172033"/></marker>
-    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#526073"/></marker>
+    <marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+    <marker id="arrow-green" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#187769"/></marker>
+    <marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+    <marker id="arrow-navy" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
   </defs>
   <rect width="1260" height="660" fill="#f8f6f1"/>
   <rect width="1260" height="660" fill="url(#dots)"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <rect x="32" y="46" width="242" height="110" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
-    <text x="153.0" y="94.82" text-anchor="middle" font-size="30" font-weight="700" fill="#172033">Client / API</text>
-    <text x="153.0" y="128.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">HTTP-запрос</text>
+    <text x="153.0" y="94.82" text-anchor="middle" font-size="30" font-weight="700" fill="#172033">AgentHub</text>
+    <text x="153.0" y="128.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">air/search#42</text>
     <rect x="393" y="46" width="350" height="110" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="568.0" y="94.82" text-anchor="middle" font-size="30" font-weight="700" fill="#a70d18">atenet-router</text>
     <text x="568.0" y="128.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Маршрутизация</text>
-    <path d="M275 101H387" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
-    <rect opacity=".06" x="862" y="34" width="364" height="602" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
-    <rect x="862" y="29" width="364" height="602" rx="12" fill="#fffdfa" stroke="#275d91" stroke-width="2.4"/>
-    <path d="M862 84V41q0 -12 12 -12h340q12 0 12 12v43Z" fill="#275d91"/>
-    <text x="885" y="65.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Worker Pod</text>
+    <path d="M282 101H378" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <rect opacity=".06" x="847" y="34" width="379" height="602" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
+    <rect x="847" y="29" width="379" height="602" rx="12" fill="#fffdfa" stroke="#275d91" stroke-width="2.4"/>
+    <path d="M847 84V41q0 -12 12 -12h355q12 0 12 12v43Z" fill="#275d91"/>
+    <text x="870" y="65.29" text-anchor="start" font-size="27" font-weight="700" fill="white">Worker Pod</text>
     <rect x="890" y="111" width="308" height="105" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="1044.0" y="157.32" text-anchor="middle" font-size="30" font-weight="700" fill="#275d91">atunnel</text>
     <text x="1044.0" y="191.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">внутри ateworker</text>
     <rect x="890" y="447" width="308" height="149" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="1044" y="490.94" text-anchor="middle" font-size="26" font-weight="700" fill="#187769">Sandbox</text>
     <rect x="918" y="515" width="252" height="58" rx="10" fill="#fffdfa" stroke="#187769" stroke-width="2.6"/>
-    <text x="1044.0" y="553.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">Actor</text>
-    <path d="M744 101H807V163H884" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <text x="1044.0" y="553.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">search-42</text>
+    <path d="M847 132V152 M847 175V195" stroke="#fffdfa" stroke-width="5"/>
+    <path d="M751 101H792Q802 101 802 111V132Q802 142 812 142H875" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
     <text x="804" y="80.22" text-anchor="middle" font-size="21" font-weight="700" fill="#a70d18">mTLS</text>
-    <path d="M1001 217V439" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
-    <path d="M1087 440V223" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M1001 224V432" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <path d="M1087 439V231" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
     <text x="977" y="333.91" text-anchor="end" font-size="23" font-weight="700" fill="#a70d18">Вход</text>
     <text x="1109" y="333.91" text-anchor="start" font-size="23" font-weight="700" fill="#187769">Выход</text>
     <rect x="393" y="504" width="350" height="110" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="568.0" y="552.82" text-anchor="middle" font-size="30" font-weight="700" fill="#187769">atenet-egress</text>
     <text x="568.0" y="586.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Проверка правил</text>
-    <rect x="32" y="504" width="242" height="110" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
-    <text x="153.0" y="552.13" text-anchor="middle" font-size="28" font-weight="700" fill="#172033">Внешний API</text>
-    <text x="153.0" y="585.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">LLM / Git</text>
-    <path d="M890 184H811V559H749" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
-    <path d="M392 559H280" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <rect x="32" y="464" width="242" height="62" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
+    <text x="153" y="504" text-anchor="middle" font-size="27" font-weight="700" fill="#14675c">GitHub MCP</text>
+    <path d="M153 534V557" fill="none" stroke="#187769" stroke-width="3.6" marker-end="url(#arrow-green)"/>
+    <rect x="32" y="572" width="242" height="59" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
+    <text x="153" y="611" text-anchor="middle" font-size="26" font-weight="700" fill="#172033">API GitHub</text>
+    <path d="M882 185H812Q802 185 802 195V549Q802 559 792 559H758" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
+    <path d="M385 559H344Q334 559 334 549V505Q334 495 324 495H289" fill="none" stroke="#187769" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-green)"/>
     <rect x="32" y="217" width="380" height="92" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="222.0" y="256.63" text-anchor="middle" font-size="28" font-weight="700" fill="#275d91">ate-api-server</text>
     <text x="222.0" y="289.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">ResumeActor</text>
-    <path d="M568 157V263H418" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)" stroke-dasharray="9 8"/>
+    <path d="M568 164V253Q568 263 558 263H427" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)" stroke-dasharray="9 8"/>
     <text x="591" y="233.22" text-anchor="start" font-size="21" font-weight="700" fill="#275d91">При активации</text>
     <rect x="32" y="351" width="380" height="92" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="222.0" y="390.29" text-anchor="middle" font-size="27" font-weight="700" fill="#275d91">Credential provider</text>
     <text x="222.0" y="423.07" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">Учётные данные</text>
-    <path d="M568 503V397H418" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)" stroke-dasharray="9 8"/>
+    <path d="M568 496V407Q568 397 558 397H427" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)" stroke-dasharray="9 8"/>
     <text x="591" y="439.22" text-anchor="start" font-size="21" font-weight="700" fill="#275d91">По правилам</text>
   </g>
 </svg>

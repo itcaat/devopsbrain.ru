@@ -86,6 +86,14 @@ When animation is requested:
 - When drawing SVG text, remember that `y` usually positions the text baseline rather than the visual center. Prefer explicit visual checks after export, and avoid relying on `dominant-baseline` unless the renderer is known to handle it consistently.
 - Export and inspect the final raster image before accepting the asset. Check that text is not drifting up/down, icon-label groups are centered, arrows point to node centers, container boxes fully enclose their text with padding, and all labels remain readable at thumbnail size.
 
+### Arrows and Group Boundaries
+
+- Aim at the center of the receiving edge. Leave visible space at both ends. On a 1200–1360 unit SVG canvas, start the line about 8 units from the source and stop the **visible tip** about 10 units before the target.
+- Keep arrowheads the same size across flows. Use `markerUnits="userSpaceOnUse"` so changing stroke width does not enlarge the arrowhead. For a 16 × 14 triangle with its tip at (16, 7) and `refX="11"`, the tip extends 5 units beyond the path. End the path 15 units before the target for a 10-unit gap.
+- If an arrow leads to a node inside a group, reserve about 40–44 units between the frame and that node. Cross the frame at a right angle through a small opening centered on the line. Leave room for a straight segment, the entire arrowhead and the gap before the node. If the group itself is the destination, stop outside its frame.
+- Keep bends, branch points and labels clear of borders. For short or two-way links, increase the space between nodes or use smaller heads so a visible line remains between them.
+- Check the exported PNG at article width and at a narrow mobile width. Each arrowhead should be visually separate from borders, labels and adjacent arrows. See `content/posts/2026-12-12-ai-platform-kubernetes-agent-substrate/images/agent-pod-mcp.svg` for an example.
+
 ## Avoid
 
 - Busy backgrounds.

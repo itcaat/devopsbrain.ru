@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="486" viewBox="0 0 1240 486" role="img" aria-labelledby="title desc">
-  <title id="title">Жизненный цикл Actor</title>
-  <desc id="desc">Из ActorTemplate создаётся приостановленный Actor. При активации он восстанавливается на Worker, при приостановке создаёт снимок и освобождает место.</desc>
+  <title id="title">Жизненный цикл Actor для задачи air/search#42</title>
+  <desc id="desc">Утром AgentHub создаёт search-42. В 10:15 и в 12:25 он вызывает SuspendActor. В 12:15 событие от стенда, а в 14:00 решение из PR № 44 запускают восстановление через ResumeActor.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
-    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a70d18"/></marker>
-    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#187769"/></marker>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#275d91"/></marker>
-    <marker id="arrow-navy" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#172033"/></marker>
-    <marker id="arrow-gray" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#526073"/></marker>
+    <marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+    <marker id="arrow-green" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#187769"/></marker>
+    <marker id="arrow-blue" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+    <marker id="arrow-navy" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+    <marker id="arrow-gray" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
   </defs>
   <rect width="1240" height="486" fill="#f8f6f1"/>
   <rect width="1240" height="486" fill="url(#dots)"/>
@@ -16,25 +16,25 @@
     <text x="169" y="205.32" text-anchor="middle" font-size="30" font-weight="700" fill="#275d91">ActorTemplate</text>
     <text x="169" y="247.26" text-anchor="middle" font-size="24" font-weight="400" fill="#526073">Golden Snapshot</text>
     <text x="169" y="277.91" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">по умолчанию</text>
-    <path d="M307 232H438" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <path d="M314 232H429" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
     <text x="372" y="211.88" text-anchor="middle" font-size="20" font-weight="700" fill="#a70d18">CreateActor</text>
     <rect x="444" y="155" width="314" height="154" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="601.0" y="225.51" text-anchor="middle" font-size="32" font-weight="700" fill="#a70d18">SUSPENDED</text>
     <text x="601.0" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">Worker не назначен</text>
     <rect x="917" y="155" width="291" height="154" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="1062.5" y="225.51" text-anchor="middle" font-size="32" font-weight="700" fill="#187769">RUNNING</text>
-    <text x="1062.5" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">Actor на Worker</text>
+    <text x="1062.5" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">search-42 на Worker</text>
     <rect x="680" y="28" width="310" height="88" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="835.0" y="65.94" text-anchor="middle" font-size="26" font-weight="700" fill="#275d91">RESUMING</text>
-    <text x="835.0" y="96.88" text-anchor="middle" font-size="20" font-weight="400" fill="#526073">Запуск или восстановление</text>
-    <path d="M601 154V72H674" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+    <text x="835.0" y="96.88" text-anchor="middle" font-size="20" font-weight="400" fill="#526073">10:00 · 12:15 · 14:00</text>
+    <path d="M601 147V82Q601 72 611 72H665" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
     <text x="574" y="53.91" text-anchor="middle" font-size="23" font-weight="700" fill="#275d91">ResumeActor</text>
-    <path d="M991 72H1063V149" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
+    <path d="M998 72H1053Q1063 72 1063 82V140" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
     <rect x="680" y="348" width="310" height="108" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="835.0" y="394.94" text-anchor="middle" font-size="26" font-weight="700" fill="#a70d18">SUSPENDING</text>
-    <text x="835.0" y="427.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">Сохранение снимка</text>
-    <path d="M1063 310V402H996" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <text x="835.0" y="427.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">Снимки в 10:15 и 12:25</text>
+    <path d="M1063 317V392Q1063 402 1053 402H1005" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
     <text x="1112" y="439.57" text-anchor="middle" font-size="22" font-weight="700" fill="#a70d18">SuspendActor</text>
-    <path d="M679 402H601V315" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
+    <path d="M672 402H611Q601 402 601 392V324" fill="none" stroke="#a70d18" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-red)"/>
   </g>
 </svg>
