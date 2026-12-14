@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="508" viewBox="0 0 1200 508" role="img" aria-labelledby="title desc">
   <title id="title">Три сессии на отдельных Pods и в Agent Substrate</title>
-  <desc id="desc">Агент задачи № 43 добавляет в поиск метрику для алерта. Агент задачи № 42 ждёт завершения прогона LT-317, а помощник дежурного ждёт вопроса по инциденту INC-317. Слева у каждой сессии свой Pod. Справа только search-43 занимает место на Worker, а две другие сессии сохранены в снимках.</desc>
+  <desc id="desc">Агент задачи № 43 добавляет метрику для алерта. Агент задачи № 42 ждёт завершения прогона LT-317, а помощник дежурного ждёт вопроса по инциденту INC-317. Слева у каждой сессии свой Pod. Справа только assign-43 занимает место на Worker, а две другие сессии сохранены в снимках.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#a70d18"/></marker>
@@ -43,12 +43,12 @@
     <text x="755" y="168.29" text-anchor="middle" font-size="27" font-weight="700" fill="#275d91">Worker Pod</text>
     <rect x="864" y="127" width="254" height="65" rx="8" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <path d="M906 147l20 12 -20 12Z" fill="#187769"/>
-    <text x="1009" y="168.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">search-43</text>
+    <text x="1009" y="168.63" text-anchor="middle" font-size="28" font-weight="700" fill="#187769">assign-43</text>
     <rect x="648" y="231" width="494" height="220" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="895" y="279.29" text-anchor="middle" font-size="27" font-weight="700" fill="#a70d18">Snapshot Storage</text>
     <rect x="672" y="303" width="446" height="57" rx="7" fill="#fffdfa" stroke="#debabe" stroke-width="2"/>
     <g transform="translate(764 331)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
-    <text x="917" y="339.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок search-42</text>
+    <text x="917" y="339.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок assign-42</text>
     <rect x="672" y="373" width="446" height="57" rx="7" fill="#fffdfa" stroke="#debabe" stroke-width="2"/>
     <g transform="translate(750 401)" stroke="#a70d18" stroke-width="2.8" fill="none" stroke-linejoin="round"><path d="M-9 -16h14l9 9v20h-23Z M5 -16v9h9 M-15 -10v29H8 M-3 0h10 M-3 6h10"/></g>
     <text x="917" y="409.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Снимок incident-317</text>

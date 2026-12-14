@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" role="img" aria-labelledby="title desc">
+  <title id="title">Какому курьеру отдать заказ № 5812</title>
+  <desc id="desc">Схема без привязки к масштабу. От курьера А до ресторана 300 метров по прямой, но путь через мост занимает 25 минут. Курьер Б находится в 1,2 км на том же берегу и приедет за 5 минут.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+    <clipPath id="city"><rect x="28" y="28" width="730" height="420" rx="14"/></clipPath>
+    <marker id="red" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="13" refY="9" orient="auto"><path d="M0 0L18 9L0 18Z" fill="#a70d18"/></marker>
+    <marker id="green" markerUnits="userSpaceOnUse" markerWidth="18" markerHeight="18" refX="13" refY="9" orient="auto"><path d="M0 0L18 9L0 18Z" fill="#187769"/></marker>
+  </defs>
+  <rect width="1200" height="476" fill="#f8f6f1"/>
+  <rect width="1200" height="476" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172033" text-anchor="middle">
+    <g clip-path="url(#city)">
+      <rect x="28" y="28" width="730" height="420" fill="#eceae4"/>
+      <path d="M20 92H800M20 186H800M20 290H800M20 388H800M92 22V208M92 268V458M229 22V208M229 268V458M345 22V208M345 268V458M478 22V208M478 268V458M606 22V208M606 268V458M713 22V208M713 268V458" stroke="#fffdfa" stroke-width="19" fill="none"/>
+      <path d="M22 208H770V268H22" stroke="#9dbed6" stroke-width="2" fill="#d6e8f4"/>
+      <path d="M76 200V276M108 200V276" stroke="#526073" stroke-width="4" stroke-linecap="round"/>
+      <path d="M92 200V276" stroke="#fffdfa" stroke-width="28"/>
+      <text x="159" y="247" font-size="26" font-weight="700">Мост</text>
+      <text x="665" y="247" fill="#275d91" font-size="26">Река</text>
+      <path d="M345 208V268" stroke="#526073" stroke-width="3" stroke-dasharray="6 6"/>
+      <text x="401" y="247" font-size="24" font-weight="700" fill="#526073">300 м</text>
+      <g fill="none" stroke-width="7" stroke-linejoin="round">
+        <path d="M313 290H108Q92 290 92 274V202Q92 186 108 186H314" stroke="#a70d18" marker-end="url(#red)"/>
+        <path d="M681 186H376" stroke="#187769" marker-end="url(#green)"/>
+      </g>
+      <circle cx="345" cy="186" r="16" stroke="#fffdfa" stroke-width="4"/>
+      <rect x="235" y="76" width="220" height="65" rx="10" fill="#172033"/>
+      <path d="M333 140L345 155L357 140Z"/>
+      <text x="345" y="119" font-size="31" fill="#fff" font-weight="700">Ресторан</text>
+      <g fill="#fff" font-size="28" font-weight="700">
+        <circle cx="345" cy="290" r="24" fill="#a70d18"/>
+        <text x="345" y="300">А</text>
+        <circle cx="713" cy="186" r="24" fill="#187769"/>
+        <text x="713" y="196">Б</text>
+      </g>
+      <text x="523" y="155" fill="#14675c" font-weight="700" font-size="26">1,2 км</text>
+      <text x="345" y="359" fill="#a70d18" font-size="28" font-weight="700">Курьер А</text>
+      <text x="665" y="122" fill="#14675c" font-size="28" font-weight="700">Курьер Б</text>
+    </g>
+    <rect x="28" y="28" width="730" height="420" rx="14" fill="none" stroke="#172033" stroke-width="2.5"/>
+    <g transform="translate(786 28)">
+      <rect width="386" height="198" rx="13" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+      <text x="193" y="48" font-size="30" fill="#a70d18" font-weight="700">А · Через мост</text>
+      <text x="193" y="96" font-size="26">300 м по прямой</text>
+      <text x="193" y="161" font-size="46" font-weight="700" fill="#a70d18">25 минут</text>
+    </g>
+    <g transform="translate(786 250)">
+      <rect width="386" height="198" rx="13" fill="#eaf5f1" stroke="#187769" stroke-width="2.5"/>
+      <text x="193" y="48" font-size="30" fill="#14675c" font-weight="700">Б · По набережной</text>
+      <text x="193" y="96" font-size="26">1,2 км по прямой</text>
+      <text x="193" y="161" font-size="46" font-weight="700" fill="#14675c">5 минут</text>
+    </g>
+  </g>
+</svg>

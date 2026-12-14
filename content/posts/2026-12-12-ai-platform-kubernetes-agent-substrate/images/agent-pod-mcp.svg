@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="674" viewBox="0 0 1360 674" role="img" aria-labelledby="title desc">
-  <title id="title">Приложение в Pod air-search-42 и общие сервисы платформы</title>
-  <desc id="desc">AgentHub отправляет задание HTTP-серверу внутри Pod. Agent Runtime обращается к модели через LLM Gateway, запускает локальные копии поиска, сервиса тарифов, PostgreSQL и Redis и вызывает общие серверы GitHub MCP, Grafana MCP, Confluence MCP и Load Testing MCP через MCP-клиенты.</desc>
+  <title id="title">Приложение в Pod food-assign-42 и общие сервисы платформы</title>
+  <desc id="desc">AgentHub отправляет задание HTTP-серверу внутри Pod. Agent Runtime обращается к модели через LLM Gateway, запускает локальные копии сервиса назначения, сервиса маршрутов, PostgreSQL и Redis и вызывает общие серверы GitHub MCP, Grafana MCP, Confluence MCP и Load Testing MCP через MCP-клиенты.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
@@ -25,13 +25,13 @@
     <g transform="translate(0 18)" font-size="26" font-weight="700">
       <rect x="57" y="196" width="252" height="78" rx="9" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
       <text x="183" y="244" fill="#a70d18">HTTP-сервер</text>
-      <text x="464" y="244" font-size="28">Pod air-search-42</text>
+      <text x="464" y="244" font-size="28">Pod food-assign-42</text>
       <rect x="57" y="325" width="561" height="96" rx="10" fill="#172033"/>
       <text x="337.5" y="365" fill="#fff" font-size="31">Agent Runtime</text>
       <text x="337.5" y="399" fill="#e0e6f0" font-weight="400" font-size="23">Передаёт контекст и вызывает инструменты</text>
       <rect x="57" y="476" width="278" height="123" rx="9" fill="#f8f6f1" stroke="#526073" stroke-width="2.3"/>
       <text x="196" y="513">Локально</text>
-      <text x="196" y="550" font-size="23" font-weight="400">Поиск и тарифы</text>
+      <text x="196" y="550" font-size="21" font-weight="400">Назначение и маршруты</text>
       <text x="196" y="581" font-size="23" font-weight="400">PostgreSQL · Redis</text>
       <rect x="367" y="476" width="251" height="123" rx="9" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
       <text x="492.5" y="530" fill="#14675c">MCP-клиенты</text>

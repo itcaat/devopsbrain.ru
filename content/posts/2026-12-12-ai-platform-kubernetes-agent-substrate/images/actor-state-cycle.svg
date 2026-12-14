@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="486" viewBox="0 0 1240 486" role="img" aria-labelledby="title desc">
-  <title id="title">Жизненный цикл Actor для задачи air/search#42</title>
-  <desc id="desc">Утром AgentHub создаёт search-42. В 10:15 и в 12:25 он вызывает SuspendActor. В 12:15 событие от стенда, а в 14:00 решение из PR № 44 запускают восстановление через ResumeActor.</desc>
+  <title id="title">Жизненный цикл Actor для задачи food/assign#42</title>
+  <desc id="desc">Утром AgentHub создаёт assign-42. В 10:15 и в 12:25 он вызывает SuspendActor. В 12:15 событие от стенда, а в 14:00 решение из PR № 44 запускают восстановление через ResumeActor.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
@@ -23,7 +23,7 @@
     <text x="601.0" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">Worker не назначен</text>
     <rect x="917" y="155" width="291" height="154" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="1062.5" y="225.51" text-anchor="middle" font-size="32" font-weight="700" fill="#187769">RUNNING</text>
-    <text x="1062.5" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">search-42 на Worker</text>
+    <text x="1062.5" y="261.6" text-anchor="middle" font-size="25" font-weight="400" fill="#526073">assign-42 на Worker</text>
     <rect x="680" y="28" width="310" height="88" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.6"/>
     <text x="835.0" y="65.94" text-anchor="middle" font-size="26" font-weight="700" fill="#275d91">RESUMING</text>
     <text x="835.0" y="96.88" text-anchor="middle" font-size="20" font-weight="400" fill="#526073">10:00 · 12:15 · 14:00</text>

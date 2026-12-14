@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="574" viewBox="0 0 1200 574" role="img" aria-labelledby="title desc">
   <title id="title">Задача № 42 до, во время и после нагрузочного теста LT-317</title>
-  <desc id="desc">С 10:15 до 12:15 выделенный Pod ждёт отчёта. В Agent Substrate окружение search-42 с индексом тарифов хранится в снимке, а освободившееся место на Worker может занять другой агент. В 12:15 search-42 восстанавливается на подходящем Worker и разбирает рост p99. Длительности показаны условно.</desc>
+  <desc id="desc">С 10:15 до 12:15 выделенный Pod ждёт отчёта. В Agent Substrate окружение assign-42 с графом дорог хранится в снимке, а освободившееся место на Worker может занять другой агент. В 12:15 assign-42 восстанавливается на подходящем Worker и разбирает рост p99. Длительности показаны условно.</desc>
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/>
@@ -37,9 +37,9 @@
         <text x="1033" y="142">Задача № 42</text>
       </g>
       <g font-size="24">
-        <text x="382.5" y="181">Строим индекс</text>
+        <text x="382.5" y="181">Строим граф</text>
         <text x="707" y="181">Ресурсы закреплены за № 42</text>
-        <text x="1033" y="181">Индекс готов</text>
+        <text x="1033" y="181">Граф готов</text>
       </g>
     </g>
     <g>
@@ -57,14 +57,14 @@
         <rect x="925" y="274" width="225" height="110" rx="10" fill="#edf4fa" stroke="#275d91"/>
       </g>
       <g font-size="27" font-weight="700" fill="#275d91">
-        <text x="378" y="320">search-42</text>
+        <text x="378" y="320">assign-42</text>
         <text x="707" y="320" fill="#14675c">Место на Worker</text>
-        <text x="1037.5" y="320">search-42</text>
+        <text x="1037.5" y="320">assign-42</text>
       </g>
       <g font-size="24">
-        <text x="378" y="359">Строим индекс</text>
+        <text x="378" y="359">Строим граф</text>
         <text x="707" y="359">может занять другой агент</text>
-        <text x="1037.5" y="359">Индекс готов</text>
+        <text x="1037.5" y="359">Граф готов</text>
       </g>
       <rect x="545" y="435" width="324" height="80" rx="10" fill="#f1f3f6" stroke="#526073" stroke-width="2.4"/>
       <g transform="translate(582 474) scale(.85)" fill="#fffdfa" stroke="#526073" stroke-width="2.5" stroke-linejoin="round">
@@ -72,7 +72,7 @@
         <path d="M-19 -3L0 6L19 -3V3L0 12L-19 3Z"/>
         <path d="M-19 -9L0 -18L19 -9L0 0Z"/>
       </g>
-      <text x="732" y="469" font-size="24" font-weight="700">Снимок search-42</text>
+      <text x="732" y="469" font-size="24" font-weight="700">Снимок assign-42</text>
       <text x="732" y="498" font-size="22">Файлы и память</text>
       <g stroke-width="3.8" fill="none">
         <path d="M378 392V463Q378 475 390 475H530" stroke="#a70d18" marker-end="url(#save)"/>

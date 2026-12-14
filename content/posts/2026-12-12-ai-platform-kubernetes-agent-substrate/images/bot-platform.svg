@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="670" viewBox="0 0 1240 670" role="img" aria-labelledby="title desc">
-  <title id="title">Как устроена AI-платформа сервиса поиска авиабилетов</title>
-  <desc id="desc">AgentHub работает в Deployment и связывает задачу № 42, прогон LT-317 и PR № 44 с одной сессией. LLM Gateway и MCP-серверы доступны всем командам с учётом их прав. Job проверяет ветку PR, CronJob ежедневно запускает отчёт о пустой выдаче. Agent Substrate сохраняет состояние сессий разработчиков, дежурных и аналитиков.</desc>
+  <title id="title">Как устроена AI-платформа сервиса доставки еды</title>
+  <desc id="desc">AgentHub работает в Deployment и связывает задачу № 42, прогон LT-317 и PR № 44 с одной сессией. LLM Gateway и MCP-серверы доступны всем командам с учётом их прав. Job проверяет ветку PR, CronJob ежедневно запускает отчёт о долгих поездках до ресторанов. Agent Substrate сохраняет состояние сессий разработчиков, дежурных и аналитиков.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
@@ -15,7 +15,7 @@
     <rect opacity=".06" x="31" y="33" width="1178" height="178" rx="13" fill="#172033" stroke="none" stroke-width="0"/>
     <rect x="31" y="28" width="1178" height="178" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.4"/>
     <path d="M31 83V40q0 -12 12 -12h1154q12 0 12 12v43Z" fill="#172033"/>
-    <text x="54" y="64.29" text-anchor="start" font-size="27" font-weight="700" fill="white">AI-платформа сервиса поиска авиабилетов</text>
+    <text x="54" y="64.29" text-anchor="start" font-size="27" font-weight="700" fill="white">AI-платформа сервиса доставки еды</text>
     <rect x="57" y="105" width="549" height="76" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
     <text x="331.5" y="151.6" text-anchor="middle" font-size="25" font-weight="700" fill="#172033">Общие MCP-серверы</text>
     <rect x="634" y="105" width="549" height="76" rx="10" fill="#f1f3f6" stroke="#172033" stroke-width="2.6"/>
@@ -45,7 +45,7 @@
     <text x="210" y="579.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">GitHub, стенд и чат</text>
     <text x="589" y="538.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Проверка ветки PR</text>
     <text x="589" y="579.41" text-anchor="middle" font-size="23" font-weight="400" fill="#526073">Утренний отчёт</text>
-    <text x="999" y="517.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">№ 42 · Поиск и индекс тарифов</text>
+    <text x="999" y="517.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">№ 42 · Выбор курьера</text>
     <text x="999" y="558.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">SRE · INC-317</text>
     <text x="999" y="599.22" text-anchor="middle" font-size="21" font-weight="400" fill="#526073">Аналитика · Данные в памяти</text>
   </g>

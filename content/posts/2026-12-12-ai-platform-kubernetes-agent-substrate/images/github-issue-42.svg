@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="458" viewBox="0 0 1240 458" role="img" aria-labelledby="title desc">
-  <title id="title">От задачи air/search#42 до ревью PR № 44</title>
-  <desc id="desc">Агент десять минут готовит окружение, проверяет все восемь запросов, открывает PR № 44 и запускает LT-317. В 12:15 стенд будит агента. К 12:25 в PR готов разбор роста p99. В 14:00 разработчик выбирает отдельный коммит для оптимизации.</desc>
+  <title id="title">От задачи food/assign#42 до ревью PR № 44</title>
+  <desc id="desc">Агент десять минут готовит окружение, проверяет все восемь заказов, открывает PR № 44 и запускает LT-317. В 12:15 стенд будит агента. К 12:25 в PR готов разбор роста p99. В 14:00 разработчик выбирает отдельный коммит для оптимизации.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/>
@@ -19,15 +19,15 @@
       <g fill="#fff" font-size="27" font-weight="700">
         <circle cx="35" cy="30" r="11" fill="none" stroke="#fff" stroke-width="2.5"/>
         <circle cx="35" cy="30" r="3.6"/>
-        <text x="58" y="39">air/search#42</text>
-        <text x="313" y="39" text-anchor="end" fill="#cbd7e6" font-size="25">10:00</text>
+        <text x="54" y="39" font-size="24">food/assign#42</text>
+        <text x="318" y="39" text-anchor="end" fill="#cbd7e6" font-size="23">10:00</text>
       </g>
       <rect x="22" y="82" width="292" height="58" rx="8" fill="#f8f6f1" stroke="#c9c6c1" stroke-width="1.6"/>
       <path d="M47 98H60L67 105V124H47ZM60 98V105H67M52 111H62M52 117H60" stroke="#526073" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
       <text x="80" y="120" font-size="24" font-weight="700">Инцидент INC-317</text>
       <g text-anchor="middle" font-size="29">
         <text x="168" y="191"><tspan fill="#275d91" font-weight="700">@AgentHub</tspan>,</text>
-        <text x="168" y="229">куда делись билеты?</text>
+        <text x="168" y="229">почему через мост?</text>
       </g>
     </g>
     <g transform="translate(434 28)">
@@ -50,7 +50,7 @@
         <text x="72" y="95">Метрики и логи</text>
         <text x="72" y="148">10 мин на запуск</text>
         <text x="72" y="201">Тест и исправление</text>
-        <text x="72" y="254" fill="#14675c">Проверил 8 запросов</text>
+        <text x="72" y="254" fill="#14675c">Проверил 8 заказов</text>
       </g>
     </g>
     <g transform="translate(852 28)">
@@ -66,9 +66,9 @@
       <g font-family="Menlo, Monaco, monospace" font-size="23">
         <path d="M22 149V119Q22 111 30 111H326Q334 111 334 119V149Z" fill="#fce8e6"/>
         <path d="M22 149H334V179Q334 187 326 187H30Q22 187 22 179Z" fill="#e1f3eb"/>
-        <text x="39" y="101">if not offers:</text>
-        <text x="39" y="138" fill="#a70d18">-<tspan x="94">return []</tspan></text>
-        <text x="39" y="176" fill="#14675c">+<tspan x="94">continue</tspan></text>
+        <text x="39" y="101">min(riders,</text>
+        <text x="39" y="138" fill="#a70d18">-<tspan x="75">key=distance)</tspan></text>
+        <text x="39" y="176" fill="#14675c">+<tspan x="75">key=ride_time)</tspan></text>
       </g>
       <text x="178" y="236" text-anchor="middle" font-size="26" font-weight="700">Ветка fix/issue-42</text>
     </g>

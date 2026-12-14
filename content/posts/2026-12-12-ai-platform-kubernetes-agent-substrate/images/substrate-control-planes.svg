@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="872" viewBox="0 0 1280 872" role="img" aria-labelledby="title desc">
   <title id="title">Kubernetes и Agent Substrate</title>
-  <desc id="desc">Kubernetes размещает Worker Pod на ноде. Планировщик Substrate назначает search-42 и search-43 на один Worker. За запуск агентов в отдельных окружениях отвечает atelet. Объектное хранилище доступно через плагин в Pod atelet.</desc>
+  <desc id="desc">Kubernetes размещает Worker Pod на ноде. Планировщик Substrate назначает assign-42 и assign-43 на один Worker. За запуск агентов в отдельных окружениях отвечает atelet. Объектное хранилище доступно через плагин в Pod atelet.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
     <marker id="arrow-red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto-start-reverse"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
@@ -55,10 +55,10 @@
     <text x="481.0" y="660.6" text-anchor="middle" font-size="25" font-weight="700" fill="#a70d18">ateworker / atunnel</text>
     <rect x="339" y="699" width="136" height="94" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="407.0" y="737.57" text-anchor="middle" font-size="22" font-weight="700" fill="#187769">Sandbox A</text>
-    <text x="407.0" y="769.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">search-42</text>
+    <text x="407.0" y="769.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">assign-42</text>
     <rect x="487" y="699" width="136" height="94" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.6"/>
     <text x="555.0" y="737.57" text-anchor="middle" font-size="22" font-weight="700" fill="#187769">Sandbox B</text>
-    <text x="555.0" y="769.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">search-43</text>
+    <text x="555.0" y="769.57" text-anchor="middle" font-size="22" font-weight="400" fill="#526073">assign-43</text>
     <path d="M277 636H305" fill="none" stroke="#275d91" stroke-width="3.6" stroke-linejoin="round" marker-end="url(#arrow-blue)"/>
     <rect x="697" y="561" width="246" height="253" rx="10" fill="#fff3f1" stroke="#a70d18" stroke-width="2.6"/>
     <text x="820" y="608.98" text-anchor="middle" font-size="29" font-weight="700" fill="#a70d18">atelet Pod</text>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="524" viewBox="0 0 1240 524" role="img" aria-labelledby="title desc">
+  <title id="title">Второй запрос в треде Slack</title>
+  <desc id="desc">AgentHub по треду и пользователю находит analytics/report-42. Маршрутизатор atenet-router запрашивает восстановление приостановленного Actor и передаёт ему просьбу выполнить код в прежнем ядре Jupyter без мобильного трафика.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/>
+    </pattern>
+    <marker id="request" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+    <marker id="resume" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#275d91"/>
+    </marker>
+  </defs>
+  <rect width="1240" height="524" fill="#f8f6f1"/>
+  <rect width="1240" height="524" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#172033" text-anchor="middle">
+    <rect x="30" y="28" width="370" height="140" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+    <text x="215" y="85" font-size="29" font-weight="700">Slack</text>
+    <text x="215" y="130" font-size="25">Только компьютеры</text>
+    <rect x="30" y="278" width="370" height="188" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+    <text x="215" y="327" font-size="33" font-weight="700" fill="#a70d18">AgentHub</text>
+    <text x="215" y="369" font-size="25">Тред и пользователь</text>
+    <rect x="56" y="390" width="318" height="55" rx="8" fill="#fffdfa" stroke="#e5b2b1" stroke-width="2"/>
+    <text x="215" y="427" font-size="28" font-weight="700">analytics/report-42</text>
+    <rect x="488" y="28" width="722" height="468" rx="13" fill="#fffdfa" stroke="#172033" stroke-width="2.6"/>
+    <path d="M488 89V41Q488 28 501 28H1197Q1210 28 1210 41V89Z"/>
+    <text x="849" y="69" font-size="31" font-weight="700" fill="#fff">Agent Substrate</text>
+    <path d="M488 360V384" stroke="#fffdfa" stroke-width="6"/>
+    <rect x="532" y="111" width="648" height="91" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+    <text x="856" y="148" font-size="28" font-weight="700" fill="#275d91">API Substrate</text>
+    <text x="856" y="182" font-size="24">Выбирает Worker и запускает восстановление</text>
+    <rect x="532" y="278" width="307" height="188" rx="11" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+    <text x="685.5" y="335" font-size="32" font-weight="700" fill="#a70d18">atenet-router</text>
+    <text x="685.5" y="384" font-size="25">Ждёт готовности</text>
+    <text x="685.5" y="420" font-size="25">и передаёт запрос</text>
+    <rect x="912" y="278" width="268" height="188" rx="11" fill="#eaf5f1" stroke="#187769" stroke-width="2.5"/>
+    <text x="1046" y="326" font-size="29" font-weight="700" fill="#14675c">Worker Pod</text>
+    <rect x="932" y="349" width="228" height="95" rx="8" fill="#fffdfa" stroke="#74a89e" stroke-width="2"/>
+    <text x="1046" y="386" font-size="23">Агент и ядро</text>
+    <text x="1046" y="423" font-size="28" font-weight="700" fill="#14675c">report-42</text>
+    <g fill="none" stroke="#a70d18" stroke-width="3.8" marker-end="url(#request)">
+      <path d="M215 176V263"/>
+      <path d="M408 372H517"/>
+      <path d="M847 372H897"/>
+    </g>
+    <g font-weight="700" font-size="23" fill="#a70d18">
+      <text x="234" y="230" text-anchor="start">app_mention</text>
+      <text x="447" y="353">HTTP</text>
+    </g>
+    <g fill="none" stroke="#275d91" stroke-width="3.6" marker-end="url(#resume)">
+      <path d="M685.5 270V217"/>
+      <path d="M1046 210V263"/>
+    </g>
+    <g fill="#275d91" font-size="23" font-weight="700">
+      <text x="704" y="248" text-anchor="start">ResumeActor</text>
+      <text x="1026" y="248" text-anchor="end">Из снимка</text>
+    </g>
+  </g>
+</svg>

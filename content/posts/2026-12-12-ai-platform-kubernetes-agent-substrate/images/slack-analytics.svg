@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="756" viewBox="0 0 1200 756" role="img" aria-labelledby="title desc">
+<title id="title">Выполнение первого запроса из Slack</title>
+<desc id="desc">AgentHub ставит задание в очередь. Агент получает данные по MCP, выполняет код в локальном ядре Jupyter и сохраняет файлы и сведения о сессии.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+<marker id="ara70d18" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+<marker id="ar146f63" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#146f63"/></marker>
+<marker id="ar275d91" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+<marker id="ar526073" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
+<marker id="ar172033" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+</defs>
+<rect width="1200" height="756" fill="#f8f6f1"/>
+<rect width="1200" height="756" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="28" y="26" width="292" height="110" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+<text x="174" y="75" font-size="29" text-anchor="middle" fill="#172033" font-weight="700">Slack</text>
+<text x="174" y="111" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">@analyst</text>
+<rect x="429" y="26" width="340" height="110" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="599" y="75" font-size="29" text-anchor="middle" fill="#a70d18" font-weight="700">AgentHub</text>
+<text x="599" y="111" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Проверяет доступ</text>
+<rect x="878" y="26" width="294" height="110" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="1025" y="75" font-size="29" text-anchor="middle" fill="#275d91" font-weight="700">Очередь</text>
+<text x="1025" y="111" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Задания</text>
+<path d="M328 81 H413" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+<path d="M777 81 H862" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<rect x="429" y="214" width="743" height="320" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+<path d="M429 272 v-46 q0 -12 12 -12 h719 q12 0 12 12 v46Z" fill="#172033"/>
+<text x="800.5" y="253" font-size="29" text-anchor="middle" fill="#fff" font-weight="700">Pod с агентом</text>
+<rect x="28" y="310" width="292" height="128" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="174" y="368" font-size="29" text-anchor="middle" fill="#275d91" font-weight="700">Витрина</text>
+<text x="174" y="404" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Данные о визитах</text>
+<rect x="816" y="310" width="321" height="128" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="976.5" y="368" font-size="29" text-anchor="middle" fill="#a70d18" font-weight="700">Агент</text>
+<text x="976.5" y="404" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Клиент Jupyter</text>
+<rect x="460" y="310" width="260" height="128" rx="12" fill="#e8f4ef" stroke="#146f63" stroke-width="2.5"/>
+<text x="590" y="368" font-size="29" text-anchor="middle" fill="#146f63" font-weight="700">Ядро Jupyter</text>
+<text x="590" y="404" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">ipykernel</text>
+<path d="M1025 144 V199" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<path d="M808 374 H736" stroke="#146f63" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar146f63)"/>
+<text x="768" y="355" font-size="23" text-anchor="middle" fill="#146f63" font-weight="700">Код</text>
+<path d="M976 446 V489 H174 V454" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<text x="718" y="478" font-size="24" text-anchor="middle" fill="#275d91" font-weight="700">Запрос данных через MCP</text>
+<rect x="28" y="618" width="535" height="112" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+<text x="295.5" y="668" font-size="28" text-anchor="middle" fill="#172033" font-weight="700">PostgreSQL</text>
+<text x="295.5" y="704" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Пользователь, тред, версии файлов</text>
+<rect x="637" y="618" width="535" height="112" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="904.5" y="668" font-size="28" text-anchor="middle" fill="#275d91" font-weight="700">Объектное хранилище</text>
+<text x="904.5" y="704" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Ноутбук и Parquet</text>
+<path d="M494 542 V603" stroke="#172033" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar172033)"/>
+<path d="M905 542 V603" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+</g>
+</svg>

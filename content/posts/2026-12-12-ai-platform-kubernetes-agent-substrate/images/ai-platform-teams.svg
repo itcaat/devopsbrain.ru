@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1240" height="628" viewBox="0 0 1240 628" role="img" aria-labelledby="title desc">
-  <title id="title">Три команды разбирают случай с пустой выдачей авиабилетов</title>
-  <desc id="desc">В задаче air/search#42 агент проверяет восемь запросов в Сочи, исправляет ошибку и по сигналу стенда разбирает рост p99. После обеда разработчик принимает решение по оптимизации. В задаче air/search#43 агент добавляет счётчик для алерта о потерянных билетах. Дежурные SRE оценивают масштаб инцидента INC-317 по всем направлениям. Аналитики сравнивают конверсию по направлениям. Общая платформа изолирует сессии агентов и сохраняет их состояние.</desc>
+  <title id="title">Три команды разбирают случай с долгой доставкой завтрака</title>
+  <desc id="desc">В задаче food/assign#42 агент проверяет восемь назначений в Прибрежном районе, исправляет ошибку и по сигналу стенда разбирает рост p99. После обеда разработчик принимает решение по оптимизации. В задаче food/assign#43 агент добавляет счётчик для алерта о долгих поездках до ресторанов. Дежурные SRE оценивают масштаб инцидента INC-317 по всему городу. Аналитики сравнивают долю отмен по районам. Общая платформа изолирует сессии агентов и сохраняет их состояние.</desc>
   <defs>
     <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/>
@@ -29,20 +29,20 @@
       <g transform="translate(194 -24)">
         <g transform="translate(-112 0)" fill="none" stroke="#a70d18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -9L-16 0L-6 9M6 -9L16 0L6 9M3 -13L-3 13"/></g>
         <text x="21" y="9" font-size="28" font-weight="700">Разработчики</text>
-        <text y="54" font-size="24" fill="#526073">«Куда делись билеты?»</text>
+        <text y="54" font-size="24" fill="#526073">«Почему через мост?»</text>
       </g>
       <path d="M393 -10V10" stroke="#fffdfa" stroke-width="5"/>
       <path d="M363 0H421" stroke="#a70d18" stroke-width="4" marker-end="url(#request)"/>
       <rect x="436" y="-70" width="369" height="140" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.4"/>
       <text x="620.5" y="-25" font-size="27" fill="#275d91" font-weight="700">Агент для GitHub</text>
-      <text x="620.5" y="13" font-size="24">№ 42 · Поиск и рост p99</text>
+      <text x="620.5" y="13" font-size="24">№ 42 · Выбор курьера</text>
       <text x="620.5" y="44" font-size="24">№ 43 · Метрика для алерта</text>
     </g>
     <g transform="translate(0 342)">
       <g transform="translate(194 -39)">
         <g transform="translate(-108 0)" fill="none" stroke="#a70d18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-16 1H-9L-5 -12L2 12L8 -5L11 1H16"/></g>
         <text x="21" y="9" font-size="28" font-weight="700">Команда SRE</text>
-        <text y="54" font-size="24" fill="#526073">«Какие направления</text>
+        <text y="54" font-size="24" fill="#526073">«Какие районы</text>
         <text y="85" font-size="24" fill="#526073">затронул сбой?»</text>
       </g>
       <path d="M393 -10V10" stroke="#fffdfa" stroke-width="5"/>
@@ -57,14 +57,14 @@
         <g transform="translate(-96 0)" fill="none" stroke="#a70d18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M-14 -12V12H15M-7 5V-2M1 5V-11M9 5V-6"/></g>
         <text x="21" y="9" font-size="28" font-weight="700">Аналитики</text>
         <text y="54" font-size="24" fill="#526073">«Как изменилась</text>
-        <text y="85" font-size="24" fill="#526073">конверсия?»</text>
+        <text y="85" font-size="24" fill="#526073">доля отмен?»</text>
       </g>
       <path d="M393 -10V10" stroke="#fffdfa" stroke-width="5"/>
       <path d="M363 0H421" stroke="#a70d18" stroke-width="4" marker-end="url(#request)"/>
       <rect x="436" y="-70" width="369" height="140" rx="10" fill="#edf4fa" stroke="#275d91" stroke-width="2.4"/>
       <text x="620.5" y="-25" font-size="27" fill="#275d91" font-weight="700">Ассистент на Python</text>
-      <text x="620.5" y="13" font-size="24">Поиски и бронирования</text>
-      <text x="620.5" y="44" font-size="24">по направлениям</text>
+      <text x="620.5" y="13" font-size="24">Заказы и отмены</text>
+      <text x="620.5" y="44" font-size="24">по районам</text>
     </g>
     <!-- All three applications use the same platform services. -->
     <path d="M806 180H828V504H806M806 342H850" fill="none" stroke="#187769" stroke-width="3" stroke-linejoin="round"/>

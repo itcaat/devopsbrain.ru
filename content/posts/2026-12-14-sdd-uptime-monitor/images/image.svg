@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="name">
+<title id="name">SDD — Uptime Monitor</title>
+<defs><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="2.5" fill="#c6ced8"/></pattern></defs>
+<rect width="1200" height="780" fill="#f7f6f1"/><rect width="1200" height="780" fill="url(#grid)"/>
+<g font-family="Helvetica Neue,Arial,sans-serif" fill="#192d45" font-weight="700">
+<text x="78" y="350" font-size="290" letter-spacing="-13">SDD</text>
+<text x="86" y="647" font-size="132" letter-spacing="-6">Uptime Monitor</text></g>
+<rect x="781" y="105" width="320" height="318" rx="60" fill="#fff" stroke="#1b344c" stroke-width="12"/>
+<path d="M732 275H851L897 179L959 355L1010 275H1146" fill="none" stroke="#a12f3e" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#408778"><rect x="94" y="407" width="96" height="28" rx="8"/><rect x="206" y="407" width="96" height="28" rx="8"/><rect x="318" y="407" width="96" height="28" rx="8" fill="#a12f3e"/><rect x="430" y="407" width="96" height="28" rx="8"/><rect x="542" y="407" width="96" height="28" rx="8"/></g>
+</svg>

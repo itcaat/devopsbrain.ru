@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="732" viewBox="0 0 1200 732" role="img" aria-labelledby="title desc">
+<title id="title">Что происходит между двумя сообщениями</title>
+<desc id="desc">Три способа продолжить исследование. Повторить расчёт по файлам, держать ядро в отдельном Pod или восстановить его из снимка памяти.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+<marker id="ara70d18" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+<marker id="ar146f63" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#146f63"/></marker>
+<marker id="ar275d91" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+<marker id="ar526073" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
+<marker id="ar172033" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+</defs>
+<rect width="1200" height="732" fill="#f8f6f1"/>
+<rect width="1200" height="732" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="207" y="53" font-size="29" text-anchor="middle" fill="#172033" font-weight="700">Первый запрос</text>
+<text x="598" y="53" font-size="29" text-anchor="middle" fill="#172033" font-weight="700">Час ожидания</text>
+<text x="993" y="53" font-size="29" text-anchor="middle" fill="#172033" font-weight="700">Без телефонов</text>
+<rect x="24" y="84" width="1152" height="192" rx="12" fill="#fffdfa" stroke="#275d91" stroke-width="2.5"/>
+<text x="50" y="125" font-size="28" text-anchor="start" fill="#275d91" font-weight="700">Общие Pods</text>
+<rect x="48" y="149" width="318" height="101" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="207" y="193.5" font-size="27" text-anchor="middle" fill="#275d91" font-weight="700">Ядро Jupyter</text>
+<text x="207" y="229.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Три проверки</text>
+<rect x="429" y="149" width="342" height="101" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="600" y="193.5" font-size="26" text-anchor="middle" fill="#275d91" font-weight="700">Ноутбук и Parquet</text>
+<text x="600" y="229.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Pod свободен</text>
+<rect x="834" y="149" width="318" height="101" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="993" y="193.5" font-size="27" text-anchor="middle" fill="#275d91" font-weight="700">Новое ядро</text>
+<text x="993" y="229.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Повторяем код</text>
+<path d="M374 200 H413" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<path d="M779 200 H818" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<rect x="24" y="300" width="1152" height="192" rx="12" fill="#fffdfa" stroke="#a70d18" stroke-width="2.5"/>
+<text x="50" y="341" font-size="28" text-anchor="start" fill="#a70d18" font-weight="700">Отдельный Pod</text>
+<rect x="48" y="365" width="318" height="101" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="207" y="409.5" font-size="27" text-anchor="middle" fill="#a70d18" font-weight="700">Ядро Jupyter</text>
+<text x="207" y="445.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Три проверки</text>
+<rect x="429" y="365" width="342" height="101" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="600" y="409.5" font-size="26" text-anchor="middle" fill="#a70d18" font-weight="700">Ядро занимает память</text>
+<text x="600" y="445.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Pod занят</text>
+<rect x="834" y="365" width="318" height="101" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="993" y="409.5" font-size="27" text-anchor="middle" fill="#a70d18" font-weight="700">Прежнее ядро</text>
+<text x="993" y="445.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Следующая ячейка</text>
+<path d="M374 416 H413" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+<path d="M779 416 H818" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+<rect x="24" y="516" width="1152" height="192" rx="12" fill="#fffdfa" stroke="#146f63" stroke-width="2.5"/>
+<text x="50" y="557" font-size="28" text-anchor="start" fill="#146f63" font-weight="700">Agent Substrate</text>
+<rect x="48" y="581" width="318" height="101" rx="12" fill="#e8f4ef" stroke="#146f63" stroke-width="2.5"/>
+<text x="207" y="625.5" font-size="27" text-anchor="middle" fill="#146f63" font-weight="700">Ядро Jupyter</text>
+<text x="207" y="661.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Три проверки</text>
+<rect x="429" y="581" width="342" height="101" rx="12" fill="#e8f4ef" stroke="#146f63" stroke-width="2.5"/>
+<text x="600" y="625.5" font-size="26" text-anchor="middle" fill="#146f63" font-weight="700">Снимок памяти</text>
+<text x="600" y="661.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Место на Worker свободно</text>
+<rect x="834" y="581" width="318" height="101" rx="12" fill="#e8f4ef" stroke="#146f63" stroke-width="2.5"/>
+<text x="993" y="625.5" font-size="27" text-anchor="middle" fill="#146f63" font-weight="700">Из снимка</text>
+<text x="993" y="661.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Следующая ячейка</text>
+<path d="M374 632 H413" stroke="#146f63" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar146f63)"/>
+<path d="M779 632 H818" stroke="#146f63" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar146f63)"/>
+</g>
+</svg>

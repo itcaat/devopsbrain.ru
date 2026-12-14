@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="678" viewBox="0 0 1200 678" role="img" aria-labelledby="title desc">
+<title id="title">Что переживёт перезапуск ядра</title>
+<desc id="desc">Parquet сохраняет строки, ноутбук хранит исходный код и вывод. Перезапуск ядра очищает переменные и определения функций.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+<marker id="ara70d18" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+<marker id="ar146f63" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#146f63"/></marker>
+<marker id="ar275d91" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+<marker id="ar526073" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
+<marker id="ar172033" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+</defs>
+<rect width="1200" height="678" fill="#f8f6f1"/>
+<rect width="1200" height="678" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="26" y="26" width="542" height="444" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+<path d="M26 84 v-46 q0 -12 12 -12 h518 q12 0 12 12 v46Z" fill="#172033"/>
+<text x="297" y="65" font-size="29" text-anchor="middle" fill="#fff" font-weight="700">Файлы</text>
+<rect x="632" y="26" width="542" height="444" rx="12" fill="#fffdfa" stroke="#172033" stroke-width="2.5"/>
+<path d="M632 84 v-46 q0 -12 12 -12 h518 q12 0 12 12 v46Z" fill="#172033"/>
+<text x="903" y="65" font-size="29" text-anchor="middle" fill="#fff" font-weight="700">Память ядра Jupyter</text>
+<rect x="50" y="108" width="494" height="122" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="297" y="163" font-size="29" text-anchor="middle" fill="#275d91" font-weight="700">funnel-demo.parquet</text>
+<text x="297" y="199" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Визиты по месяцам и устройствам</text>
+<rect x="50" y="256" width="494" height="182" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="297" y="341" font-size="29" text-anchor="middle" fill="#275d91" font-weight="700">funnel.ipynb</text>
+<text x="297" y="377" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Код ячеек и вывод</text>
+<rect x="656" y="110" width="494" height="68" rx="9" fill="#e8f4ef" stroke="#146f63" stroke-width="2"/>
+<text x="678" y="153" font-size="26" text-anchor="start" fill="#146f63" font-weight="700">funnel</text>
+<text x="1126" y="153" font-size="24" text-anchor="end" fill="#172033" font-weight="400">Таблица визитов</text>
+<rect x="656" y="196" width="494" height="68" rx="9" fill="#e8f4ef" stroke="#146f63" stroke-width="2"/>
+<text x="678" y="239" font-size="26" text-anchor="start" fill="#146f63" font-weight="700">steps</text>
+<text x="1126" y="239" font-size="24" text-anchor="end" fill="#172033" font-weight="400">Три пары шагов</text>
+<rect x="656" y="282" width="494" height="68" rx="9" fill="#e8f4ef" stroke="#146f63" stroke-width="2"/>
+<text x="678" y="325" font-size="26" text-anchor="start" fill="#146f63" font-weight="700">compare()</text>
+<text x="1126" y="325" font-size="24" text-anchor="end" fill="#172033" font-weight="400">Функция расчёта</text>
+<rect x="656" y="368" width="494" height="68" rx="9" fill="#e8f4ef" stroke="#146f63" stroke-width="2"/>
+<text x="678" y="411" font-size="26" text-anchor="start" fill="#146f63" font-weight="700">all_traffic</text>
+<text x="1126" y="411" font-size="24" text-anchor="end" fill="#172033" font-weight="400">Первый результат</text>
+<rect x="26" y="536" width="542" height="115" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="297" y="587.5" font-size="29" text-anchor="middle" fill="#275d91" font-weight="700">После перезапуска</text>
+<text x="297" y="623.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Код и данные на диске</text>
+<rect x="632" y="536" width="542" height="115" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="903" y="587.5" font-size="29" text-anchor="middle" fill="#a70d18" font-weight="700">После перезапуска</text>
+<text x="903" y="623.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Объекты нужно создать заново</text>
+<path d="M297 478 V521" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<path d="M903 478 V521" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+</g>
+</svg>
