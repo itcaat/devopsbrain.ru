@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="714" viewBox="0 0 1200 714" role="img" aria-labelledby="title desc">
+  <title id="title">Как HTTP-запрос возобновляет работу Actor A</title>
+  <desc id="desc">Маршрутизатор удерживает запрос и вызывает ResumeActor. Планировщик выбирает Worker. После восстановления снимка Worker принимает запрос. При следующей паузе состояние A сохраняется снова.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#ddd9d2"/>
+    </pattern>
+    <marker id="red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#275d91"/>
+    </marker>
+    <marker id="green" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#187769"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="714" fill="#f8f6f1"/>
+  <rect width="1200" height="714" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="34" font-weight="700" fill="#172033">
+    <rect x="348" y="30" width="318" height="110" rx="9" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+    <text x="507" y="76" fill="#275d91">ateapi</text>
+    <text x="507" y="116" font-size="29" font-weight="400">Scheduler</text>
+    <g fill="none" stroke="#275d91" stroke-width="4" stroke-dasharray="11 8" marker-end="url(#blue)">
+      <path d="M507 272V155"/>
+      <path d="M674 85H968Q980 85 980 97V187"/>
+    </g>
+    <g font-size="30" fill="#275d91">
+      <text x="373" y="218">ResumeActor</text>
+      <text x="832" y="63">2 · Assign Worker</text>
+    </g>
+
+    <rect x="36" y="289" width="150" height="92" rx="9" fill="#fffdf9" stroke="#172033" stroke-width="2.5"/>
+    <text x="111" y="347">Client</text>
+    <rect x="348" y="280" width="318" height="110" rx="9" fill="#172033"/>
+    <text x="507" y="326" fill="white">atenet-router</text>
+    <text x="507" y="366" font-weight="400" font-size="29" fill="white">Hold request</text>
+
+    <rect x="796" y="202" width="368" height="284" rx="12" fill="#fffdf9"/>
+    <path d="M796 317V214Q796 202 808 202H1152Q1164 202 1164 214V474Q1164 486 1152 486H808Q796 486 796 474V353" stroke="#172033" stroke-width="2.5" fill="none"/>
+    <text x="980" y="257">WorkerPool</text>
+    <rect x="840" y="292" width="280" height="86" rx="8" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+    <text x="980" y="346" font-size="29" fill="#275d91">Worker 1 · Actor A</text>
+    <rect x="840" y="398" width="280" height="64" rx="8" fill="#f3f5f8" stroke="#8591a2" stroke-width="2.5"/>
+    <text x="980" y="440" font-size="29" fill="#526073">Worker 2 · Idle</text>
+    <g fill="none" stroke="#a70d18" stroke-width="4" marker-end="url(#red)">
+      <path d="M194 335H333"/>
+      <path d="M674 335H825"/>
+    </g>
+    <g fill="#a70d18" font-size="30">
+      <text x="267" y="312">1 · HTTP</text>
+      <text x="733" y="312">3b</text>
+    </g>
+
+    <rect x="36" y="588" width="1128" height="98" rx="10" fill="#eaf5f1" stroke="#187769" stroke-width="2.5"/>
+    <text x="600" y="630" fill="#146c5f">Snapshots</text>
+    <text x="600" y="667" fill="#146c5f" font-size="29" font-weight="400">Local cache or object storage</text>
+    <g fill="none" stroke="#187769" stroke-width="4" marker-end="url(#green)">
+      <path d="M848 580V501"/>
+      <path d="M1112 494V573"/>
+    </g>
+    <g font-size="30" fill="#146c5f">
+      <text x="732" y="548">3a · Restore</text>
+      <text x="980" y="548">4 · Save</text>
+    </g>
+  </g>
+</svg>

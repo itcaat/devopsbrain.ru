@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="660" viewBox="0 0 1200 660" role="img" aria-labelledby="title desc">
+  <title id="title">Два шаблона и три сеанса в одном WorkerPool</title>
+  <desc id="desc">Сервис через API Agent Substrate выбирает шаблон для нового сеанса. В этом примере Worker 1 выполняет два независимых Actor с Claude Code. На Worker 2 работает Actor с Jupyter.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#ddd9d2"/>
+    </pattern>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="660" fill="#f8f6f1"/>
+  <rect width="1200" height="660" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="34" font-weight="700" fill="#172033">
+    <g fill="#fffdf9" stroke="#172033" stroke-width="2.5">
+      <rect x="36" y="28" width="200" height="82" rx="9"/>
+      <rect x="316" y="28" width="332" height="82" rx="9"/>
+      <rect x="728" y="28" width="436" height="82" rx="9" fill="#172033"/>
+    </g>
+    <text x="136" y="81">Web UI</text>
+    <text x="482" y="81">Session service</text>
+    <text x="946" y="81" fill="white">Agent Substrate API</text>
+
+    <g stroke-width="2.5">
+      <rect x="66" y="195" width="628" height="120" rx="9" fill="#edf4fa" stroke="#275d91"/>
+      <rect x="758" y="195" width="376" height="120" rx="9" fill="#eaf5f1" stroke="#187769"/>
+    </g>
+    <g font-size="28">
+      <text x="380" y="241" fill="#275d91">ActorTemplate</text>
+      <text x="946" y="241" fill="#146c5f">ActorTemplate</text>
+    </g>
+    <text x="380" y="287">Claude Code</text>
+    <text x="946" y="287">Jupyter</text>
+
+    <rect x="36" y="382" width="1128" height="250" rx="14" fill="#fffdf9"/>
+    <path d="M202 382H50Q36 382 36 396V618Q36 632 50 632H1150Q1164 632 1164 618V396Q1164 382 1150 382H964M928 382H835M617 382H558M522 382H238" fill="none" stroke="#172033" stroke-width="3"/>
+    <rect x="617" y="355" width="218" height="54" rx="8" fill="#172033"/>
+    <text x="726" y="393" fill="white" font-size="31">WorkerPool</text>
+    <g fill="#f3f5f8" stroke="#8591a2" stroke-width="2.5">
+      <path d="M202 426H76Q66 426 66 436V592Q66 602 76 602H684Q694 602 694 592V436Q694 426 684 426H558M522 426H238"/>
+      <path d="M928 426H768Q758 426 758 436V592Q758 602 768 602H1124Q1134 602 1134 592V436Q1134 426 1124 426H964"/>
+    </g>
+    <g fill="#edf4fa" stroke="#275d91" stroke-width="2.5">
+      <rect x="98" y="470" width="244" height="68" rx="8"/>
+      <rect x="418" y="470" width="244" height="68" rx="8"/>
+      <rect x="824" y="470" width="244" height="68" rx="8" fill="#eaf5f1" stroke="#187769"/>
+    </g>
+    <text x="220" y="516" fill="#275d91">Actor A</text>
+    <text x="540" y="516" fill="#275d91">Actor B</text>
+    <text x="946" y="516" fill="#146c5f">Actor C</text>
+    <text x="380" y="582" font-size="31">Worker 1</text>
+    <text x="946" y="582" font-size="31">Worker 2</text>
+  </g>
+  <g fill="none" stroke="#a70d18" stroke-width="4" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M244 69H301"/>
+    <path d="M656 69H713"/>
+    <path d="M946 118V180"/>
+    <path d="M946 148H390Q380 148 380 158V180"/>
+    <path d="M220 323V455"/>
+    <path d="M540 323V455"/>
+    <path d="M946 323V455"/>
+  </g>
+</svg>
