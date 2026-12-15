@@ -92,7 +92,7 @@ When animation is requested:
 - Keep arrowheads the same size across flows. Use `markerUnits="userSpaceOnUse"` so changing stroke width does not enlarge the arrowhead. For a 16 × 14 triangle with its tip at (16, 7) and `refX="11"`, the tip extends 5 units beyond the path. End the path 15 units before the target for a 10-unit gap.
 - If an arrow leads to a node inside a group, reserve about 40–44 units between the frame and that node. Cross the frame at a right angle through a small opening centered on the line. Leave room for a straight segment, the entire arrowhead and the gap before the node. If the group itself is the destination, stop outside its frame.
 - Keep bends, branch points and labels clear of borders. For short or two-way links, increase the space between nodes or use smaller heads so a visible line remains between them.
-- Check the exported PNG at article width and at a narrow mobile width. Each arrowhead should be visually separate from borders, labels and adjacent arrows. See `content/posts/2026-12-12-ai-platform-kubernetes-agent-substrate/images/agent-pod-mcp.svg` for an example.
+- Check the exported PNG at article width and at a narrow mobile width. Each arrowhead should be visually separate from borders, labels and adjacent arrows. See `images/style-guide/agent-pod-mcp.svg` for an example.
 
 ## Avoid
 

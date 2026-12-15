@@ -1,0 +1,18 @@
+metadata:
+  atespace: lab-ROLE
+  name: ROLE-v1
+workerSelector:
+  matchLabels:
+    workload: company-agents-lab
+containers:
+  - name: agent
+    image: AGENT_IMAGE
+    command: ["python", "-u", "/actor.py"]
+    wakeupProbe:
+      httpGet: {path: /ready, port: 8080}
+resources:
+  limits: {cpuMillicores: 500, memoryBytes: 268435456}
+snapshotConfig:
+  preferredFidelity: SNAPSHOT_FIDELITY_MEMORY
+  goldenSnapshotConfig:
+    mode: GOLDEN_SNAPSHOT_MODE_DISABLED

@@ -1,0 +1,16 @@
+apiVersion: ate.dev/v1
+kind: WorkerPool
+metadata:
+  name: teams
+  namespace: company-agents-lab
+  labels:
+    workload: company-agents-lab
+spec:
+  replicas: 1
+  workerImage: WORKER_IMAGE
+  sandboxClasses:
+    - name: gvisor
+  template:
+    resources:
+      limits: {cpu: "1", memory: 512Mi}
+      requests: {cpu: 100m, memory: 512Mi}
