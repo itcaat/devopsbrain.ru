@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="570" viewBox="0 0 1200 570" role="img" aria-labelledby="title desc">
+<title id="title">Маршрутизация запроса к модели в llm-d</title>
+<desc id="desc">Gateway запрашивает у Endpoint Picker выбор реплики. При одинаковой очереди в этом примере выбран Pod A с подходящими блоками KV-кеша. Запрос передаёт Gateway.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#d9d6cf" opacity=".52"/></pattern>
+<marker id="ara70d18" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#a70d18"/></marker>
+<marker id="ar146f63" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#146f63"/></marker>
+<marker id="ar275d91" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#275d91"/></marker>
+<marker id="ar526073" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#526073"/></marker>
+<marker id="ar172033" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto"><path d="M0 0L16 7L0 14Z" fill="#172033"/></marker>
+</defs>
+<rect width="1200" height="570" fill="#f8f6f1"/>
+<rect width="1200" height="570" fill="url(#grid)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="30" y="65" width="257" height="123" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="158.5" y="120.5" font-size="32" text-anchor="middle" fill="#a70d18" font-weight="700">AgentHub</text>
+<text x="158.5" y="156.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Новый запрос</text>
+<rect x="392" y="65" width="331" height="123" rx="12" fill="#fff3f1" stroke="#a70d18" stroke-width="2.5"/>
+<text x="557.5" y="120.5" font-size="32" text-anchor="middle" fill="#a70d18" font-weight="700">Gateway</text>
+<text x="557.5" y="156.5" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Отправляет запрос</text>
+<path d="M295 126H377" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+<path d="M731 126H852" stroke="#a70d18" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ara70d18)"/>
+<text x="796" y="101" font-size="24" text-anchor="middle" fill="#a70d18" font-weight="700">В Pod A</text>
+<rect x="392" y="372" width="331" height="132" rx="12" fill="#edf3f9" stroke="#275d91" stroke-width="2.5"/>
+<text x="557.5" y="432" font-size="32" text-anchor="middle" fill="#275d91" font-weight="700">llm-d · EPP</text>
+<text x="557.5" y="468" font-size="23" text-anchor="middle" fill="#172033" font-weight="400">Выбирает реплику</text>
+<path d="M448 196V357" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<path d="M664 364V203" stroke="#275d91" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar275d91)"/>
+<text x="426" y="268" font-size="25" text-anchor="end" fill="#275d91" font-weight="700">Запрос</text>
+<text x="426" y="302" font-size="25" text-anchor="end" fill="#275d91" font-weight="700">на выбор</text>
+<text x="687" y="292" font-size="25" text-anchor="start" fill="#275d91" font-weight="700">Pod A</text>
+<rect x="867" y="27" width="303" height="199" rx="12" fill="#e8f4ef" stroke="#146f63" stroke-width="2.5"/>
+<text x="1018" y="83" font-size="32" text-anchor="middle" fill="#146f63" font-weight="700">vLLM · Pod A</text>
+<text x="1018" y="139" font-size="27" text-anchor="middle" fill="#146f63" font-weight="700">Кеш подходит</text>
+<text x="1018" y="184" font-size="25" text-anchor="middle" fill="#172033" font-weight="400">В очереди 1 запрос</text>
+<rect x="867" y="344" width="303" height="199" rx="12" fill="#fffdfa" stroke="#526073" stroke-width="2.5"/>
+<text x="1018" y="400" font-size="32" text-anchor="middle" fill="#526073" font-weight="700">vLLM · Pod B</text>
+<text x="1018" y="456" font-size="27" text-anchor="middle" fill="#526073" font-weight="700">Нет совпадения</text>
+<text x="1018" y="501" font-size="25" text-anchor="middle" fill="#172033" font-weight="400">В очереди 1 запрос</text>
+<text x="207" y="423" font-size="25" text-anchor="middle" fill="#526073" font-weight="700">Данные о кеше</text>
+<text x="207" y="458" font-size="25" text-anchor="middle" fill="#526073" font-weight="700">и очередях</text>
+<path d="M318 438H377" stroke="#526073" stroke-width="4" fill="none" stroke-linejoin="round" marker-end="url(#ar526073)"/>
+</g>
+</svg>
