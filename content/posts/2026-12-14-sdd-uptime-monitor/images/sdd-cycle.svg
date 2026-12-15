@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270">
+<title>Spec Kit workflow</title>
+<defs><pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#dfe4ea"/></pattern>
+<marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#942438"/></marker></defs>
+<rect width="900" height="270" fill="#fafaf8"/><rect width="900" height="270" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif" font-size="24" text-anchor="middle" fill="#1e3348">
+<rect x="24" y="18" width="852" height="172" rx="14" fill="#f1f5fa" stroke="#9eb3c8"/>
+<text x="450" y="57" font-weight="bold">constitution.md</text>
+<g fill="white" stroke="#92a9bd" stroke-width="1.5">
+<rect x="43" y="86" width="164" height="76" rx="10" stroke="#942438"/>
+<rect x="245" y="86" width="152" height="76" rx="10"/>
+<rect x="435" y="86" width="156" height="76" rx="10"/>
+<rect x="629" y="86" width="228" height="76" rx="10" fill="#edf8f1" stroke="#60967d"/></g>
+<text x="125" y="132" fill="#942438">spec.md</text><text x="321" y="132">plan.md</text><text x="513" y="132">tasks.md</text><text x="743" y="132">Code + tests</text>
+<g stroke="#942438" stroke-width="2.5" marker-end="url(#arrow)" fill="none">
+<path d="M208 124H241"/><path d="M398 124H431"/><path d="M592 124H625"/><path d="M743 163V232H573"/><path d="M295 232H125V166"/></g>
+<text x="434" y="239" font-size="22" fill="#942438">Requirements change</text></g></svg>
