@@ -1,13 +1,13 @@
 metadata:
-  atespace: lab-ROLE
-  name: ROLE-v1
+  atespace: lab-code
+  name: python-v1
 workerSelector:
   matchLabels:
     workload: company-agents-lab
 containers:
-  - name: agent
+  - name: session
     image: AGENT_IMAGE
-    command: ["python", "-u", "/actor.py"]
+    command: ["python3", "-u", "/opt/actor.py"]
     wakeupProbe:
       httpGet: {path: /ready, port: 8080}
 resources:

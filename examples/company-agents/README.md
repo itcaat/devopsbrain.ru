@@ -1,34 +1,47 @@
-# Два агента на одном Worker
+# Что сохраняют Git и Agent Substrate
 
-Учебный пример к статье об Agent Substrate. В образ поддержки попадает карточка вымышленного заказа, в образ агента релизов — отчёт CI. Оба используют один Python-сервер. Он хранит историю и случайную метку сеанса в памяти. Клиент запускается на один вопрос и обращается к локальной модели через Chat Completions с поддержкой вызова инструментов.
+Эксперимент сравнивает два окружения на одном Worker. В `work` скрипт создаёт локальный Git-репозиторий, клонирует его, меняет целочисленное деление на обычное и отправляет коммит в ветку `review`. Затем он запускает Python под отладчиком и останавливается в функции `average`. Сеанс `fresh` клонирует ту же ветку из Git bundle. Обмен с внешними Git-сервисами и моделью не требуется.
 
-Нужны Docker, kubectl с плагином kubectl-ate, jq, column, Python 3 и локальная модель. Для установки Substrate нужна среда Go. Подготовьте выделенный kind-kind с gVisor, реестром localhost:5001 и демо counter по [инструкции проверенной версии](https://github.com/agent-substrate/substrate/blob/2ca9b6e22e656fe6e4d0948f2298a6ab49bf42c3/docs/get-started/quickstart.md). Скрипт создания kind пересоздаёт одноимённый кластер. Лаборатория использует локальную учебную идентичность ate-client.
+## Подготовка
 
-Из этого каталога выполните один раз `bash setup.sh`. Он создаст namespace company-agents-lab, пул teams с одной репликой и два atespace, lab-support и lab-release. Эти имена должны быть свободны. Стандартный пул counter нужен только как источник образа Worker.
+Понадобятся Bash, Docker, curl 7.76 или новее, jq, column и kubectl с плагином kubectl-ate. Для установки Substrate также нужен Go. На чистом стенде пройдите [Quickstart проверенной версии](https://github.com/agent-substrate/substrate/blob/2ca9b6e22e656fe6e4d0948f2298a6ab49bf42c3/docs/get-started/quickstart.md) до установки плагина включительно. Скрипт создания kind пересоздаёт одноимённый кластер. Лаборатория рассчитана на отдельный локальный стенд kind-kind с gVisor, реестром localhost:5001 и учебной учётной записью ate-client. Из демо counter берётся адрес образа Worker.
 
-Откройте два терминала и оставьте в них прокси.
+Убедитесь, что имена company-agents-lab и lab-code свободны. Из распакованного каталога выполните один раз следующие команды.
 
 ```bash
-kubectl ate --context kind-kind proxy actor case-42 18439:8080 -a lab-support
+bash setup.sh
+kubectl --context kind-kind get workerpool teams -n company-agents-lab
+```
+
+Дождитесь одной готовой реплики. Оставьте два прокси работать в отдельных терминалах.
+
+```bash
+# Первый терминал
+kubectl ate --context kind-kind proxy actor work 18439:8080 -a lab-code
 ```
 
 ```bash
-kubectl ate --context kind-kind proxy actor build-718 18440:8080 -a lab-release
+# Второй терминал
+kubectl ate --context kind-kind proxy actor fresh 18440:8080 -a lab-code
 ```
 
-В третьем терминале задайте MODEL и MODEL_PORT для своего сервера (проверено с Qwen3.8-27B-oQ4e-mtp в MLX LM). Пройдите цикл последовательно.
+## Проверка
+
+В третьем терминале выполните команды по очереди, один раз каждую.
 
 ```bash
-export MODEL=default_model MODEL_PORT=18438
-python3 ask.py 18439 'Где заказ O-1042?'
-bash status.sh
-kubectl ate --context kind-kind suspend actor case-42 -a lab-support --mode=sync
-bash status.sh
-python3 ask.py 18440 'Почему упала сборка B-718?'
-bash status.sh
-kubectl ate --context kind-kind suspend actor build-718 -a lab-release --mode=sync
-python3 ask.py 18439 'Напомни трек-номер этого заказа.'
-bash status.sh
+# Сверьте коммит в origin и аргументы в pdb.
+bash lab.sh start
+# У work должен появиться снимок MEMORY.
+bash lab.sh pause
+# У fresh будет тот же коммит и свободный ранее Worker.
+bash lab.sh clone
+# Поставьте fresh на паузу и продолжите работу в прежнем pdb.
+bash lab.sh resume
 ```
 
-Сверьте метку поддержки в первом и последнем ответах. Если вызов к модели оборвался, уже разбуженный Actor занимает Worker. Проверьте status.sh и поставьте его на паузу перед обращением к другому. В конце остановите оба прокси (Ctrl+C) и выполните `bash cleanup.sh` для удаления созданных учебных сеансов, шаблонов, пространств и namespace. Реестр и базовый стенд остаются доступны.
+В начале и в конце опыта должны совпасть все пять чисел. Последняя команда также выполняет `return` в отладчике. Файл `review.bundle` содержит Git-ветку, которую клиент передаёт в чистое окружение. Внутри Actor работает `actor.py`, а `status.sh` запрашивает состояние сеансов у API Substrate. Прочерк в столбце SAVED означает, что в статусе нет снимка с завершённой загрузкой.
+
+## Очистка
+
+Остановите оба прокси сочетанием Ctrl+C. Из каталога примера выполните `bash cleanup.sh`. Скрипт удаляет созданные для опыта Actor, шаблон, пространство lab-code и namespace company-agents-lab вместе с пулом. Локальный review.bundle можно удалить вместе с распакованным каталогом.

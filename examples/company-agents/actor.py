@@ -1,59 +1,115 @@
-"""One session per process. Only the role-specific catalog is built into the image."""
-import json
+"""Local-only lab. The two sandboxes use the same fixed set of operations."""
+
+import subprocess
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
-from uuid import uuid4
+from shutil import copyfile
+from tempfile import mkdtemp
 
-catalog = json.loads(Path("/catalog.json").read_text())
-messages = [{"role": "system", "content": catalog["instruction"]}]
-tool = {"type": "function", "function": {
-    "name": catalog["tool"], "description": catalog["description"],
-    "parameters": {"type": "object", "properties": {"id": {"type": "string"}},
-                   "required": ["id"], "additionalProperties": False}}}
-version = 0
-marker = None
+home = Path(mkdtemp())
+repo = home / "repo"
+origin = home / "origin.git"
+debugger = None
+
+
+def git(*args, cwd=repo):
+    return subprocess.check_output(["git", *args], cwd=cwd, text=True,
+                                   stderr=subprocess.STDOUT, timeout=15).strip()
+
+
+def pdb_command(command):
+    if command:
+        debugger.stdin.write(command + "\n")
+        debugger.stdin.flush()
+    output = ""
+    while not output.endswith("(Pdb) "):
+        char = debugger.stdout.read(1)
+        if not char:
+            raise RuntimeError(output)
+        output += char
+    return output.removesuffix("(Pdb) ").strip()
+
+
+def inspect_frame():
+    if debugger is None or debugger.poll() is not None:
+        return "pdb: no active session"
+    return "(Pdb) p values\n" + pdb_command("p values")
+
+
+def prepare():
+    global debugger
+    if not origin.exists():
+        seed = home / "seed"
+        git("init", "-b", "main", str(seed), cwd=home)
+        copyfile("/opt/demo.py", seed / "demo.py")
+        git("add", "demo.py", cwd=seed)
+        git("commit", "-m", "Initial version", cwd=seed)
+        git("clone", "--bare", "--no-local", str(seed), str(origin), cwd=home)
+    if not repo.exists():
+        git("clone", "--no-local", str(origin), str(repo), cwd=home)
+    if git("branch", "--show-current") == "main":
+        git("switch", "-c", "review")
+    source = repo / "demo.py"
+    source.write_text(source.read_text().replace(" // ", " / "))
+    if git("status", "--porcelain"):
+        git("commit", "-am", "Keep fractional part")
+    git("push", "origin", "review")
+    if debugger is None:
+        debugger = subprocess.Popen(
+            ["python3", "-u", "-m", "pdb", "-c", "break 5", "-c", "continue", "demo.py"],
+            cwd=repo, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+            stderr=subprocess.STDOUT, text=True)
+        pdb_command("")
+    return "origin/review: " + git("rev-parse", "--short", "review", cwd=origin) + "\n" + inspect_frame()
+
+
+def clone(bundle):
+    path = home / "review.bundle"
+    path.write_bytes(bundle)
+    if not repo.exists():
+        git("clone", "-q", "-b", "review", str(path), str(repo), cwd=home)
+    return status()
+
+
+def status():
+    return "HEAD: " + git("rev-parse", "--short", "HEAD") + "\n" + inspect_frame()
 
 
 class Handler(BaseHTTPRequestHandler):
-    def reply(self, body, status=200):
-        data = json.dumps(body, ensure_ascii=False).encode()
-        self.send_response(status)
-        self.send_header("Content-Type", "application/json")
-        self.send_header("Content-Length", str(len(data)))
+    def reply(self, body, code=200):
+        if isinstance(body, str):
+            body = body.encode()
+        self.send_response(code)
+        self.send_header("Content-Length", str(len(body)))
         self.end_headers()
-        self.wfile.write(data)
+        self.wfile.write(body)
 
     def do_GET(self):
         if self.path == "/ready":
-            return self.reply({"ready": True})
-        if self.path == "/session":
-            return self.reply({"messages": messages, "tool": tool, "turn": version})
+            return self.reply("ok")
+        if self.path == "/bundle":
+            return self.reply(subprocess.check_output(
+                ["git", "bundle", "create", "-", "review"], cwd=origin))
+        if self.path == "/status":
+            return self.reply(status())
         self.send_error(404)
 
     def do_POST(self):
-        global version, marker
         try:
-            size = int(self.headers.get("Content-Length", 0))
-            if not 0 < size <= 65536:
-                return self.send_error(413)
-            body = json.loads(self.rfile.read(size))
-            if self.path == "/tool":
-                if body["name"] != catalog["tool"]:
-                    return self.reply({"error": "tool unavailable"}, 403)
-                return self.reply(catalog["records"].get(body["id"], {"error": "unknown id"}))
-            if self.path == "/commit":
-                if body["turn"] != version:
-                    return self.reply({"error": "session already changed"}, 409)
-                turn = body["messages"]
-                if not isinstance(turn, list) or not turn or turn[0].get("role") != "user" or turn[-1].get("role") != "assistant":
+            if self.path == "/prepare":
+                return self.reply(prepare())
+            if self.path == "/clone":
+                length = int(self.headers.get("Content-Length", 0))
+                if not 0 < length < 65536:
                     return self.send_error(400)
-                messages.extend(turn)
-                version += 1
-                marker = marker or uuid4().hex[:12]
-                return self.reply({"turn": version, "session": marker})
+                return self.reply(clone(self.rfile.read(length)))
+            if self.path == "/continue" and debugger is not None:
+                return self.reply("(Pdb) return\n" + pdb_command("return"))
             self.send_error(404)
-        except (ValueError, KeyError, TypeError, AttributeError):
-            self.send_error(400)
+        except subprocess.CalledProcessError as error:
+            self.reply(error.output or str(error), 500)
+        except (RuntimeError, OSError, subprocess.SubprocessError) as error:
+            self.reply(str(error), 500)
 
 
 HTTPServer(("0.0.0.0", 8080), Handler).serve_forever()

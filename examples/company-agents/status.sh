@@ -9,6 +9,6 @@ show() {
 }
 {
   printf 'ACTOR\tSTATE\tWORKER POD\tSAVED\n'
-  show lab-support case-42
-  show lab-release build-718
+  show lab-code work
+  show lab-code fresh
 } | column -t -s $'\t'
