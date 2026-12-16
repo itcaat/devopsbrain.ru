@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="550" viewBox="0 0 1200 550" role="img" aria-labelledby="title desc">
+  <title id="title">Как gVisor подгружает нужную страницу памяти</title>
+  <desc id="desc">Условные страницы одного процесса Python до паузы и при восстановлении. В примере для p values нужна четвёртая страница. gVisor загружает её раньше третьей, пятой и шестой.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#ddd9d2"/>
+    </pattern>
+    <marker id="red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+    <rect id="loaded" width="118" height="76" rx="8" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+    <rect id="waiting" width="118" height="76" rx="8" fill="#fffdf9" stroke="#8591a2" stroke-width="2.5" stroke-dasharray="9 7"/>
+    <g id="target">
+      <rect width="118" height="76" rx="8" fill="#eaf5f1" stroke="#187769" stroke-width="3"/>
+      <text x="59" y="48" fill="#146c5f" font-size="29">values</text>
+    </g>
+  </defs>
+  <rect width="1200" height="550" fill="#f8f6f1"/>
+  <rect width="1200" height="550" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="34" font-weight="700" fill="#172033">
+    <rect x="36" y="54" width="1128" height="392" rx="12" fill="#fffdf9" stroke="#172033" stroke-width="2.5"/>
+    <rect x="456" y="24" width="550" height="60" rx="8" fill="#172033"/>
+    <text x="731" y="65" fill="#fff" font-size="32">Python · Virtual memory</text>
+    <g fill="#526073" font-size="29">
+      <text x="391" y="128">Page 1</text>
+      <text x="527" y="128">Page 2</text>
+      <text x="663" y="128">Page 3</text>
+      <text x="799" y="128">Page 4</text>
+      <text x="935" y="128">Page 5</text>
+      <text x="1071" y="128">Page 6</text>
+    </g>
+    <g>
+      <use href="#loaded" x="332" y="148"/>
+      <use href="#loaded" x="468" y="148"/>
+      <use href="#loaded" x="604" y="148"/>
+      <use href="#target" x="740" y="148"/>
+      <use href="#loaded" x="876" y="148"/>
+      <use href="#loaded" x="1012" y="148"/>
+      <use href="#loaded" x="332" y="248"/>
+      <use href="#loaded" x="468" y="248"/>
+      <use href="#waiting" x="604" y="248"/>
+      <path d="M782 324H748Q740 324 740 316V256Q740 248 748 248H850Q858 248 858 256V316Q858 324 850 324H816" fill="none" stroke="#8591a2" stroke-width="2.5" stroke-dasharray="9 7"/>
+      <use href="#waiting" x="876" y="248"/>
+      <use href="#waiting" x="1012" y="248"/>
+      <use href="#loaded" x="332" y="348"/>
+      <use href="#loaded" x="468" y="348"/>
+      <use href="#waiting" x="604" y="348"/>
+      <use href="#target" x="740" y="348"/>
+      <use href="#waiting" x="876" y="348"/>
+      <use href="#waiting" x="1012" y="348"/>
+    </g>
+    <g font-size="31">
+      <text x="179" y="197">Before pause</text>
+      <text x="179" y="297">runsc restore</text>
+      <text x="179" y="397" fill="#a70d18">(Pdb) p values</text>
+    </g>
+    <path d="M799 271V333" stroke="#a70d18" stroke-width="4" marker-end="url(#red)"/>
+    <g font-size="29" font-weight="400">
+      <rect x="104" y="482" width="48" height="36" rx="5" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+      <text x="222" y="510">Loaded</text>
+      <rect x="399" y="482" width="48" height="36" rx="5" fill="#fffdf9" stroke="#8591a2" stroke-width="2.5" stroke-dasharray="9 7"/>
+      <text x="550" y="510">Not loaded</text>
+      <path d="M738 500H800" stroke="#a70d18" stroke-width="4" marker-end="url(#red)"/>
+      <text x="966" y="510">Load on demand</text>
+    </g>
+  </g>
+</svg>

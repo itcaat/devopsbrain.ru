@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="634" viewBox="0 0 1200 634" role="img" aria-labelledby="title desc">
+  <title id="title">Что gVisor сохраняет при остановке work</title>
+  <desc id="desc">При создании снимка gVisor сохраняет состояние ядра песочницы, метаданные страниц и содержимое памяти. На том же Worker после остановки work запускается fresh.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#ddd9d2"/>
+    </pattern>
+    <marker id="red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="634" fill="#f8f6f1"/>
+  <rect width="1200" height="634" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="34" font-weight="700" fill="#172033">
+    <g fill="#fffdf9" stroke="#172033" stroke-width="2.5">
+      <path d="M518 136V68Q518 56 506 56H48Q36 56 36 68V470Q36 482 48 482H506Q518 482 518 470V427M518 389V301M518 263V174"/>
+      <path d="M682 136V68Q682 56 694 56H1152Q1164 56 1164 68V470Q1164 482 1152 482H694Q682 482 682 470V427M682 389V301M682 263V174"/>
+    </g>
+    <g fill="#172033">
+      <rect x="144" y="26" width="266" height="60" rx="8"/>
+      <rect x="745" y="26" width="356" height="60" rx="8"/>
+    </g>
+    <g fill="#fff" font-size="32">
+      <text x="277" y="67">Actor · work</text>
+      <text x="923" y="67">Checkpoint files</text>
+    </g>
+
+    <g fill="#edf4fa" stroke="#275d91" stroke-width="2.5">
+      <rect x="64" y="106" width="410" height="98" rx="8"/>
+      <rect x="64" y="233" width="410" height="98" rx="8"/>
+      <rect x="726" y="106" width="410" height="98" rx="8"/>
+      <rect x="726" y="233" width="410" height="98" rx="8"/>
+    </g>
+    <g fill="#eaf5f1" stroke="#187769" stroke-width="2.5">
+      <rect x="64" y="359" width="410" height="98" rx="8"/>
+      <rect x="726" y="359" width="410" height="98" rx="8"/>
+    </g>
+    <g fill="#275d91">
+      <text x="269" y="148">Sentry</text>
+      <text x="269" y="185" font-size="28" font-weight="400">Threads, open files</text>
+      <text x="269" y="275">Page metadata</text>
+      <text x="269" y="312" font-size="28" font-weight="400">Page locations</text>
+      <text x="931" y="167">checkpoint.img</text>
+      <text x="931" y="294">pages_meta.img</text>
+    </g>
+    <g fill="#146c5f">
+      <text x="269" y="401">Memory pages</text>
+      <text x="269" y="438" font-size="28" font-weight="400">[122, 386, 939, 325, 118]</text>
+      <text x="931" y="420">pages.img</text>
+    </g>
+    <g stroke="#a70d18" stroke-width="4" marker-end="url(#red)">
+      <path d="M482 155H711"/>
+      <path d="M482 282H711"/>
+      <path d="M482 408H711"/>
+    </g>
+
+    <g transform="translate(0 20)">
+      <rect x="36" y="496" width="1128" height="92" rx="10" fill="#fffdf9" stroke="#172033" stroke-width="2.5"/>
+      <text x="156" y="553" font-size="32">Worker Pod</text>
+      <rect x="278" y="512" width="164" height="60" rx="8" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+      <text x="360" y="553" fill="#275d91" font-size="32">work</text>
+      <text x="704" y="553" fill="#a70d18" font-size="32">runsc checkpoint</text>
+      <rect x="966" y="512" width="164" height="60" rx="8" fill="#eaf5f1" stroke="#187769" stroke-width="2.5"/>
+      <text x="1048" y="553" fill="#146c5f" font-size="32">fresh</text>
+      <g stroke="#a70d18" stroke-width="4" marker-end="url(#red)">
+        <path d="M450 542H541"/>
+        <path d="M860 542H951"/>
+      </g>
+    </g>
+  </g>
+</svg>

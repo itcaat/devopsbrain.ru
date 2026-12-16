@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="646" viewBox="0 0 1200 646" role="img" aria-labelledby="title desc">
+  <title id="title">Как Sentry обрабатывает getpid() в двух песочницах одного Worker</title>
+  <desc id="desc">В каждой песочнице Python вызывает getpid() и получает PID 42 от своего экземпляра Sentry. У каждого Sentry своя таблица процессов. Этот вызов не требует обращения к общему ядру Linux на ноде.</desc>
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.25" fill="#ddd9d2"/>
+    </pattern>
+    <marker id="red" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#a70d18"/>
+    </marker>
+    <marker id="blue" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0 0L16 7L0 14Z" fill="#275d91"/>
+    </marker>
+    <g id="sandbox">
+      <rect x="-257" width="514" height="388" rx="10" fill="#f3f5f8" stroke="#8591a2" stroke-width="2.5"/>
+      <rect x="-225" y="64" width="450" height="76" rx="8" fill="#eaf5f1" stroke="#187769" stroke-width="2.5"/>
+      <text y="114" fill="#146c5f">Python</text>
+      <path d="M-59 149V237" stroke="#a70d18" stroke-width="4" marker-end="url(#red)"/>
+      <path d="M59 243V155" stroke="#275d91" stroke-width="4" marker-end="url(#blue)"/>
+      <text x="-151" y="207" font-size="32" fill="#a70d18">getpid()</text>
+      <text x="146" y="207" font-size="32" fill="#275d91">PID 42</text>
+      <rect x="-225" y="252" width="450" height="108" rx="8" fill="#edf4fa" stroke="#275d91" stroke-width="2.5"/>
+      <text y="297" fill="#275d91">Sentry</text>
+      <text y="338" font-size="30" font-weight="400" fill="#275d91">PID table · 42 → python</text>
+    </g>
+  </defs>
+  <rect width="1200" height="646" fill="#f8f6f1"/>
+  <rect width="1200" height="646" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" font-size="34" font-weight="700" fill="#172033">
+    <rect x="36" y="56" width="1128" height="464" rx="14" fill="#fffdf9" stroke="#172033" stroke-width="3"/>
+    <rect x="464" y="26" width="272" height="60" rx="8" fill="#172033"/>
+    <text x="600" y="67" font-size="32" fill="white">Worker Pod</text>
+    <use href="#sandbox" x="326" y="104"/>
+    <use href="#sandbox" x="874" y="104"/>
+    <text x="326" y="148" font-size="32">Actor A</text>
+    <text x="874" y="148" font-size="32">Actor B</text>
+    <rect x="36" y="546" width="1128" height="74" rx="9" fill="#172033"/>
+    <text x="600" y="595" fill="white">Host Linux kernel</text>
+  </g>
+</svg>
