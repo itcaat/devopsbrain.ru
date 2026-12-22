@@ -2,7 +2,15 @@
 
 ## Writing and Editing Articles
 
-Before drafting, reviewing, restructuring, or editing any article in this repository, always read [WRITING_STYLE.md](WRITING_STYLE.md) in the repository root. Apply its guidance alongside the rules below, even for small edits and when the user does not explicitly mention the guide.
+Use these skills by default for articles in this repository, even when the user does not name them. Read each local `~/.codex/skills/<skill-name>/SKILL.md` and its bundled references. Use the pinned GitHub links below only if the corresponding skill is missing locally.
+
+Run the Russian text scanner with `~/.humanizer-ru/bin/python ~/.codex/skills/humanizer-ru/scripts/scan.py <article-path>` when that environment is available.
+
+- Use [technical-writing](https://github.com/cursor/plugins/blob/559923e0c8236ab1ca43d0ccf56a634248053548/pstack/skills/technical-writing/SKILL.md) to plan, draft and review the explanation. Start with the reader's problem and explain why each technical decision follows.
+- Use [unslop](https://github.com/cursor/plugins/blob/559923e0c8236ab1ca43d0ccf56a634248053548/pstack/skills/unslop/SKILL.md) during revision to remove filler and repeated conclusions.
+- Use [humanizer-ru](https://github.com/ilyautov/humanizer-ru/blob/f8f97a32bcb5ba926114c08aca0f03444b4bfae3/skills/humanizer-ru/SKILL.md) to edit the Russian draft. Compare it with the original for changes in meaning, numbers, technical claims and the author's voice. Treat scanner findings as suggestions. Preserve useful headings, code, diagrams and Hugo markup.
+
+For a review request, report findings without editing. For targeted edits, apply the skills only to the requested passages and necessary transitions.
 
 The Kafka series illustrates the intended approach with approachable Russian prose, technical precision, a continuing practical example, and explanations that build on one another.
 
