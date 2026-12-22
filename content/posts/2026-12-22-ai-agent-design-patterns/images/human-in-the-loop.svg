@@ -1,32 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="462" viewBox="0 0 960 462" role="img" aria-labelledby="title desc">
-<title id="title">Human-in-the-Loop</title><desc id="desc">Только подтверждение ведёт к откату. При изменении предложения нужно получить новое согласование.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
-<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
-<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
-<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
-<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
-</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
-<rect x="30.0" y="40.0" width="272" height="142" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="36.0" width="272" height="142" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="166" y="99.3" fill="#172c45" font-weight="700" font-size="30" text-anchor="middle">Предложение</text>
-<text x="166" y="137.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Ревизия 41</text>
-<rect x="374.0" y="40.0" width="240" height="142" rx="15" fill="#172c45" opacity="0.055"/><rect x="374.0" y="36.0" width="240" height="142" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="494" y="99.7" fill="#a32839" font-weight="700" font-size="31" text-anchor="middle">Дежурный</text>
-<text x="494" y="137.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Решение</text>
-<rect x="696.0" y="40.0" width="234" height="142" rx="15" fill="#172c45" opacity="0.055"/><rect x="696.0" y="36.0" width="234" height="142" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="813" y="99.7" fill="#176e61" font-weight="700" font-size="31" text-anchor="middle">Одобрено</text>
-<text x="813" y="137.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Откат</text>
-<rect x="374.0" y="321.0" width="240" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="374.0" y="317.0" width="240" height="108" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="494" y="381.4" fill="#172c45" font-weight="700" font-size="30" text-anchor="middle">Остановка</text>
-<rect x="30.0" y="321.0" width="272" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="317.0" width="272" height="108" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="166" y="381.4" fill="#275d87" font-weight="700" font-size="30" text-anchor="middle">Новая заявка</text>
-<path d="M310 107H364" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M622 107H686" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<rect x="696.0" y="321.0" width="234" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="696.0" y="317.0" width="234" height="108" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="813" y="381.4" fill="#176e61" font-weight="700" font-size="30" text-anchor="middle">Замер</text>
-<path d="M813 186V307" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M494 186V307" stroke="#172c45" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#n)"/>
-<text x="600" y="258.0" fill="#172c45" font-weight="700" font-size="26" text-anchor="middle">Отклонить</text>
-<path d="M386 186V250Q386 267 369 267H183Q166 267 166 284V307" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<text x="272" y="248.3" fill="#275d87" font-weight="700" font-size="27" text-anchor="middle">Изменить</text>
-<path d="M86 309V188" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Согласование отката</title>
+<desc id="desc">Есть два основания остановиться: отказ дежурного или изменение версии до применения заявки.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="#dddcd5"/></pattern>
+<marker id="aa61b2b" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#a61b2b"/></marker>
+<marker id="a275d91" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#275d91"/></marker>
+<marker id="a147364" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#147364"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#faf9f5"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="36" y="48" width="254" height="108" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="163" y="92.54" font-size="31" fill="#172a43" font-weight="700">Заявка</text>
+<text x="163" y="132.54" font-size="31" fill="#172a43" font-weight="700">23 → 22</text>
+<rect x="385" y="48" width="330" height="108" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="550" y="112.54" font-size="31" fill="#275d91" font-weight="700">Дежурный</text>
+<rect x="814" y="48" width="350" height="108" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="989" y="112.54" font-size="31" fill="#a61b2b" font-weight="700">Сверка ревизии</text>
+<path d="M299 102 H375" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<path d="M724 102 H804" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<text x="765" y="63.52" font-size="28" fill="#a61b2b" font-weight="700">Да</text>
+<path d="M506 165 V275" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<text x="450" y="229.86" font-size="29" fill="#275d91" font-weight="700">Нет</text>
+<rect x="385" y="285" width="330" height="106" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="550" y="348.54" font-size="31" fill="#172a43" font-weight="700">Отказ</text>
+<path d="M989 165 V275" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+<text x="1078" y="229.18" font-size="27" fill="#147364" font-weight="700">Всё ещё 23</text>
+<rect x="814" y="285" width="350" height="106" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="989" y="348.54" font-size="31" fill="#147364" font-weight="700">Откат на 22</text>
+<path d="M883 165 V216 H632 V275" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<text x="754" y="200.18" font-size="27" fill="#a61b2b" font-weight="700">Уже 24</text>
+</g>
+</svg>

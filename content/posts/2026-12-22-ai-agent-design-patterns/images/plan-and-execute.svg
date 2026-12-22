@@ -1,32 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="482" viewBox="0 0 960 482" role="img" aria-labelledby="title desc">
-<title id="title">Plan-and-Execute</title><desc id="desc">План хранится между шагами. После проверки результата планировщик может пересмотреть оставшиеся задачи.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
-<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
-<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
-<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
-<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
-</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
-<rect x="30.0" y="36.0" width="262" height="110" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="32.0" width="262" height="110" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="161" y="80.4" fill="#a32839" font-weight="700" font-size="33" text-anchor="middle">Planner</text>
-<text x="161" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Составить план</text>
-<rect x="356.0" y="36.0" width="248" height="110" rx="15" fill="#172c45" opacity="0.055"/><rect x="356.0" y="32.0" width="248" height="110" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="480" y="80.4" fill="#172c45" font-weight="700" font-size="33" text-anchor="middle">План</text>
-<text x="480" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Список задач</text>
-<rect x="668.0" y="36.0" width="262" height="110" rx="15" fill="#172c45" opacity="0.055"/><rect x="668.0" y="32.0" width="262" height="110" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="799" y="80.4" fill="#275d87" font-weight="700" font-size="33" text-anchor="middle">Executor</text>
-<text x="799" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Выполнить шаг</text>
-<rect x="668.0" y="274.0" width="262" height="110" rx="15" fill="#172c45" opacity="0.055"/><rect x="668.0" y="270.0" width="262" height="110" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="799" y="317.7" fill="#275d87" font-weight="700" font-size="31" text-anchor="middle">Проверка</text>
-<text x="799" y="355.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Цель достигнута?</text>
-<rect x="356.0" y="274.0" width="248" height="110" rx="15" fill="#172c45" opacity="0.055"/><rect x="356.0" y="270.0" width="248" height="110" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="480" y="336.4" fill="#176e61" font-weight="700" font-size="33" text-anchor="middle">Готово</text>
-<path d="M300 87H346" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M612 87H658" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M799 150V260" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M660 325H614" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="635" y="300.6" fill="#176e61" font-weight="700" font-size="25" text-anchor="middle">Да</text>
-<path d="M799 388V424Q799 442 781 442H179Q161 442 161 424V152" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<text x="247" y="301.0" fill="#a32839" font-weight="700" font-size="26" text-anchor="middle">Обновить</text>
-<text x="247" y="333.0" fill="#a32839" font-weight="700" font-size="26" text-anchor="middle">план</text>
-<text x="742" y="419.6" fill="#a32839" font-weight="700" font-size="25" text-anchor="middle">Нет</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">План и выполнение</title>
+<desc id="desc">Каждая проверка добавляет факты, по которым планировщик уточняет оставшиеся шаги.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="#dddcd5"/></pattern>
+<marker id="aa61b2b" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#a61b2b"/></marker>
+<marker id="a275d91" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#275d91"/></marker>
+<marker id="a147364" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#147364"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#faf9f5"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="36" y="46" width="276" height="108" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="174" y="110.54" font-size="31" fill="#172a43" font-weight="700">Цель</text>
+<rect x="425" y="46" width="350" height="108" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="600" y="110.54" font-size="31" fill="#a61b2b" font-weight="700">План проверок</text>
+<rect x="890" y="46" width="274" height="108" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="1027" y="90.54" font-size="31" fill="#275d91" font-weight="700">Следующий</text>
+<text x="1027" y="130.54" font-size="31" fill="#275d91" font-weight="700">шаг</text>
+<path d="M321 100 H415" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<path d="M784 100 H880" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="425" y="278" width="350" height="108" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="600" y="342.54" font-size="31" fill="#147364" font-weight="700">Итог шага</text>
+<path d="M1027 163 V332 H785" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+<path d="M600 269 V164" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<text x="365" y="224.88" font-size="32" fill="#a61b2b" font-weight="700">Обновить план</text>
+</g>
+</svg>

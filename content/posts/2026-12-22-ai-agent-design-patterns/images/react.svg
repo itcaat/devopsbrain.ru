@@ -1,23 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
-<title id="title">ReAct</title><desc id="desc">Агент выбирает следующий запрос на основе ответа инструмента. Когда данных достаточно, формирует ответ.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
-<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
-<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
-<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
-<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
-</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
-<rect x="30.0" y="36.0" width="204" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="32.0" width="204" height="108" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="132" y="96.3" fill="#172c45" font-weight="700" font-size="30" text-anchor="middle">Задача</text>
-<rect x="318.0" y="36.0" width="320" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="318.0" y="32.0" width="320" height="108" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="478" y="97.0" fill="#a32839" font-weight="700" font-size="32" text-anchor="middle">Выбор шага</text>
-<rect x="726.0" y="36.0" width="204" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="726.0" y="32.0" width="204" height="108" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="828" y="97.0" fill="#176e61" font-weight="700" font-size="32" text-anchor="middle">Ответ</text>
-<rect x="318.0" y="206.0" width="320" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="318.0" y="202.0" width="320" height="108" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="478" y="267.0" fill="#275d87" font-weight="700" font-size="32" text-anchor="middle">Инструмент</text>
-<path d="M242 86H308" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M646 86H716" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<path d="M478 148V192" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M310 256H251Q231 256 231 236V200Q231 180 251 180H362Q380 180 380 162V150" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<text x="120" y="224.7" fill="#275d87" font-weight="700" font-size="28" text-anchor="middle">Результат</text>
-<text x="555" y="179.3" fill="#a32839" font-weight="700" font-size="27" text-anchor="middle">Вызов</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="445" viewBox="0 0 1200 445" role="img" aria-labelledby="title desc">
+<title id="title">Цикл ReAct</title>
+<desc id="desc">Модель получает результат инструмента и решает, нужна ли ещё одна проверка. В примере максимум шесть обращений к модели.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="#dddcd5"/></pattern>
+<marker id="aa61b2b" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#a61b2b"/></marker>
+<marker id="a275d91" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#275d91"/></marker>
+<marker id="a147364" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#147364"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#faf9f5"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="37" y="45" width="236" height="108" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="155" y="109.54" font-size="31" fill="#172a43" font-weight="700">Вопрос</text>
+<rect x="411" y="45" width="378" height="108" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="600" y="109.54" font-size="31" fill="#a61b2b" font-weight="700">Выбор действия</text>
+<rect x="926" y="45" width="236" height="108" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="1044" y="109.54" font-size="31" fill="#147364" font-weight="700">Ответ</text>
+<path d="M282 99 H401" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<path d="M798 99 H916" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+<rect x="411" y="291" width="378" height="110" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="600" y="357.9" font-size="35" fill="#275d91" font-weight="700">inspect_cluster</text>
+<path d="M513 162 V281" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<path d="M687 282 V163" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+<text x="333" y="232.22" font-size="33" fill="#275d91" font-weight="700">Имя проверки</text>
+<text x="850" y="232.22" font-size="33" fill="#147364" font-weight="700">Результат</text>
+</g>
+</svg>

@@ -1,51 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="828" viewBox="0 0 960 828" role="img" aria-labelledby="title desc">
-<title id="title">SRE-бот</title><desc id="desc">Алерт запускает сбор данных. Оркестратор уточняет план и задания, агент собирает доказательства, рецензент проверяет выводы. После одобрения следуют откат, проверка и отчёт.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
-<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
-<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
-<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
-<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
-</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
-<rect x="30.0" y="37.0" width="272" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="33.0" width="272" height="108" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="166" y="80.0" fill="#a32839" font-weight="700" font-size="32" text-anchor="middle">Алерт</text>
-<text x="166" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">HTTP 500</text>
-<rect x="370.0" y="37.0" width="242" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="370.0" y="33.0" width="242" height="108" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="491" y="79.7" fill="#172c45" font-weight="700" font-size="31" text-anchor="middle">Routing</text>
-<text x="491" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Выбор пути</text>
-<rect x="676.0" y="37.0" width="254" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="676.0" y="33.0" width="254" height="108" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="803" y="79.0" fill="#275d87" font-weight="700" font-size="29" text-anchor="middle">Parallelization</text>
-<text x="803" y="117.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Сбор данных</text>
-<path d="M310 87H360" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M620 87H666" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<rect x="676.0" y="233.0" width="254" height="116" rx="15" fill="#172c45" opacity="0.055"/><rect x="676.0" y="229.0" width="254" height="116" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="803" y="280.0" fill="#275d87" font-weight="700" font-size="32" text-anchor="middle">План</text>
-<text x="803" y="317.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Plan-and-Execute</text>
-<rect x="30.0" y="233.0" width="600" height="116" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="229.0" width="600" height="116" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="330" y="280.0" fill="#275d87" font-weight="700" font-size="32" text-anchor="middle">Orchestrator-Workers</text>
-<text x="330" y="317.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Проверка логов и миграций</text>
-<path d="M803 149V219" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M668 287H640" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<rect x="30.0" y="451.0" width="272" height="116" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="447.0" width="272" height="116" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="166" y="498.4" fill="#a32839" font-weight="700" font-size="33" text-anchor="middle">ReAct</text>
-<text x="166" y="535.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Диагностика</text>
-<rect x="370.0" y="451.0" width="242" height="116" rx="15" fill="#172c45" opacity="0.055"/><rect x="370.0" y="447.0" width="242" height="116" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
-<text x="491" y="497.7" fill="#a32839" font-weight="700" font-size="31" text-anchor="middle">Reflection</text>
-<text x="491" y="535.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Проверка</text>
-<rect x="676.0" y="451.0" width="254" height="116" rx="15" fill="#172c45" opacity="0.055"/><rect x="676.0" y="447.0" width="254" height="116" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="803" y="497.4" fill="#172c45" font-weight="700" font-size="30" text-anchor="middle">Дежурный</text>
-<text x="803" y="535.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Human-in-the-Loop</text>
-<path d="M166 353V437" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M310 505H360" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M620 505H666" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M491 439V355" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<text x="650" y="404.0" fill="#275d87" font-weight="700" font-size="26" text-anchor="middle">Нужны данные</text>
-<rect x="676.0" y="671.0" width="254" height="124" rx="15" fill="#172c45" opacity="0.055"/><rect x="676.0" y="667.0" width="254" height="124" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="803" y="722.7" fill="#176e61" font-weight="700" font-size="34" text-anchor="middle">Откат</text>
-<text x="803" y="759.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Проверка метрик</text>
-<rect x="30.0" y="671.0" width="600" height="124" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="667.0" width="600" height="124" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="330" y="722.4" fill="#176e61" font-weight="700" font-size="33" text-anchor="middle">Prompt Chaining</text>
-<text x="330" y="759.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Отчёт об инциденте</text>
-<path d="M803 571V657" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-<text x="694" y="622.0" fill="#176e61" font-weight="700" font-size="26" text-anchor="middle">Одобрено</text>
-<path d="M668 729H640" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="724" viewBox="0 0 1200 724" role="img" aria-labelledby="title desc">
+<title id="title">Архитектура SRE-бота</title>
+<desc id="desc">Бот передаёт отчёт дежурному. Если нужен откат, за согласованием следуют изменение и проверка метрик.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="#dddcd5"/></pattern>
+<marker id="aa61b2b" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#a61b2b"/></marker>
+<marker id="a275d91" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#275d91"/></marker>
+<marker id="a147364" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#147364"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#faf9f5"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="38" y="36" width="306" height="94" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="191" y="93.88" font-size="32" fill="#275d91" font-weight="700">Alertmanager</text>
+<rect x="38" y="198" width="306" height="94" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="191" y="255.88" font-size="32" fill="#275d91" font-weight="700">Slack</text>
+<rect x="433" y="99" width="300" height="130" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="583" y="175.9" font-size="35" fill="#172a43" font-weight="700">Маршрут</text>
+<path d="M353 83 H388 V142 H423" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<path d="M353 245 H388 V186 H423" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="838" y="99" width="324" height="130" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="1000" y="175.9" font-size="35" fill="#a61b2b" font-weight="700">Диагностика</text>
+<path d="M742 164 H828" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<rect x="838" y="334" width="324" height="120" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="1000" y="384.22" font-size="33" fill="#a61b2b" font-weight="700">Проверка</text>
+<text x="1000" y="426.22" font-size="33" fill="#a61b2b" font-weight="700">выводов</text>
+<path d="M1000 238 V324" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<rect x="433" y="340" width="300" height="108" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="583" y="405.56" font-size="34" fill="#172a43" font-weight="700">Отчёт</text>
+<path d="M829 394 H743" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<rect x="38" y="340" width="306" height="108" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="191" y="405.56" font-size="34" fill="#275d91" font-weight="700">Дежурный</text>
+<path d="M424 394 H354" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="38" y="576" width="306" height="108" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="191" y="640.88" font-size="32" fill="#275d91" font-weight="700">Согласование</text>
+<path d="M191 457 V566" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<text x="391" y="516.86" font-size="29" fill="#275d91" font-weight="700">Нужен откат</text>
+<rect x="433" y="576" width="300" height="108" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="583" y="620.38" font-size="32" fill="#147364" font-weight="700">Система</text>
+<text x="583" y="661.38" font-size="32" fill="#147364" font-weight="700">доставки</text>
+<path d="M353 630 H423" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+<rect x="838" y="576" width="324" height="108" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="1000" y="620.38" font-size="32" fill="#147364" font-weight="700">Проверка</text>
+<text x="1000" y="661.38" font-size="32" fill="#147364" font-weight="700">метрик</text>
+<path d="M742 630 H828" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+</g>
+</svg>

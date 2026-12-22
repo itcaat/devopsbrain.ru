@@ -1,28 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
-<title id="title">Prompt Chaining</title><desc id="desc">Четыре вызова модели превращают логи в сводку. В сводку также передаются исходные примеры ошибок.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
-<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
-<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
-<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
-<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
-</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
-<rect x="30.0" y="38.0" width="188" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="34.0" width="188" height="100" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
-<text x="124" y="95.4" fill="#172c45" font-weight="700" font-size="33" text-anchor="middle">Логи</text>
-<rect x="308.0" y="38.0" width="306" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="308.0" y="34.0" width="306" height="100" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="461" y="94.7" fill="#275d87" font-weight="700" font-size="31" text-anchor="middle">1. Ошибки</text>
-<rect x="698.0" y="38.0" width="232" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="698.0" y="34.0" width="232" height="100" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="814" y="94.3" fill="#275d87" font-weight="700" font-size="30" text-anchor="middle">2. Гипотезы</text>
-<rect x="698.0" y="190.0" width="232" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="698.0" y="186.0" width="232" height="100" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
-<text x="814" y="246.3" fill="#275d87" font-weight="700" font-size="30" text-anchor="middle">3. Проверки</text>
-<rect x="308.0" y="190.0" width="306" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="308.0" y="186.0" width="306" height="100" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="461" y="246.7" fill="#176e61" font-weight="700" font-size="31" text-anchor="middle">4. Сводка</text>
-<path d="M226 84H298" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M622 84H688" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M814 142V176" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M690 236H624" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
-<path d="M461 142V176" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<path d="M690 106H668Q651 106 651 123V191Q651 209 633 209H624" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
-<rect x="30.0" y="190.0" width="188" height="100" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="186.0" width="188" height="100" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
-<text x="124" y="246.0" fill="#176e61" font-weight="700" font-size="29" text-anchor="middle">Дежурный</text>
-<path d="M300 236H228" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title desc">
+<title id="title">Цепочка промптов</title>
+<desc id="desc">Из каждой порции логов выделяем ошибки. По группам ошибок предлагаем проверки и составляем отчёт.</desc>
+<defs>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1.5" fill="#dddcd5"/></pattern>
+<marker id="aa61b2b" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#a61b2b"/></marker>
+<marker id="a275d91" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#275d91"/></marker>
+<marker id="a147364" markerWidth="17" markerHeight="16" refX="16" refY="8" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L16 8L0 16Z" fill="#147364"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#faf9f5"/><rect width="100%" height="100%" fill="url(#grid)"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="31" y="33" width="260" height="70" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="161" y="78.54" font-size="31" fill="#275d91" font-weight="700">Сводка 1</text>
+<path d="M300 68 H347 V158 H393" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="31" y="123" width="260" height="70" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="161" y="168.54" font-size="31" fill="#275d91" font-weight="700">Сводка 2</text>
+<path d="M300 158 H347 V158 H393" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="31" y="213" width="260" height="70" rx="17" fill="#eaf2fc" stroke="#275d91" stroke-width="2.5"/>
+<text x="161" y="258.54" font-size="31" fill="#275d91" font-weight="700">Сводка 3</text>
+<path d="M300 248 H347 V158 H393" stroke="#275d91" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a275d91)"/>
+<rect x="403" y="104" width="244" height="108" rx="17" fill="#fff" stroke="#172a43" stroke-width="2.5"/>
+<text x="525" y="148.54" font-size="31" fill="#172a43" font-weight="700">Группы</text>
+<text x="525" y="188.54" font-size="31" fill="#172a43" font-weight="700">ошибок</text>
+<rect x="701" y="104" width="218" height="108" rx="17" fill="#fff2f1" stroke="#a61b2b" stroke-width="2.5"/>
+<text x="810" y="148.54" font-size="31" fill="#a61b2b" font-weight="700">Гипотезы</text>
+<text x="810" y="188.54" font-size="31" fill="#a61b2b" font-weight="700">и проверки</text>
+<rect x="986" y="104" width="168" height="108" rx="17" fill="#e9f6f1" stroke="#147364" stroke-width="2.5"/>
+<text x="1070" y="168.54" font-size="31" fill="#147364" font-weight="700">Отчёт</text>
+<path d="M656 158 H691" stroke="#a61b2b" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#aa61b2b)"/>
+<path d="M928 158 H976" stroke="#147364" stroke-width="5" stroke-linejoin="round" fill="none" marker-end="url(#a147364)"/>
+</g>
+</svg>
