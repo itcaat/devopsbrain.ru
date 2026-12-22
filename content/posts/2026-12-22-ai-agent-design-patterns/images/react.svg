@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="344" viewBox="0 0 960 344" role="img" aria-labelledby="title desc">
+<title id="title">ReAct</title><desc id="desc">Агент выбирает следующий запрос на основе ответа инструмента. Когда данных достаточно, формирует ответ.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
+<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
+<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
+<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
+<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
+</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
+<rect x="30.0" y="36.0" width="204" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="32.0" width="204" height="108" rx="15" fill="#ffffff" stroke="#758ba2" stroke-width="2.4"/>
+<text x="132" y="96.3" fill="#172c45" font-weight="700" font-size="30" text-anchor="middle">Задача</text>
+<rect x="318.0" y="36.0" width="320" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="318.0" y="32.0" width="320" height="108" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
+<text x="478" y="97.0" fill="#a32839" font-weight="700" font-size="32" text-anchor="middle">Выбор шага</text>
+<rect x="726.0" y="36.0" width="204" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="726.0" y="32.0" width="204" height="108" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
+<text x="828" y="97.0" fill="#176e61" font-weight="700" font-size="32" text-anchor="middle">Ответ</text>
+<rect x="318.0" y="206.0" width="320" height="108" rx="15" fill="#172c45" opacity="0.055"/><rect x="318.0" y="202.0" width="320" height="108" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
+<text x="478" y="267.0" fill="#275d87" font-weight="700" font-size="32" text-anchor="middle">Инструмент</text>
+<path d="M242 86H308" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M646 86H716" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M478 148V192" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M310 256H251Q231 256 231 236V200Q231 180 251 180H362Q380 180 380 162V150" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="120" y="224.7" fill="#275d87" font-weight="700" font-size="28" text-anchor="middle">Результат</text>
+<text x="555" y="179.3" fill="#a32839" font-weight="700" font-size="27" text-anchor="middle">Вызов</text>
+</g></svg>

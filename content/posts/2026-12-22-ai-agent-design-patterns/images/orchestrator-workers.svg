@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="376" viewBox="0 0 960 376" role="img" aria-labelledby="title desc">
+<title id="title">Orchestrator-Workers</title><desc id="desc">В зависимости от гипотезы оркестратор выбирает исполнителей. Здесь нужны логи и история миграций.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.35" fill="#d9d9d3"/></pattern>
+<marker id="r" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#a32839"/></marker>
+<marker id="b" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#275d87"/></marker>
+<marker id="g" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#176e61"/></marker>
+<marker id="n" markerWidth="14" markerHeight="12" refX="14" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L14 6 0 12Z" fill="#172c45"/></marker>
+</defs><rect width="100%" height="100%" fill="#f9f8f3"/><rect width="100%" height="100%" fill="url(#grid)"/><g font-family="Arial, sans-serif">
+<rect x="30.0" y="126.0" width="340" height="132" rx="15" fill="#172c45" opacity="0.055"/><rect x="30.0" y="122.0" width="340" height="132" rx="15" fill="#fff2ef" stroke="#bf5260" stroke-width="2.4"/>
+<text x="200" y="182.1" fill="#a32839" font-weight="700" font-size="35" text-anchor="middle">Оркестратор</text>
+<text x="200" y="218.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Что проверить?</text>
+<rect x="550.0" y="39.0" width="380" height="124" rx="15" fill="#172c45" opacity="0.055"/><rect x="550.0" y="35.0" width="380" height="124" rx="15" fill="#edf5fb" stroke="#6896b8" stroke-width="2.4"/>
+<text x="740" y="90.4" fill="#275d87" font-weight="700" font-size="33" text-anchor="middle">Logs Agent</text>
+<text x="740" y="127.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Таймауты по requestId</text>
+<rect x="550.0" y="221.0" width="380" height="124" rx="15" fill="#172c45" opacity="0.055"/><rect x="550.0" y="217.0" width="380" height="124" rx="15" fill="#e8f6f1" stroke="#499986" stroke-width="2.4"/>
+<text x="740" y="272.4" fill="#176e61" font-weight="700" font-size="33" text-anchor="middle">DBA Agent</text>
+<text x="740" y="309.0" fill="#172c45" font-weight="400" font-size="26" text-anchor="middle">Миграции базы</text>
+<path d="M378 154H402Q418 154 418 138V89Q418 72 435 72H540" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M378 222H402Q418 222 418 238V287Q418 304 435 304H540" stroke="#a32839" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#r)"/>
+<path d="M542 122H486Q472 122 472 136V164Q472 178 458 178H380" stroke="#275d87" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M542 254H486Q472 254 472 240V212Q472 198 458 198H380" stroke="#176e61" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#g)"/>
+</g></svg>
