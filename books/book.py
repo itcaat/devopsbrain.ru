@@ -1,12 +1,13 @@
 """One directory per book. All paths in book.yml are relative to that directory."""
 import json
 import os
-from pathlib import Path
 import re
 import shutil
 import subprocess
 import sys
 import time
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import unquote
 from xml.etree import ElementTree
 
@@ -60,7 +61,7 @@ def picture(root, path):
     return path
 
 
-def check(root, data):
+def check(root, data, *, rebuilding_map=False):
     spec = data.get("checks", {})
     paths = list(entries(data))
     errors, paragraphs, art = [], {}, set()
@@ -99,7 +100,7 @@ def check(root, data):
             source = path.read_text().strip()
             if kind != "readme" and path.parent != root / "manuscript" / kind:
                 errors.append(f"{name}: неверный раздел")
-            if not re.match(r"^# .+\n\s*\S", source) or len(re.findall("^# ", source, re.M)) != 1:
+            if not re.match(r"^# .+\n\s*\S", source) or len(re.findall("^# ", source, re.MULTILINE)) != 1:
                 errors.append(f"{name}: нужен один H1 и текст")
             elif kind == "chapters" and not WORDS.search(LINK.sub("", source.split("\n", 1)[1])):
                 errors.append(f"{name}: нет текста главы")
@@ -112,6 +113,9 @@ def check(root, data):
                 if url.startswith(("https://", "http://", "mailto:")) and not image:
                     continue
                 dest, _, anchor = unquote(url).partition("#")
+                if (rebuilding_map and kind == "readme"
+                        and dest in {"editorial/story-map.html", "editorial/story-map.svg", "editorial/story-map.png"}):
+                    continue
                 base = BOOKS if kind == "readme" and not image else root
                 target = local(base, path.parent / dest if dest else path)
                 if image:
@@ -121,7 +125,7 @@ def check(root, data):
                 elif kind != "readme" and target not in expected:
                     errors.append(f"{name}: ссылка ведёт за пределы рукописи: {url}")
                 elif anchor:
-                    headings = re.findall(r"^#+ (.*)$", target.read_text(), re.M)
+                    headings = re.findall(r"^#+ (.*)$", target.read_text(), re.MULTILINE)
                     if anchor.lower() not in {re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings}:
                         errors.append(f"{name}: нет раздела {url}")
             if kind == "chapters" and spec.get("illustrated") and not set(images) - art:
@@ -154,28 +158,43 @@ def stats(root, data, include_pages=False):
     print(f"С предисловием и приложениями, без концевых материалов: {count} слов, {chars} знаков с разметкой.")
     pdf = OUT / (root.name + ".pdf")
     if include_pages and pdf.is_file() and shutil.which("pdfinfo"):
-        info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True)
-        pages = re.search(r"^Pages:\s+(\d+)", info.stdout, re.M)
+        info = subprocess.run(["pdfinfo", str(pdf)], capture_output=True, text=True, check=False)
+        pages = re.search(r"^Pages:\s+(\d+)", info.stdout, re.MULTILINE)
         if pages:
             print(f"Страниц в последнем собранном PDF: {pages[1]}")
 
 
 def new(root):
-    root.mkdir()
-    for folder in ("manuscript/chapters", "assets/illustrations", "editorial"):
-        (root / folder).mkdir(parents=True)
-    first = "manuscript/chapters/01-start.md"
-    (root / first).write_text("# Начало\n\nПервая глава новой книги.\n")
-    (root / "README.md").write_text(f"# {root.name}\n\n[Начало]({first})\n")
-    data = dict(title=root.name, subtitle="", author="", lang="ru",
-                parts=[dict(title="Часть I", chapters=[first])])
-    (root / "book.yml").write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+    from story_map import generate
+
+    if root.exists():
+        raise ValueError(f"Каталог {root} уже существует. Выберите другое NAME.")
+    title = os.environ.get("TITLE") or root.name
+    author = os.environ.get("AUTHOR") or ""
+    # Prepare the complete scaffold before exposing it to book-watch or make books.
+    with TemporaryDirectory(dir=BOOKS) as tmp:
+        folder = Path(tmp)
+        shutil.copytree(TEMPLATE.parent / "new", folder, dirs_exist_ok=True)
+        for directory in ("manuscript/chapters", "manuscript/front", "manuscript/appendices",
+                          "manuscript/back", "assets/illustrations", "assets/diagrams", "assets/cover"):
+            (folder / directory).mkdir(parents=True)
+        (folder / "manuscript/chapters/01-start.md").write_text("# Начало\n\nПервая глава новой книги.\n")
+        config = folder / "book.yml"
+        values = {"TITLE": title, "AUTHOR": author}
+        config.write_text(re.sub(r"'{{(TITLE|AUTHOR)}}'", lambda m: json.dumps(values[m[1]], ensure_ascii=False),
+                                 config.read_text()))
+        readme = folder / "README.md"
+        readme.write_text(readme.read_text().replace("{{NAME}}", root.name).replace("{{TITLE}}", title))
+        data = manifest(folder)
+        check(folder, data)
+        generate(folder, data)
+        folder.rename(root)
     print(root)
 
 
 def typeset_title(text):
     # Keep short Russian prepositions with the following word in display type.
-    return re.sub(r"\b(в|из|и|к|с|от|на|по|о|у|до) ", r"\1" + "\u00a0", text, flags=re.I)
+    return re.sub(r"\b(в|из|и|к|с|от|на|по|о|у|до) ", r"\1" + "\u00a0", text, flags=re.IGNORECASE)
 
 
 def typeset_table(match):
@@ -230,22 +249,25 @@ def build(root, data, edition="author", package=None):
     lines.append(f'#set document(title: {quote(data["title"])}, author: {author})')
     display = quote(typeset_title(data["title"]))
     subtitle = quote(typeset_title(data.get("subtitle", "")))
-    if edition == "author" and data.get("cover"):
-        if data.get("cover_template"):
-            lines.append(f'#import {asset(data["cover_template"])}: cover')
-        lines.append(f'#cover({asset(data["cover"])}, {display}, {subtitle}, {author})')
+    if edition == "author" or package:
+        cover_template = (root / data["cover_template"] if data.get("cover_template")
+                          else TEMPLATE.parent / "cover.typ")
+        art = "none"
+        if data.get("cover"):
+            original = root / data["cover"]
+            art = quote("/" + original.relative_to(BOOKS.parent).as_posix()) if package else asset(data["cover"])
+        cover = [f'#import {quote(source_path(cover_template))}: cover',
+                 f'#cover({art}, {display}, {subtitle}, {author}, store: {"true" if package else "false"})']
+        if package:
+            package.render_cover("\n".join(lines + cover), BOOKS.parent)
+        else:
+            lines.extend(cover)
     if package:
-        # Render the shop image independently so neither it nor its links
-        # can become the first page of the manuscript.
-        original = "/" + (root / data["cover"]).relative_to(BOOKS.parent).as_posix()
-        package.render_cover("\n".join(lines + [
-            f'#import {asset(data["cover_template"])}: cover',
-            f'#cover({quote(original)}, {display}, {subtitle}, {author}, store: true)',
-        ]), BOOKS.parent)
         lines.append("#set page(numbering: none)")
     else:
         lines.append(f'#titlepage({display}, {subtitle}, {author})')
-        lines.append('#contents()')
+        split = data.get("contents_break_before_part")
+        lines.append(f'#contents(split: {quote("part-" + str(split)) if split else "none"})')
     parts = {p["chapters"][0]: (i, p) for i, p in enumerate(data["parts"], 1)}
     labels = {(root / path).resolve(): f"book-section-{i}"
               for i, (_, path) in enumerate(entries(data))}
@@ -271,12 +293,12 @@ def build(root, data, edition="author", package=None):
         elif kind == "appendices":
             options = f", n: {data['appendices'].index(name) + 1}, appendix: true"
         back_cover = kind == "back" and Path(name).stem == "back-cover"
-        if back_cover and edition == "print":
+        if back_cover and edition != "author":
             continue
         if not back_cover:
             lines.append(f'#section({quote(typeset_title(title[2:]))}, {quote(label)}{options})')
 
-        def rewrite(match):
+        def rewrite(match, name=name):
             image, text, dest = match.groups()
             if image:
                 target = local(root, root / Path(name).parent / dest)
@@ -300,13 +322,11 @@ def build(root, data, edition="author", package=None):
         # Some viewers misinterpret UTF-8 destination names as Latin-1.
         markup = re.sub(r"<(и\d+[а-я])>", lambda m: "<ref-" + m[1].encode().hex() + ">", markup)
         markup = re.sub(r"^- ☐ ", "\n#box(width: 8pt, height: 8pt, stroke: 0.7pt + accent)~",
-                        markup, flags=re.M)
-        markup = re.sub(r"#table\(.*?\n  \)\]", typeset_table, markup, flags=re.S)
+                        markup, flags=re.MULTILINE)
+        markup = re.sub(r"#table\(.*?\n  \)\]", typeset_table, markup, flags=re.DOTALL)
         markup = re.sub(r"^#strong\[(\\\d+\. .+)\]$", r"#block(sticky: true)[#strong[\1]]",
-                        markup, flags=re.M)
-        if back_cover and package:
-            markup = package.about(body)
-        elif back_cover:
+                        markup, flags=re.MULTILINE)
+        if back_cover:
             intro, _, joke = markup.strip().rpartition("\n\n")
             markup = f"#backcover[\n{intro}\n\n#v(1fr)\n#text(fill: accent, weight: \"bold\")[{joke}]\n]"
         stem = Path(name).stem
@@ -320,6 +340,8 @@ def build(root, data, edition="author", package=None):
         elif stem in data.get("compact", []):
             markup = f"#compact[\n{markup}\n]"
         lines.append(markup)
+    if package and package.has_about:
+        lines.append(package.about())
     if scenes:
         # Keep Markdown descriptions as PDF alt text, without visible captions.
         pairs = ", ".join(f"{quote(k)}: {quote(v)}" for k, v in scenes.items())
@@ -346,7 +368,7 @@ def watch(root):
             stamp = current
             try:
                 build(root, manifest(root))
-            except Exception as exc:
+            except Exception as exc:  # noqa: BLE001 - keep watching after a failed compilation
                 print(exc, file=sys.stderr)
         time.sleep(1)
 
@@ -365,8 +387,17 @@ def main(action, name):
         return watch(root)
     data = manifest(root)
     stats(root, data, include_pages=action == "book-stats")
-    if action == "book-check":
+    if action == "book-map":
+        from story_map import generate
+        check(root, data, rebuilding_map=True)
+        generate(root, data)
+        print(root / "editorial/story-map.html")
+    elif action == "book-check":
         check(root, data)
+        if (root / "editorial/story-map.yml").is_file():
+            from story_map import resolve
+            resolve(root, data)
+            print("Ссылки сюжетной карты проверены.")
     elif action == "book":
         build(root, data)
     elif action == "print":
@@ -379,5 +410,5 @@ def main(action, name):
 if __name__ == "__main__":
     try:
         main(sys.argv[1], os.environ["NAME"])
-    except (OSError, ValueError, KeyError, ImportError, yaml.YAMLError) as exc:
+    except (OSError, ValueError, TypeError, KeyError, ImportError, yaml.YAMLError, subprocess.CalledProcessError) as exc:
         sys.exit(str(exc))

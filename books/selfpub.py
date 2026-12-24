@@ -1,9 +1,10 @@
 """Local electronic edition. Only the five listed files enter the archive."""
+
 import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from urllib.parse import urlsplit
-from zipfile import ZipFile, ZIP_DEFLATED
+from zipfile import ZIP_DEFLATED, ZipFile
 
 import pymupdf as pdf
 import typst
@@ -14,14 +15,28 @@ WIDTH, HEIGHT = 2400, 3405
 
 
 class Package:
-    def __init__(self, root, folder):
+    def __init__(self, root, folder, data):
         self.folder = folder
-        self.config = yaml.safe_load((root / "selfpub.yml").read_text())
-        self.annotation = ""
+        self.config = yaml.safe_load((root / "selfpub.yml").read_text()) or {}
+        if not (data.get("author") or "").strip():
+            raise ValueError("Для SelfPub укажите author в book.yml")
+        self.annotation = (self.config.get("annotation") or "").strip()
+        self.closing = ""
+        if self.config.get("annotation_from_back"):
+            back = next((p for p in data.get("back", []) if Path(p).stem == "back-cover"), None)
+            if not back or not (root / back).resolve().is_relative_to(root):
+                raise ValueError("Для annotation_from_back укажите back-cover.md в book.yml")
+            body = (root / back).read_text().split("\n", 1)[-1].strip()
+            self.annotation, _, self.closing = body.rpartition("\n\n")
+        if not 70 <= len(self.annotation) <= 1000 or any(x in self.annotation for x in ("@", "://")):
+            raise ValueError("В selfpub.yml нужна аннотация от 70 до 1000 знаков без адресов")
+        self.channel = (self.config.get("channel") or "").strip()
+        self.bio = (self.config.get("bio") or "").strip()
+        self.has_about = bool(self.bio or self.channel or self.closing)
 
     def keep_link(self, url):
         dest = urlsplit(url)
-        return dest.scheme == "https" and dest.hostname in self.config["source_hosts"]
+        return dest.scheme == "https" and dest.hostname in self.config.get("source_hosts", [])
 
     def render_cover(self, markup, project):
         content = typst.compile(markup.encode(), root=str(project), sys_inputs={"alignment": "left"})
@@ -41,24 +56,26 @@ class Package:
         if (check.width, check.height, check.n) != (WIDTH, HEIGHT, 3) or path.stat().st_size > 5_000_000:
             raise ValueError(f"Проверьте размер и цвет обложки: {check.width} × {check.height}, {check.n}")
 
-    def about(self, body):
-        self.annotation, _, joke = body.strip().rpartition("\n\n")
-        if not 70 <= len(self.annotation) <= 1000 or any(x in self.annotation for x in ("@", "://")):
-            raise ValueError("Проверьте объём аннотации и отсутствие адресов в ней")
-        bio, handle, closing = (json.dumps(s, ensure_ascii=False) for s in
-                                (self.config["bio"], self.config["channel"], joke))
-        return f'''#section("Об авторе", "about-author")
-#text({bio})
+    def about(self):
+        def quote(value):
+            return json.dumps(value, ensure_ascii=False)
 
-#v(4mm)
-#text(font: sans, size: 12pt, weight: "bold", fill: accent, {handle})
-#v(1fr)
+        blocks = ['#section("Об авторе", "about-author")']
+        if self.bio:
+            blocks.append(f"#text({quote(self.bio)})")
+        if self.channel:
+            blocks.append(
+                f'#v(4mm)\n#text(font: sans, size: 12pt, weight: "bold", fill: accent, {quote(self.channel)})'
+            )
+        if self.closing:
+            blocks.append(f"""#v(1fr)
 #rule()
 #v(4mm)
 #block(width: 92%)[
   #set par(leading: .5em)
-  #text(14pt, weight: "bold", {closing})
-]'''
+  #text(14pt, weight: "bold", {quote(self.closing)})
+]""")
+        return "\n\n".join(blocks)
 
     def verify(self, data):
         file = self.folder / "book.pdf"
@@ -69,9 +86,14 @@ class Package:
                 raise ValueError("Автор или название не совпадают с карточкой")
             sections = [row for row in doc.get_toc() if row[0] == 1]
             expected = sum(1 + len(p["chapters"]) for p in data["parts"])
-            expected += sum(len(data.get(k, [])) for k in ("front", "appendices", "back"))
-            if (len(sections) != expected or sections[0][2] != 1
-                    or sections[-1][1:] != ["Об авторе", len(doc)]):
+            expected += sum(len(data.get(k, [])) for k in ("front", "appendices"))
+            expected += sum(Path(p).stem != "back-cover" for p in data.get("back", []))
+            expected += int(self.has_about)
+            if (
+                len(sections) != expected
+                or sections[0][2] != 1
+                or (self.has_about and sections[-1][1:] != ["Об авторе", len(doc)])
+            ):
                 raise ValueError("Нарушена структура закладок SelfPub")
             chars = 0
             urls = set()
@@ -80,7 +102,7 @@ class Package:
                 chars += len(text)
                 if not text or "\ufffd" in text:
                     raise ValueError(f"Стр. {page.number + 1} пустая или содержит повреждённый текст")
-                if text.count(self.config["channel"]) != int(page.number == len(doc) - 1):
+                if self.channel and text.count(self.channel) != int(page.number == len(doc) - 1):
                     raise ValueError("Контакт должен быть только на последней странице")
                 for link in page.get_links():
                     if "uri" in link and self.keep_link(link["uri"]):
@@ -89,25 +111,26 @@ class Package:
                         raise ValueError(f"Проверьте ссылку на стр. {page.number + 1}: {link}")
             if chars < 4000:
                 raise ValueError("В книге меньше 4000 знаков")
-            print(f"SelfPub — {len(doc)} стр., {len(sections)} разделов, "
-                  f"{len(urls)} адресов источников. Аннотация — {len(self.annotation)} знаков.")
+            print(
+                f"SelfPub — {len(doc)} стр., {len(sections)} разделов, "
+                f"{len(urls)} адресов источников. Аннотация — {len(self.annotation)} знаков."
+            )
 
     def extras(self, root, data):
-        if not self.annotation:
-            raise ValueError("В манифесте нет back-cover.md для аннотации")
-        meta = {k: data[k] for k in ("title", "subtitle", "author", "lang")}
+        meta = {k: data.get(k, "") for k in ("title", "subtitle", "author", "lang")}
         for key in ("genres_suggested", "tags_suggested"):
-            meta[key] = self.config[key]
-        meta.update(age_rating=None, price=None, license=None)
+            meta[key] = self.config.get(key, [])
+        meta.update({key: self.config.get(key) for key in ("age_rating", "price", "license")})
         (self.folder / "metadata.yml").write_text(yaml.safe_dump(meta, sort_keys=False, allow_unicode=True))
         (self.folder / "annotation.txt").write_text(self.annotation + "\n")
         (self.folder / "checklist.md").write_text((root / "editorial/selfpub-checklist.md").read_text())
 
 
 def prepare(root, data, out, build):
-    out.mkdir(exist_ok=True)
+    out = out / root.name
+    out.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=out) as tmp:
-        package = Package(root, Path(tmp))
+        package = Package(root, Path(tmp), data)
         build(root, data, "selfpub", package)
         package.extras(root, data)
         package.verify(data)

@@ -2,7 +2,7 @@
 <html lang="ru">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Из айтишника в сантехники · Карта сюжета</title>
+<title><!--TITLE--> · Карта сюжета</title>
 <style>
 *{box-sizing:border-box}
 :root{--ink:#192f43;--red:#a43b1d;--rule:#d8dfdf;--paper:#fbfaf5}
@@ -63,7 +63,7 @@ aside nav{padding:10px 14px}#details{padding:22px 18px 50px}}
 <button id="reset">Вся карта</button>
 </header>
 <main id="board">
-<section id="mobile"><div class="label">Карта сюжета</div><h1>Из айтишника в сантехники</h1><p>Выберите линию или листайте схему по горизонтали. Нажмите номер главы, чтобы увидеть связи.</p><div id="shortcuts"></div></section>
+<section id="mobile"><div class="label">Карта сюжета</div><h1><!--TITLE--></h1><p>Выберите линию или листайте схему по горизонтали. Нажмите номер главы, чтобы увидеть связи.</p><div id="shortcuts"></div></section>
 <div id="viewport"><!--MAP--></div>
 <section id="tabs"><b>Приложения</b></section>
 </main>
@@ -75,16 +75,16 @@ aside nav{padding:10px 14px}#details{padding:22px 18px 50px}}
 const {chapters:C,routes:R,extra:E,practice:P}=/*DATA*/;
 const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
 const details=$('#details'),panel=$('aside'),historyStack=[];
-const names=['Словарь','Путь ученика','Инструменты','Отключение воды','Разбор аварии','Упражнения','Собеседование'];
+const firstApp=C.length-P.length;
 const cast=[...new Set(C.flatMap(c=>c.people))].sort((a,b)=>a.localeCompare(b,'ru'));
-const label=i=>i===0?'Предисловие':i<34?'Глава '+i:'Приложение '+(i-33);
+const label=i=>C[i].label;
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
 function select(key,first,options){
- const el=$('#'+key); el.add(new Option(first,''));
+ const el=$('#'+key); el.disabled=!options.length; el.add(new Option(first,''));
  options.forEach((v,i)=>el.add(new Option(v,String(i))));
  el.onchange=()=>{if(el.value===''){clear();return}openInfo(key,+el.value)};
 }
-select('chapter','Главы и приложения',C.map((c,i)=>i?c.number+' · '+c.title:c.title));
+select('chapter','Главы и приложения',C.map(c=>c.number+' · '+c.title));
 select('route','Сюжетные линии',R.map(r=>r[0]));
 select('person','Персонажи',cast);
 function chip(kind,i,name,color=''){return '<button class="chip" data-'+kind+'="'+i+'" style="color:'+color+'">'+esc(name)+'</button>'}
@@ -93,7 +93,8 @@ function item(i,note='',alias=''){
 }
 function heading(t){return '<h3>'+esc(t)+'</h3>'}
 function title(k,t,p){return '<div class="label">'+esc(k)+'</div><h2>'+esc(t)+'</h2><p>'+esc(p)+'</p>'}
-$('#tabs').insertAdjacentHTML('beforeend',names.map((n,j)=>chip('chapter',34+j,'П'+(j+1)+' · '+n)).join(''));
+if(!P.length)$('#tabs').remove();
+else $('#tabs').insertAdjacentHTML('beforeend',C.slice(firstApp).map((c,j)=>chip('chapter',firstApp+j,c.number+' · '+(c.short||c.title))).join(''));
 $('#shortcuts').innerHTML=R.map((r,j)=>chip('route',j,r[0],r[2])).join('');
 let returnFocus;
 function resetMarks(){
@@ -112,35 +113,37 @@ function openInfo(kind,i,remember=true){
  if(kind==='chapter'){
   const c=C[i];focus.add(i);highlight.add(i);
   html=title(label(i),c.title,c.summary);
-  if(i && i<=33)html+='<small>'+esc(c.group)+'</small>';
+  if(c.kind==='chapters')html+='<small>'+esc(c.group)+'</small>';
   if(c.people.length)html+=heading('Герои эпизода')+c.people.map(x=>chip('person',cast.indexOf(x),x)).join('');
-  if(i>33){
-   html+=heading('Связанные главы')+P[i-34].map(n=>item(n)).join('');P[i-34].forEach(n=>highlight.add(n));
+  if(i>=firstApp){
+   const related=P[i-firstApp];
+   if(related.length)html+=heading('Связанные главы')+related.map(n=>item(n)).join('');
+   related.forEach(n=>highlight.add(n));
   }else{
    const linked=E.filter(([a,b])=>a===i||b===i);
    if(linked.length)html+=heading('Что связывает главы')+linked.map(([a,b,t,p])=>{
     const n=i===a?b:a;highlight.add(n);return item(n,p,(n<i?'← ':'→ ')+t)
    }).join('');
-   html+=heading('По сюжетным линиям');
+   if(R.some(r=>r[4].some(([n])=>n===i)))html+=heading('По сюжетным линиям');
    R.forEach(([name,_,color,summary,stops],r)=>{
     const at=stops.findIndex(([n])=>n===i);if(at<0)return;
     html+=chip('route',r,name,color);
     for(const k of [at-1,at+1]){
      if(!stops[k])continue;
      const [n,cap]=stops[k];highlight.add(n);
-     html+=item(n,'',(n<i?'← ':'→ ')+(cap||'Снова у мойки').replace('|',' '));
+     html+=item(n,'',(n<i?'← ':'→ ')+(cap||C[n].title).replaceAll('|',' '));
     }
    });
-   const apps=P.flatMap((ns,j)=>ns.includes(i)?[item(34+j)]:[]);if(apps.length) html+=heading('К практике')+apps.join('');
+   const apps=P.flatMap((ns,j)=>ns.includes(i)?[item(firstApp+j)]:[]);if(apps.length) html+=heading('К практике')+apps.join('');
   }
  }else if(kind==='route'){
   const [name,people,color,summary,stops]=R[i];
   html=title('Сюжетная линия',name,summary)+'<small>'+esc(people)+'</small>';
-  for(const [n,cap] of stops){highlight.add(n);html+=item(n,C[n].summary,cap.replace('|',' ')||'Снова у мойки')}
+  for(const [n,cap] of stops){highlight.add(n);html+=item(n,C[n].summary,cap.replaceAll('|',' ')||C[n].title)}
  }else if(kind==='person'){
   const who=cast[i];
   const ids=C.flatMap((c,n)=>c.people.includes(who)?[n]:[]);
-  html=title('Персонажи',who,'Ключевые эпизоды и воспоминания Саши в порядке чтения.');
+  html=title('Персонажи',who,'Эпизоды в порядке чтения.');
   ids.forEach(n=>{highlight.add(n);html+=item(n,C[n].summary)});
  }else{
   const [a,b,t,p]=E[i];focus=new Set([a,b]);highlight=new Set([a,b]);
@@ -150,7 +153,7 @@ function openInfo(kind,i,remember=true){
   el.classList.toggle('dim',!highlight.has(n));el.classList.toggle('active',focus.has(n))});
  all('[data-track]').forEach(el=>{const j=+el.dataset.track;
   if(kind==='route')el.classList.toggle('dim',i!==j);
-  else if(kind==='chapter'&&i<34 && R[j][4].some(([n])=>n===i))el.querySelector('.route').classList.add('active');
+  else if(kind==='chapter'&&i<firstApp && R[j][4].some(([n])=>n===i))el.querySelector('.route').classList.add('active');
  });
  details.innerHTML=html;panel.hidden=false;document.body.classList.add('open');
  $('#back').disabled=historyStack.length<2;panel.scrollTop=0;$('#close').focus({preventScroll:true});

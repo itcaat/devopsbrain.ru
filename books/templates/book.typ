@@ -33,16 +33,6 @@
 #let rule() = line(length: 13mm, stroke: 1.6pt + accent)
 #let tag(body) = text(font: sans, weight: "bold", size: 9pt, tracking: 1pt, fill: accent, upper(body))
 
-#let cover(art, title, sub, author) = page(margin: 0mm, numbering: none, background: image(art, width: 100%, height: 100%, fit: "cover"))[
-  #set text(hyphenate: false)
-  #set par(justify: false, leading: .25em)
-  #pad(x: 12mm, top: 10mm)[
-    #if author != "" { block(below: 4mm, text(font: sans, size: 14pt, author)) }
-    #text(size: 34pt, weight: "bold", title)
-    #v(2mm)
-    #block(width: 94%)[#text(font: sans, size: 13.5pt, sub)]
-  ]
-]
 #let titlepage(title, sub, author) = page(numbering: none)[
   #set par(justify: false, leading: .3em)
   #set text(hyphenate: false)
@@ -137,7 +127,7 @@
   }
   [#heading(level: 1, prefix + title) #label(id)]
 }
-#let contents() = context {
+#let contents(split: none) = context {
   let items = query(heading.where(level: 1))
   set text(size: 11pt, hyphenate: false)
   set par(leading: 2pt, spacing: 4pt, justify: false)
@@ -146,7 +136,7 @@
   let gap = 6pt
   for item in items {
     let name = str(item.label)
-    if name == "part-4" and items.len() > 40 {
+    if name == split {
       pagebreak()
       gap = 4pt
     }

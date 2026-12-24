@@ -1,0 +1,11 @@
+# Заполните аннотацию перед сборкой комплекта. Имя автора и название берутся из book.yml.
+annotation: ''
+# Блок «Об авторе» необязателен. Контакт выводится без ссылки.
+bio: ''
+channel: ''
+genres_suggested: []
+tags_suggested: []
+source_hosts: []
+age_rating: null
+price: null
+license: null

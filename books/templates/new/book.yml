@@ -1,0 +1,15 @@
+title: '{{TITLE}}'
+subtitle: ''
+author: '{{AUTHOR}}'
+lang: ru
+ragged_right: true
+scene_dir: assets/illustrations
+# cover: assets/cover/art.png
+# cover_template: assets/cover/cover.typ
+front: []
+parts:
+  - title: Часть I
+    chapters:
+      - manuscript/chapters/01-start.md
+appendices: []
+back: []

@@ -3,6 +3,7 @@ subtitle: Юмористическое руководство по миграц�
 author: Никита Рукавков
 lang: ru
 ragged_right: true
+contents_break_before_part: 4
 cover: assets/cover/escape.png
 cover_template: assets/cover/cover.typ
 scene_dir: assets/illustrations
