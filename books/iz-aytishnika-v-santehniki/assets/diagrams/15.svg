@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" role="img" aria-labelledby="title desc">
+<title id="title">Уровень воды после слива совпадает с нижним краем выхода из сифона</title>
+<desc id="desc">Глава 15. Учебная схема, размеры условны.</desc>
+<rect width="720" height="450" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="57" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">От раковины</text>
+<path d="M135 65V125M124 112L135 125L146 112" fill="none" stroke="#b54b1b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M90 69V274A150 150 0 0 0 390 274V188Q390 175 403 175H658M180 69V274A60 60 0 0 0 300 274V147Q300 85 362 85H658" fill="none" stroke="#193449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M93 175V274A147 147 0 0 0 387 274V175H303V274A63 63 0 0 1 177 274V175Z" fill="#afd6df" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M92 175H178M302 175H388" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M190 175H292M400 175H455" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 6"/>
+<path d="M454 130H626M612 120L626 130L612 140" fill="none" stroke="#b54b1b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<text x="528" y="55" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">К канализации</text>
+<path d="M400 175l36 45H467" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="400" cy="175" r="5" fill="#b54b1b" stroke="#b54b1b" stroke-width="2"/>
+<text x="478" y="228" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">Край перелива</text>
+<text x="495" y="310" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="700">Вода остаётся</text>
+<text x="495" y="341" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">в изгибе</text>
+<path d="M478 310h-37l-88 21" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="353" cy="331" r="4" fill="#193449" stroke="#193449" stroke-width="2"/>
+<path d="M113 282h20" fill="none" stroke="#193449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M159 351h20" fill="none" stroke="#193449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M290 368h20" fill="none" stroke="#193449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M337 256h20" fill="none" stroke="#193449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M130 242h20" fill="none" stroke="#193449" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

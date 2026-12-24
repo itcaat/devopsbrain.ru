@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="407" viewBox="0 0 720 407" role="img" aria-labelledby="title desc">
+<title id="title">Из-за косого реза до нужной длины не хватает четырёх миллиметров</title>
+<desc id="desc">Глава 14. Учебная схема, размеры условны.</desc>
+<rect width="720" height="407" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="360" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" fill="#193449" font-weight="700">Заготовка 320 мм</text>
+<path d="M44 47v22m0 -11H676m0 -11v22" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M39 64l10 -12M671 64l10 -12" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 76H676V140H44Z" fill="url(#hatch)" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 92H676V124H44Z" fill="#fffaf0" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 94V122" fill="none" stroke="#fffaf0" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M295 71l-18 74" fill="none" stroke="#fffaf0" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M295 71l-18 74" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M325 71l-18 74" fill="none" stroke="#fffaf0" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M325 71l-18 74" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M616 75H676V141H589Z" fill="#f1d2b7" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M616 75L589 141" fill="none" stroke="#b54b1b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M542 69V149" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="5 7"/>
+<path d="M603 110l-20 66H442" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="430" y="184" text-anchor="end" font-family="Arial, sans-serif" font-size="23" fill="#b54b1b" font-weight="700">Косой рез</text>
+<path d="M542 204v22m0 -11H676m0 -11v22" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537 221l10 -12M671 221l10 -12" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="609" y="249" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">9 мм</text>
+<text x="46" y="233" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">После исправления</text>
+<rect x="44" y="263" width="498" height="56" rx="0" fill="url(#hatch)" stroke="#193449" stroke-width="3"/>
+<rect x="44" y="276" width="498" height="30" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="2"/>
+<path d="M44 276V306M542 276V306" fill="none" stroke="#fffaf0" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M295 258l-18 66" fill="none" stroke="#fffaf0" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M295 258l-18 66" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M325 258l-18 66" fill="none" stroke="#fffaf0" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M325 258l-18 66" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 334v22m0 -11H542m0 -11v22" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M39 351l10 -12M537 351l10 -12" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="293" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Осталось 311 мм</text>
+<path d="M602 263V360" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M542 279v22m0 -11H602m0 -11v22" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M537 296l10 -12M597 296l10 -12" fill="none" stroke="#b54b1b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="650" y="299" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">4 мм</text>
+<text x="602" y="379" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#b54b1b" font-weight="700">Нужно 315</text>
+</svg>

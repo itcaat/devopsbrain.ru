@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="450" viewBox="0 0 720 450" role="img" aria-labelledby="title desc">
+<title id="title">Разрез по оси крепления. Канал сверления проходит глубже шурупа и достигает трубы</title>
+<desc id="desc">Глава 21. Учебная схема, размеры условны.</desc>
+<rect width="720" height="450" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<rect x="251" y="77" width="400" height="310" rx="0" fill="url(#hatch)" stroke="#193449" stroke-width="2"/>
+<rect x="224" y="77" width="27" height="310" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M224 143h27M224 301h27" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="415" y="77" width="110" height="310" rx="0" fill="#afd6df" stroke="#193449" stroke-width="4"/>
+<rect x="415" y="77" width="12" height="310" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="2"/>
+<rect x="513" y="77" width="12" height="310" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="2"/>
+<rect x="193" y="170" width="28" height="112" rx="6" fill="#78898b" stroke="#193449" stroke-width="3"/>
+<path d="M207 177V114H46" fill="none" stroke="#193449" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M43 95H214V110H43Z" fill="#afd6df" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="45" y="50" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Полка</text>
+<text x="237" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Плитка</text>
+<text x="470" y="50" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Труба ХВС</text>
+<rect x="214" y="211" width="198" height="30" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="2"/>
+<rect x="410" y="210" width="29" height="32" rx="0" fill="#afd6df" stroke="#afd6df" stroke-width="1"/>
+<path d="M401 210H427V204M401 242H427v6" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M175 197H193V217H324L352 226L324 235H193V255H175Z" fill="#f1d2b7" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M234 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M246 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M258 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M270 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M282 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M294 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M306 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M318 216l-7 20" fill="none" stroke="#193449" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="420" cy="225" r="17" fill="none" stroke="#b54b1b" stroke-width="4"/>
+<path d="M436 232L548 285H575" fill="none" stroke="#b54b1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="533" y="294" width="156" height="76" rx="6" fill="#fffaf0" stroke="#fffaf0" stroke-width="0"/>
+<text x="675" y="325" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">Пробой</text>
+<text x="675" y="355" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">стенки</text>
+<text x="36" y="332" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Крепёж</text>
+<path d="M175 261L128 306" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M303 246L331 412H372" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="387" y="421" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Канал сверления</text>
+</svg>

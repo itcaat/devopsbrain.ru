@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="640" viewBox="0 0 720 640" role="img" aria-labelledby="name desc">
+<title id="name">Два места уплотнения</title><desc id="desc">Сверху гайка прижимает прокладку между двумя плоскими поверхностями. Внизу уплотняющий материал заполняет пространство между витками.</desc>
+<defs>
+<pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fffaf0"/><path d="M0 9L9 0" stroke="#193449" stroke-width="1"/></pattern>
+<pattern id="braid" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#fffaf0"/><path d="M0 13L13 0M0 0L13 13" stroke="#193449" stroke-width="1.25"/></pattern>
+</defs>
+<rect width="720" height="640" fill="#fffaf0"/>
+<g fill="none" stroke="#193449" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<g transform="translate(0 165) rotate(0)">
+<text x="360" y="-123" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" stroke="none" fill="#193449">Прижим по торцу</text>
+<rect x="51" y="-25" width="618" height="50" rx="0" fill="#afd6df" stroke="none" stroke-width="0"/>
+<text x="357" y="8" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Вода</text>
+<g transform="scale(1 1)">
+<path d="M184 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H342V-25H51V-50Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M184 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H335V-76H184Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M335 -76H471V-47H425V-61H335" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M365 -25V-61H425V-42H669V-25Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M342 -25H365V-50H342Z" fill="#b54b1b" stroke="#b54b1b" stroke-width="1" />
+</g>
+<g transform="scale(1 -1)">
+<path d="M184 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H342V-25H51V-50Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M184 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H335V-76H184Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M335 -76H471V-47H425V-61H335" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M365 -25V-61H425V-42H669V-25Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M342 -25H365V-50H342Z" fill="#b54b1b" stroke="#b54b1b" stroke-width="1" />
+</g>
+<text x="119" y="-85" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Гайка</text>
+<path d="M177 -90H217L234 -76" fill="none" stroke="#193449" stroke-width="2" />
+<text x="547" y="-85" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Буртик</text>
+<path d="M507 -78L490 -54H403" fill="none" stroke="#193449" stroke-width="2" />
+<text x="351" y="130" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#b54b1b">Плоская прокладка</text>
+<path d="M353 49V104" fill="none" stroke="#b54b1b" stroke-width="2.5" />
+<text x="121" y="98" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Патрубок</text>
+<path d="M117 74V51" fill="none" stroke="#193449" stroke-width="2" />
+</g>
+<g transform="translate(0 475) rotate(0)">
+<text x="360" y="-123" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" stroke="none" fill="#193449">Уплотнение на резьбе</text>
+<rect x="51" y="-25" width="618" height="50" rx="0" fill="#afd6df" stroke="none" stroke-width="0"/>
+<rect x="484" y="-54" width="185" height="108" rx="0" fill="#afd6df" stroke="none" stroke-width="0"/>
+<text x="357" y="8" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Вода</text>
+<g transform="scale(1 1)">
+<path d="M224 -46l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H505V-25H51V-46Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M224 -54l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H669V-83H224Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M224 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10" fill="none" stroke="#b54b1b" stroke-width="6" />
+</g>
+<g transform="scale(1 -1)">
+<path d="M224 -46l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H505V-25H51V-46Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M224 -54l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10H669V-83H224Z" fill="url(#metal)" stroke="#193449" stroke-width="3" />
+<path d="M224 -50l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10l10 -10l10 10" fill="none" stroke="#b54b1b" stroke-width="6" />
+</g>
+<text x="152" y="-85" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Штуцер</text>
+<path d="M135 -75V-48" fill="none" stroke="#193449" stroke-width="2" />
+<text x="549" y="-101" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" stroke="none" fill="#193449">Муфта</text>
+<text x="360" y="136" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#b54b1b">Материал между витками</text>
+<path d="M354 61V109" fill="none" stroke="#b54b1b" stroke-width="2.5" />
+</g>
+</g></svg>

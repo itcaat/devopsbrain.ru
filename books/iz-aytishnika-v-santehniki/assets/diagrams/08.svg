@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" aria-labelledby="name desc">
+<title id="name">Что происходит при открытии второго крана</title><desc id="desc">Для примера через общий ввод идут 6 или 9 литров в минуту. Расход в умывальнике во втором случае принят равным пяти литрам в минуту.</desc>
+<defs>
+<pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fffaf0"/><path d="M0 9L9 0" stroke="#193449" stroke-width="1"/></pattern>
+<pattern id="braid" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#fffaf0"/><path d="M0 13L13 0M0 0L13 13" stroke="#193449" stroke-width="1.25"/></pattern>
+</defs>
+<rect width="720" height="390" fill="#fffaf0"/>
+<g fill="none" stroke="#193449" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<g transform="translate(0 0) rotate(0)">
+<text x="183" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" stroke="none" fill="#193449">Один кран</text>
+<text x="183" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" stroke="none" fill="#b54b1b">6 л/мин</text>
+<path d="M183 108V176H267V256" fill="none" stroke="#193449" stroke-width="12" />
+<path d="M183 108V176H267V256" fill="none" stroke="#afd6df" stroke-width="6" />
+<path d="M183 176H92V256" fill="none" stroke="#193449" stroke-width="6" />
+<circle cx="183" cy="176" r="6" fill="#193449" stroke="#193449" stroke-width="3"/>
+<g transform="translate(183 138) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(267 215) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<path d="M77 202L107 232M77 232L107 202" fill="none" stroke="#b54b1b" stroke-width="5" />
+<text x="92" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Умывальник</text>
+<text x="92" y="327" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">0 л/мин</text>
+<text x="267" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Мойка</text>
+<text x="267" y="327" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">6 л/мин</text>
+</g>
+<g transform="translate(354 0) rotate(0)">
+<text x="183" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" stroke="none" fill="#193449">Два крана</text>
+<text x="183" y="89" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" stroke="none" fill="#b54b1b">9 л/мин</text>
+<path d="M183 108V176H267V256" fill="none" stroke="#193449" stroke-width="12" />
+<path d="M183 108V176H267V256" fill="none" stroke="#afd6df" stroke-width="6" />
+<path d="M183 176H92V256" fill="none" stroke="#193449" stroke-width="12" />
+<path d="M183 176H92V256" fill="none" stroke="#afd6df" stroke-width="6" />
+<circle cx="183" cy="176" r="6" fill="#193449" stroke="#193449" stroke-width="3"/>
+<g transform="translate(183 138) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(267 215) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(92 215) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<text x="92" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Умывальник</text>
+<text x="92" y="327" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">5* л/мин</text>
+<text x="267" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Мойка</text>
+<text x="267" y="327" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">4 л/мин</text>
+</g>
+<path d="M360 16V340" fill="none" stroke="#8e9692" stroke-width="1" />
+<text x="360" y="375" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">* Расход умывальника взят для примера.</text>
+</g></svg>

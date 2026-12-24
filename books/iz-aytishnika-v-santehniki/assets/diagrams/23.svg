@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="466" viewBox="0 0 720 466" role="img" aria-labelledby="title desc">
+<title id="title">Размеры отсчитывают от отделанных поверхностей. Кран Х2 доступен через нижний люк из коридора</title>
+<desc id="desc">Глава 23. Учебная схема, размеры условны.</desc>
+<rect width="720" height="466" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="35" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Вид на стену со стороны ванной</text>
+<path d="M52 77V383H405M52 83H405V383" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="67" y="383" width="338" height="14" rx="0" fill="url(#hatch)" stroke="#193449" stroke-width="1"/>
+<path d="M324 373V231Q324 210 303 210H217" fill="none" stroke="#193449" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M324 373V231Q324 210 303 210H217" fill="none" stroke="#afd6df" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="217" cy="210" r="8" fill="#afd6df" stroke="#193449" stroke-width="3"/>
+<path d="M92 154H264Q251 201 213 201H141Q104 201 92 154Z" fill="#fffaf0" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M147 157V130Q148 121 159 121H180V131" fill="none" stroke="#193449" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M324 189V97" fill="none" stroke="#78898b" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 6"/>
+<path d="M53 92v22m0 -11H324m0 -11v22" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M48 109l10 -12M319 109l10 -12" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="226" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">До оси</text>
+<path d="M110 210V381M100 210H204M101 218L120 202M100 391L120 375" fill="none" stroke="#78898b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="129" y="287" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">От чистого</text>
+<text x="129" y="317" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">пола</text>
+<text x="264" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="700">ХВС</text>
+<text x="559" y="100" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Коридор</text>
+<rect x="470" y="124" width="186" height="96" rx="4" fill="url(#hatch)" stroke="#193449" stroke-width="3"/>
+<circle cx="633" cy="175" r="5" fill="#193449" stroke="#193449" stroke-width="2"/>
+<rect x="470" y="231" width="186" height="149" rx="4" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M490 303H636" fill="none" stroke="#193449" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M539 287l48 32v-32l-48 32Z" fill="#fffaf0" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="563" y="346" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#b54b1b" font-weight="700">Х2</text>
+<text x="561" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="700">Нижний люк</text>
+<text x="217" y="435" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="700">Левый угол и пол</text>
+</svg>

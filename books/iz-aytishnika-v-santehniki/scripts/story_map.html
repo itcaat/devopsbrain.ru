@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Из айтишника в сантехники · Карта сюжета</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192f43;--red:#a43b1d;--rule:#d8dfdf;--paper:#fbfaf5}
+body{margin:0;color:var(--ink);font:16px/1.45 Arial,sans-serif;background:var(--paper)}
+header{display:flex;gap:10px;align-items:center;padding:12px clamp(14px,2.4vw,48px);background:#142c40;position:sticky;top:0;z-index:3;flex-wrap:wrap}
+button,select{font:inherit;color:inherit;cursor:pointer;border:1px solid var(--rule);border-radius:7px;background:white;padding:8px 13px;max-width:100%}
+button:hover,button:focus-visible,select:hover{border-color:var(--red);color:var(--red)}
+:focus-visible{outline:3px solid #e8a648;outline-offset:2px}
+header select,header button{background:#203d54;color:#fff;border-color:#516679;font-size:14px;min-height:38px}
+header select{width:min(220px,19vw)}
+header button:hover,header button:focus-visible{background:#34546c;color:white;border-color:white}
+header span{font-size:14px;color:#e3edf2;margin-right:auto}
+#board{max-width:1770px;margin:auto}
+#viewport{overflow-x:auto}
+svg{display:block;width:100%;height:auto;min-width:1100px}
+.hit{cursor:pointer;outline:none}
+.hit:hover text:not([fill=white]),.hit:focus-visible text:not([fill=white]),.hit.active text:not([fill=white]){text-decoration:underline;font-weight:bold}
+.hit:focus-visible rect:first-child{stroke:#ad421c;stroke-width:2}
+.dim{opacity:.17}
+.dim:hover,.dim:focus-within{opacity:1}
+#tabs{padding:10px 2.5% 32px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+#tabs b,.label{font-size:12px;font-weight:bold;letter-spacing:1.6px;text-transform:uppercase;color:var(--red)}
+#tabs button,.chip{font-size:14px}
+aside{background:white;position:fixed;z-index:5;right:0;top:0;height:100dvh;width:min(460px,100%);box-shadow:-10px 0 50px #122c4522;overflow:auto;overscroll-behavior:contain;border-left:1px solid var(--rule)}
+aside nav{background:white;border-bottom:1px solid var(--rule);position:sticky;top:0;display:flex;justify-content:space-between;padding:12px 24px;align-items:center;gap:8px}
+nav button{font-size:14px}
+#close{margin-left:auto}
+#details{padding:28px 26px 56px}
+#details h2{font:700 28px/1.16 Georgia,serif;margin:12px 0}
+#details h3{margin:26px 0 10px;font-size:17px}
+#details p{margin:10px 0 14px}
+#details small{display:block;color:#546679;font-size:14px}
+.item{display:flex;align-items:baseline;text-align:left;width:100%;gap:11px;margin-top:8px;font-size:15px;line-height:1.35;padding:12px 10px}
+.item b{background:var(--ink);color:white;min-width:33px;padding:4px 5px;text-align:center;border-radius:20px;font-size:13px;flex-shrink:0}
+.item small{margin-top:5px}
+.chip{display:inline-block;margin:4px 4px 0 0;padding:5px 9px}
+nav button:disabled{opacity:.42;cursor:default}
+#mobile{display:none}
+@media(min-width:1450px){body.open #board{margin-right:460px}body.open header{padding-right:480px}body.open svg{min-width:965px}body.open header span{display:none}}
+@media(max-width:1100px){header span{display:none}header select{width:24vw}}
+@media(max-width:750px){
+header{display:grid;grid-template-columns:1fr 1fr;padding:9px;gap:6px}
+header select,header button{width:100%;min-width:0;font-size:14px}
+#mobile{display:block;padding:18px 16px}
+#mobile h1{font:700 29px/1.18 Georgia,serif;margin:7px 0}
+#mobile p{color:#536679;margin:8px 0 16px;font-size:14px}
+#mobile button{margin:3px 4px 3px 0}
+#viewport{border-top:1px solid var(--rule)}
+#tabs{padding:12px 15px 25px}
+aside nav{padding:10px 14px}#details{padding:22px 18px 50px}}
+@media print{header,#mobile,aside,#tabs{display:none!important}body.open #board{margin:0}svg{min-width:0;width:100%}.dim{opacity:1}#viewport{overflow:visible}@page{size:landscape;margin:7mm}}
+</style>
+<header>
+<span>Выберите номер главы или название линии</span>
+<select id="chapter" aria-label="Глава или приложение"></select>
+<select id="route" aria-label="Сюжетная линия"></select>
+<select id="person" aria-label="Персонаж"></select>
+<button id="reset">Вся карта</button>
+</header>
+<main id="board">
+<section id="mobile"><div class="label">Карта сюжета</div><h1>Из айтишника в сантехники</h1><p>Выберите линию или листайте схему по горизонтали. Нажмите номер главы, чтобы увидеть связи.</p><div id="shortcuts"></div></section>
+<div id="viewport"><!--MAP--></div>
+<section id="tabs"><b>Приложения</b></section>
+</main>
+<aside aria-label="Подробности" hidden>
+<nav><button id="back">← Назад</button><button id="close">Закрыть ×</button></nav>
+<section id="details" aria-live="polite"></section>
+</aside>
+<script>
+const {chapters:C,routes:R,extra:E,practice:P}=/*DATA*/;
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)];
+const details=$('#details'),panel=$('aside'),historyStack=[];
+const names=['Словарь','Путь ученика','Инструменты','Отключение воды','Разбор аварии','Упражнения','Собеседование'];
+const cast=[...new Set(C.flatMap(c=>c.people))].sort((a,b)=>a.localeCompare(b,'ru'));
+const label=i=>i===0?'Предисловие':i<34?'Глава '+i:'Приложение '+(i-33);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function select(key,first,options){
+ const el=$('#'+key); el.add(new Option(first,''));
+ options.forEach((v,i)=>el.add(new Option(v,String(i))));
+ el.onchange=()=>{if(el.value===''){clear();return}openInfo(key,+el.value)};
+}
+select('chapter','Главы и приложения',C.map((c,i)=>i?c.number+' · '+c.title:c.title));
+select('route','Сюжетные линии',R.map(r=>r[0]));
+select('person','Персонажи',cast);
+function chip(kind,i,name,color=''){return '<button class="chip" data-'+kind+'="'+i+'" style="color:'+color+'">'+esc(name)+'</button>'}
+function item(i,note='',alias=''){
+ return '<button class="item" data-chapter="'+i+'"><b>'+C[i].number+'</b><span>'+esc(alias||C[i].title)+(note?'<small>'+esc(note)+'</small>':'')+'</span></button>'
+}
+function heading(t){return '<h3>'+esc(t)+'</h3>'}
+function title(k,t,p){return '<div class="label">'+esc(k)+'</div><h2>'+esc(t)+'</h2><p>'+esc(p)+'</p>'}
+$('#tabs').insertAdjacentHTML('beforeend',names.map((n,j)=>chip('chapter',34+j,'П'+(j+1)+' · '+n)).join(''));
+$('#shortcuts').innerHTML=R.map((r,j)=>chip('route',j,r[0],r[2])).join('');
+let returnFocus;
+function resetMarks(){
+ all('.dim,.active').forEach(el=>el.classList.remove('dim','active'));
+ all('select').forEach(el=>el.value='');
+}
+function clear(){
+ panel.hidden=true; document.body.classList.remove('open'); historyStack.length=0; resetMarks();
+ if(returnFocus?.focus) returnFocus.focus({preventScroll:true}); returnFocus=null;
+}
+function openInfo(kind,i,remember=true){
+ if(panel.hidden)returnFocus=document.activeElement;
+ if(remember)historyStack.push([kind,i]);
+ resetMarks();let html='',highlight=new Set(),focus=new Set();
+ if(kind!=='echo')$('#'+kind).value=String(i);
+ if(kind==='chapter'){
+  const c=C[i];focus.add(i);highlight.add(i);
+  html=title(label(i),c.title,c.summary);
+  if(i && i<=33)html+='<small>'+esc(c.group)+'</small>';
+  if(c.people.length)html+=heading('Герои эпизода')+c.people.map(x=>chip('person',cast.indexOf(x),x)).join('');
+  if(i>33){
+   html+=heading('Связанные главы')+P[i-34].map(n=>item(n)).join('');P[i-34].forEach(n=>highlight.add(n));
+  }else{
+   const linked=E.filter(([a,b])=>a===i||b===i);
+   if(linked.length)html+=heading('Что связывает главы')+linked.map(([a,b,t,p])=>{
+    const n=i===a?b:a;highlight.add(n);return item(n,p,(n<i?'← ':'→ ')+t)
+   }).join('');
+   html+=heading('По сюжетным линиям');
+   R.forEach(([name,_,color,summary,stops],r)=>{
+    const at=stops.findIndex(([n])=>n===i);if(at<0)return;
+    html+=chip('route',r,name,color);
+    for(const k of [at-1,at+1]){
+     if(!stops[k])continue;
+     const [n,cap]=stops[k];highlight.add(n);
+     html+=item(n,'',(n<i?'← ':'→ ')+(cap||'Снова у мойки').replace('|',' '));
+    }
+   });
+   const apps=P.flatMap((ns,j)=>ns.includes(i)?[item(34+j)]:[]);if(apps.length) html+=heading('К практике')+apps.join('');
+  }
+ }else if(kind==='route'){
+  const [name,people,color,summary,stops]=R[i];
+  html=title('Сюжетная линия',name,summary)+'<small>'+esc(people)+'</small>';
+  for(const [n,cap] of stops){highlight.add(n);html+=item(n,C[n].summary,cap.replace('|',' ')||'Снова у мойки')}
+ }else if(kind==='person'){
+  const who=cast[i];
+  const ids=C.flatMap((c,n)=>c.people.includes(who)?[n]:[]);
+  html=title('Персонажи',who,'Ключевые эпизоды и воспоминания Саши в порядке чтения.');
+  ids.forEach(n=>{highlight.add(n);html+=item(n,C[n].summary)});
+ }else{
+  const [a,b,t,p]=E[i];focus=new Set([a,b]);highlight=new Set([a,b]);
+  html=title('Связь глав',t,p)+item(a,C[a].summary)+item(b,C[b].summary);
+ }
+ all('svg [data-chapter]').forEach(el=>{const n=Number(el.dataset.chapter);
+  el.classList.toggle('dim',!highlight.has(n));el.classList.toggle('active',focus.has(n))});
+ all('[data-track]').forEach(el=>{const j=+el.dataset.track;
+  if(kind==='route')el.classList.toggle('dim',i!==j);
+  else if(kind==='chapter'&&i<34 && R[j][4].some(([n])=>n===i))el.querySelector('.route').classList.add('active');
+ });
+ details.innerHTML=html;panel.hidden=false;document.body.classList.add('open');
+ $('#back').disabled=historyStack.length<2;panel.scrollTop=0;$('#close').focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{
+ const hit=e.target.closest('[data-chapter],[data-route],[data-person],[data-echo]');
+ if(!hit)return;
+ for(const k of ['chapter','route','person','echo'])if(hit.dataset[k]!==undefined){openInfo(k,+hit.dataset[k]);break}
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape')clear();
+ if(e.target.matches('svg .hit')&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.dispatchEvent(new MouseEvent('click',{bubbles:true}))}
+});
+$('#close').onclick=clear;$('#reset').onclick=clear;
+$('#back').onclick=()=>{if(historyStack.length<2)return;historyStack.pop();openInfo(...historyStack.at(-1),false)};
+</script>
+</html>

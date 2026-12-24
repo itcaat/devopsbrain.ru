@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="762" viewBox="0 0 720 762" role="img" aria-labelledby="name desc">
+<title id="name">Тройники и коллектор на плане квартиры</title><desc id="desc">Холодное водоснабжение после узла учёта. В первом варианте два крана на ветках, во втором четыре крана на коллекторе. Условные маршруты.</desc>
+<defs>
+<pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fffaf0"/><path d="M0 9L9 0" stroke="#193449" stroke-width="1"/></pattern>
+<pattern id="braid" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#fffaf0"/><path d="M0 13L13 0M0 0L13 13" stroke="#193449" stroke-width="1.25"/></pattern>
+</defs>
+<rect width="720" height="762" fill="#fffaf0"/>
+<g fill="none" stroke="#193449" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<g transform="translate(0 62) rotate(0)">
+<text x="360" y="-23" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" stroke="none" fill="#b54b1b">Три тройника и два крана на ветвях</text>
+<path d="M24 0H696V298H24ZM518 0V298" fill="none" stroke="#8e9692" stroke-width="2" />
+<text x="44" y="34" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#193449">Санузел</text>
+<text x="608" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#193449">Кухня</text>
+<circle cx="94" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="94" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Душ</text>
+<circle cx="260" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="260" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Умывальник</text>
+<circle cx="425" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="425" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Бачок</text>
+<circle cx="611" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="611" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Мойка</text>
+<text x="359" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">От ввода</text>
+<path d="M359 48V91H611V225M359 91H260V166H94V225M260 166H425V225M201 166V196H260V225" fill="none" stroke="#193449" stroke-width="12" />
+<path d="M359 48V91H611V225M359 91H260V166H94V225M260 166H425V225M201 166V196H260V225" fill="none" stroke="#afd6df" stroke-width="6" />
+<circle cx="359" cy="91" r="6" fill="#193449" stroke="#193449" stroke-width="3"/>
+<circle cx="260" cy="166" r="6" fill="#193449" stroke="#193449" stroke-width="3"/>
+<circle cx="201" cy="166" r="6" fill="#193449" stroke="#193449" stroke-width="3"/>
+<g transform="translate(309 91) rotate(0)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(437 91) rotate(0)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(359 61) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(148 166) rotate(180)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(340 166) rotate(0)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(611 160) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(234 196) rotate(0)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+</g>
+<g transform="translate(0 442) rotate(0)">
+<text x="360" y="-23" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" stroke="none" fill="#b54b1b">Коллектор с четырьмя кранами</text>
+<path d="M24 0H696V298H24ZM518 0V298" fill="none" stroke="#8e9692" stroke-width="2" />
+<text x="44" y="34" text-anchor="start" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#193449">Санузел</text>
+<text x="608" y="34" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#193449">Кухня</text>
+<circle cx="94" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="94" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Душ</text>
+<circle cx="260" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="260" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Умывальник</text>
+<circle cx="425" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="425" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Бачок</text>
+<circle cx="611" cy="234" r="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<text x="611" y="273" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">Мойка</text>
+<text x="359" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="400" stroke="none" fill="#193449">От ввода</text>
+<path d="M359 48V89M208 99V183H94V225M260 99V225M425 99V225M477 99V183H611V225" fill="none" stroke="#193449" stroke-width="12" />
+<path d="M359 48V89M208 99V183H94V225M260 99V225M425 99V225M477 99V183H611V225" fill="none" stroke="#afd6df" stroke-width="6" />
+<rect x="180" y="79" width="323" height="25" rx="7" fill="#afd6df" stroke="#193449" stroke-width="3"/>
+<g transform="translate(208 139) rotate(90)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(260 139) rotate(90)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(425 139) rotate(90)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(477 139) rotate(90)">
+<path d="M-16 -11L16 11V-11L-16 11Z" fill="#fffaf0" stroke="#b54b1b" stroke-width="3.8" />
+</g>
+<g transform="translate(359 60) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(151 183) rotate(180)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(260 191) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(425 191) rotate(90)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+<g transform="translate(550 183) rotate(0)">
+<path d="M-9 -9L8 0L-9 9Z" fill="#193449" stroke="#193449" stroke-width="1" />
+</g>
+</g>
+</g></svg>

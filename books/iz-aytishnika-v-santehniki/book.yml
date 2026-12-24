@@ -1,0 +1,105 @@
+title: Из айтишника в сантехники
+subtitle: Юмористическое руководство по миграции из цифрового мира в физический
+author: Никита Рукавков
+lang: ru
+ragged_right: true
+cover: assets/cover/escape.png
+cover_template: assets/cover/cover.typ
+scene_dir: assets/illustrations
+front:
+- manuscript/front/foreword.md
+parts:
+- title: I. Кризис цифрового существования
+  image: assets/illustrations/part-1.png
+  chapters:
+  - manuscript/chapters/01-kubernetes-i-smesitel.md
+  - manuscript/chapters/02-polka.md
+  - manuscript/chapters/03-dezhurstvo.md
+  - manuscript/chapters/04-pomoshchnik.md
+  - manuscript/chapters/05-zarabotok.md
+- title: II. Знакомство с новым стеком технологий
+  image: assets/illustrations/part-2.png
+  chapters:
+  - manuscript/chapters/06-hardware.md
+  - manuscript/chapters/07-vodosnabzhenie.md
+  - manuscript/chapters/08-tcp-ip.md
+  - manuscript/chapters/09-legacy.md
+  - manuscript/chapters/10-dependency-management.md
+  - manuscript/chapters/11-razvodka.md
+- title: III. Первые изменения в продакшене
+  image: assets/illustrations/part-3.png
+  chapters:
+  - manuscript/chapters/12-smesitel.md
+  - manuscript/chapters/13-uplotnenie.md
+  - manuscript/chapters/14-truby.md
+  - manuscript/chapters/15-sifon.md
+  - manuscript/chapters/16-dush.md
+  - manuscript/chapters/17-ispytanie.md
+- title: IV. Site Reliability Plumbing
+  image: assets/illustrations/part-4.png
+  chapters:
+  - manuscript/chapters/18-datchik.md
+  - manuscript/chapters/19-vetvi.md
+  - manuscript/chapters/20-zvonok.md
+  - manuscript/chapters/21-plitka.md
+  - manuscript/chapters/22-razbor.md
+  - manuscript/chapters/23-peredacha.md
+- title: V. От инженера к ремесленнику
+  image: assets/illustrations/part-5.png
+  chapters:
+  - manuscript/chapters/24-pervyi-zakaz.md
+  - manuscript/chapters/25-npd.md
+  - manuscript/chapters/26-smeta.md
+  - manuscript/chapters/27-zaodno.md
+  - manuscript/chapters/28-brigada.md
+  - manuscript/chapters/29-avtomatizatsiya.md
+- title: VI. Жизнь после IT
+  image: assets/illustrations/part-6.png
+  chapters:
+  - manuscript/chapters/30-spina.md
+  - manuscript/chapters/31-ponedelnik.md
+  - manuscript/chapters/32-mesyats.md
+  - manuscript/chapters/33-prilozhenie.md
+appendices:
+- manuscript/appendices/01-glossary.md
+- manuscript/appendices/02-marshrut.md
+- manuscript/appendices/03-instrumenty.md
+- manuscript/appendices/04-soglasovaniya.md
+- manuscript/appendices/05-postmortem.md
+- manuscript/appendices/06-praktika.md
+- manuscript/appendices/07-interview.md
+back:
+- manuscript/back/sources.md
+- manuscript/back/back-cover.md
+checks:
+  toc: true
+  parts: 6
+  chapters: 33
+  appendices: 7
+  illustrated: true
+# Чуть плотнее набрать главы с короткой последней страницей.
+compact:
+- 01-kubernetes-i-smesitel
+- 05-zarabotok
+- 07-vodosnabzhenie
+- 10-dependency-management
+- 15-sifon
+- 19-vetvi
+- 24-pervyi-zakaz
+- 25-npd
+- 27-zaodno
+- 28-brigada
+- 31-ponedelnik
+- 33-prilozhenie
+- 01-glossary
+- 06-praktika
+# Сохранить концовку сцены и реплику после таблицы на той же странице.
+tight:
+- foreword
+- 22-razbor
+- 23-peredacha
+- 26-smeta
+- 02-marshrut
+# Заключительный раздел приложения начинается на отдельной странице.
+forms:
+  05-postmortem: Чистый бланк

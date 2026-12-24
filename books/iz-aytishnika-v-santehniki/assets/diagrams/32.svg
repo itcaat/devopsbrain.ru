@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="385" viewBox="0 0 720 385" font-family="Arial, sans-serif">
+<title>Четыре отрезка тридцатидневного опыта</title>
+<rect width="720" height="385" fill="#fffaf0"/>
+<rect x="22" y="50" width="64" height="39" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="54" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">1</text>
+<rect x="97" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="129" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">2</text>
+<rect x="172" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="204" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">3</text>
+<rect x="247" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="279" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">4</text>
+<rect x="322" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="354" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">5</text>
+<rect x="397" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="429" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">6</text>
+<rect x="472" y="50" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="504" y="78" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">7</text>
+<text x="22" y="34" text-anchor="start" font-size="24" font-weight="700" fill="#193449">Как проходит неделя?</text>
+<rect x="22" y="142" width="64" height="39" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="54" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">8</text>
+<rect x="97" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="129" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">9</text>
+<rect x="172" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="204" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">10</text>
+<rect x="247" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="279" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">11</text>
+<rect x="322" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="354" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">12</text>
+<rect x="397" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="429" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">13</text>
+<rect x="472" y="142" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="504" y="170" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">14</text>
+<text x="22" y="126" text-anchor="start" font-size="24" font-weight="700" fill="#193449">Освободить вечер</text>
+<rect x="22" y="234" width="64" height="39" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="54" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">15</text>
+<rect x="97" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="129" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">16</text>
+<rect x="172" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="204" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">17</text>
+<rect x="247" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="279" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">18</text>
+<rect x="322" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="354" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">19</text>
+<rect x="397" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="429" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">20</text>
+<rect x="472" y="234" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="504" y="262" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">21</text>
+<text x="22" y="218" text-anchor="start" font-size="24" font-weight="700" fill="#193449">Повторить занятие</text>
+<rect x="22" y="326" width="64" height="39" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="54" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">22</text>
+<rect x="97" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="129" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">23</text>
+<rect x="172" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="204" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">24</text>
+<rect x="247" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="279" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">25</text>
+<rect x="322" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="354" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">26</text>
+<rect x="397" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="429" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">27</text>
+<rect x="472" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="504" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">28</text>
+<rect x="547" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="579" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">29</text>
+<rect x="622" y="326" width="64" height="39" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="654" y="354" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">30</text>
+<text x="22" y="310" text-anchor="start" font-size="24" font-weight="700" fill="#193449">Сверить ожидания с работой</text>
+</svg>

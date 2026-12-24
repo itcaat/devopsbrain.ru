@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="462" viewBox="0 0 720 462" role="img" aria-labelledby="title desc">
+<title id="title">План дна тумбы сверху. Вода слева от перегородки не достигла датчика справа</title>
+<desc id="desc">Глава 18. Учебная схема, размеры условны.</desc>
+<rect width="720" height="462" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="360" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Задняя стенка</text>
+<rect x="51" y="64" width="618" height="331" rx="0" fill="url(#hatch)" stroke="#193449" stroke-width="3"/>
+<rect x="64" y="78" width="592" height="304" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M64 78H355V156Q330 243 267 201C228 177 260 271 186 261S153 312 103 274Q80 252 64 269Z" fill="#afd6df" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="355" y="78" width="19" height="256" rx="0" fill="url(#hatch)" stroke="#193449" stroke-width="3"/>
+<circle cx="145" cy="135" r="41" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<circle cx="145" cy="135" r="24" fill="url(#hatch)" stroke="#193449" stroke-width="3"/>
+<text x="235" y="132" text-anchor="start" font-family="Arial, sans-serif" font-size="26" fill="#193449" font-weight="700">Лужа</text>
+<path d="M112 154L83 170V305H100" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="110" y="313" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">Отверстие</text>
+<text x="110" y="343" text-anchor="start" font-family="Arial, sans-serif" font-size="23" fill="#193449" font-weight="400">для трубы</text>
+<text x="511" y="128" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Перегородка</text>
+<path d="M433 142l-69 45" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="364" cy="187" r="4" fill="#193449" stroke="#193449" stroke-width="2"/>
+<rect x="536" y="273" width="95" height="80" rx="10" fill="#fffaf0" stroke="#b54b1b" stroke-width="4"/>
+<circle cx="551" cy="288" r="5" fill="#b54b1b" stroke="#b54b1b" stroke-width="2"/>
+<circle cx="551" cy="338" r="5" fill="#b54b1b" stroke="#b54b1b" stroke-width="2"/>
+<circle cx="616" cy="288" r="5" fill="#b54b1b" stroke="#b54b1b" stroke-width="2"/>
+<circle cx="616" cy="338" r="5" fill="#b54b1b" stroke="#b54b1b" stroke-width="2"/>
+<text x="584" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">Датчик</text>
+<text x="584" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#b54b1b" font-weight="400">сухой</text>
+<text x="360" y="438" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Дверцы</text>
+</svg>

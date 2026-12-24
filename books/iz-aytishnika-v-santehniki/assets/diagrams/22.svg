@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="476" viewBox="0 0 720 476" role="img" aria-labelledby="title desc">
+<title id="title">Между первым известным наблюдением воды и звонком Вере прошло не меньше трёх минут</title>
+<desc id="desc">Глава 22. Учебная схема, размеры условны.</desc>
+<rect width="720" height="476" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<path d="M133 41V439" fill="none" stroke="#78898b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="133" cy="43" r="8" fill="#fffaf0" stroke="#193449" stroke-width="4"/>
+<text x="103" y="51" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">09:08</text>
+<text x="164" y="51" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">На снимке полка уже висит</text>
+<circle cx="133" cy="109" r="8" fill="#fffaf0" stroke="#b54b1b" stroke-width="4"/>
+<text x="103" y="117" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:09</text>
+<text x="164" y="117" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Нина уже заметила воду</text>
+<circle cx="133" cy="175" r="8" fill="#193449" stroke="#b54b1b" stroke-width="4"/>
+<text x="103" y="183" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:12</text>
+<text x="164" y="183" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Нина звонит Вере</text>
+<circle cx="133" cy="241" r="8" fill="#193449" stroke="#193449" stroke-width="4"/>
+<text x="103" y="249" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:13</text>
+<text x="164" y="249" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Вызовы в 112 и аварийную</text>
+<circle cx="133" cy="307" r="8" fill="#193449" stroke="#193449" stroke-width="4"/>
+<text x="103" y="315" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:15</text>
+<text x="164" y="315" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Записан номер заявки 184</text>
+<circle cx="133" cy="373" r="8" fill="#193449" stroke="#193449" stroke-width="4"/>
+<text x="103" y="381" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:27</text>
+<text x="164" y="381" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Мастер сообщил об отключении ХВС</text>
+<circle cx="133" cy="439" r="8" fill="#193449" stroke="#193449" stroke-width="4"/>
+<text x="103" y="447" text-anchor="end" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">10:41</text>
+<text x="164" y="447" text-anchor="start" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Внизу всё ещё капает</text>
+<path d="M656 109h17v66h-17" fill="none" stroke="#b54b1b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="634" y="150" text-anchor="end" font-family="Arial, sans-serif" font-size="23" fill="#b54b1b" font-weight="700">≥ 3 мин</text>
+</svg>

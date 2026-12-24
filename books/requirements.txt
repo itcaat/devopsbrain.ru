@@ -1,0 +1,4 @@
+PyYAML==6.0.5
+pypandoc_binary==1.17
+typst==0.15.2
+PyMuPDF==2.3

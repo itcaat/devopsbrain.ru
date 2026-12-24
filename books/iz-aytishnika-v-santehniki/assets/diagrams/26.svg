@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="325" viewBox="0 0 720 325" font-family="Arial, sans-serif">
+<title>Условная смета после согласования второй схемы</title>
+<rect width="720" height="325" fill="#fffaf0"/>
+<path d="M46 35V285" stroke="#193449" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<circle cx="46" cy="36" r="8" fill="#193449"/>
+<text x="75" y="44" text-anchor="start" font-size="25" font-weight="400" fill="#193449">Осмотр и сверка</text>
+<text x="677" y="44" text-anchor="end" font-size="26" font-weight="400" fill="#193449">1 200 ₽</text>
+<circle cx="46" cy="119" r="8" fill="#193449"/>
+<text x="75" y="127" text-anchor="start" font-size="25" font-weight="400" fill="#193449">Первый лист</text>
+<text x="677" y="127" text-anchor="end" font-size="26" font-weight="400" fill="#193449">+ 600 ₽</text>
+<text x="75" y="163" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Здесь можно остановиться на 1 800 ₽</text>
+<circle cx="46" cy="202" r="8" fill="#b54b1b"/>
+<text x="75" y="210" text-anchor="start" font-size="25" font-weight="400" fill="#b54b1b">Зоя выбирает второй лист</text>
+<text x="677" y="210" text-anchor="end" font-size="26" font-weight="400" fill="#193449">+ 600 ₽</text>
+<circle cx="46" cy="285" r="8" fill="#193449"/>
+<text x="75" y="293" text-anchor="start" font-size="25" font-weight="700" fill="#193449">К оплате за оба этапа</text>
+<text x="677" y="293" text-anchor="end" font-size="26" font-weight="700" fill="#193449">2 400 ₽</text>
+<path d="M74 251H677" stroke="#193449" stroke-width="2" fill="none" stroke-dasharray="none"/>
+</svg>

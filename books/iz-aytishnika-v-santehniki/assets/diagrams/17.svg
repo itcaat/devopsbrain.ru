@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-labelledby="title desc">
+<title id="title">На листе осмотра и в акте указаны разные секции здания</title>
+<desc id="desc">Глава 17. Учебная схема, размеры условны.</desc>
+<rect width="720" height="368" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="45" y="48" text-anchor="start" font-family="Arial, sans-serif" font-size="26" fill="#193449" font-weight="700">Лист осмотра</text>
+<text x="677" y="48" text-anchor="end" font-family="Arial, sans-serif" font-size="26" fill="#193449" font-weight="700">Акт испытания</text>
+<rect x="37" y="77" width="292" height="257" rx="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M42 135h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M42 196h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M42 257h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<rect x="391" y="77" width="292" height="257" rx="8" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M396 135h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M396 196h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M396 257h282" fill="none" stroke="#78898b" stroke-width="1" stroke-linejoin="round" stroke-linecap="round" />
+<text x="183" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">Секция Б</text>
+<text x="183" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Этаж 2</text>
+<text x="183" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Тройник</text>
+<text x="183" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">После замены</text>
+<text x="537" y="118" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#b54b1b" font-weight="700">Секция В</text>
+<text x="537" y="179" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Этаж 2</text>
+<text x="537" y="240" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Давление, время</text>
+<text x="537" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Результат</text>
+<path d="M343 99h34M343 113h34M348 126l24 -40" fill="none" stroke="#b54b1b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="368" viewBox="0 0 720 368" role="img" aria-labelledby="title desc">
+<title id="title">Бачок и душ делят участок холодной воды до тройника</title>
+<desc id="desc">Глава 16. Учебная схема, размеры условны.</desc>
+<rect width="720" height="368" fill="#fffaf0"/>
+<defs><pattern id="hatch" width="11" height="11" patternUnits="userSpaceOnUse"><path d="M-1 1L1 -1M0 11L11 0M10 12L12 10" stroke="#78898b" stroke-width="1.5"/></pattern></defs>
+<text x="34" y="42" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Холодная</text>
+<text x="34" y="336" text-anchor="start" font-family="Arial, sans-serif" font-size="25" fill="#b54b1b" font-weight="700">Горячая</text>
+<path d="M44 85H395Q425 85 425 115V147" fill="none" stroke="#193449" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 85H395Q425 85 425 115V147" fill="none" stroke="#afd6df" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M44 286H395Q425 286 425 256V225" fill="none" stroke="#b54b1b" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 85V198" fill="none" stroke="#193449" stroke-width="12" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M219 85V198" fill="none" stroke="#afd6df" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="219" cy="85" r="9" fill="#afd6df" stroke="#193449" stroke-width="3"/>
+<path d="M45 62h80M113 52l12 10 -12 10M45 263h80M113 253l12 10 -12 10" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M193 100v59M184 147l9 12 9 -12" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="220" y="42" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="400">Тройник</text>
+<rect x="137" y="199" width="164" height="50" rx="7" fill="#afd6df" stroke="#193449" stroke-width="3"/>
+<text x="219" y="232" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Бачок</text>
+<path d="M133 199H305" fill="none" stroke="#193449" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" />
+<circle cx="425" cy="186" r="45" fill="#fffaf0" stroke="#193449" stroke-width="4"/>
+<path d="M400 187h50M425 162v50" fill="none" stroke="#193449" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M475 186H616Q643 186 643 212V226" fill="none" stroke="#193449" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M608 242Q643 204 678 242Z" fill="#afd6df" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M616 254l-9 24" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M634 254l-9 24" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M652 254l-9 24" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<path d="M670 254l-9 24" fill="none" stroke="#193449" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+<text x="529" y="336" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#193449" font-weight="700">Ручной смеситель</text>
+<path d="M466 312l-9 -74" fill="none" stroke="#193449" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+<text x="615" y="137" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" fill="#193449" font-weight="700">Душ</text>
+</svg>

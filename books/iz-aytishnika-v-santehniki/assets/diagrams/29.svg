@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="359" viewBox="0 0 720 359" font-family="Arial, sans-serif">
+<title>Труд и подписки при трёх способах вести заявки</title>
+<rect width="720" height="359" fill="#fffaf0"/>
+<text x="20" y="35" text-anchor="start" font-size="24" font-weight="700" fill="#193449">60 заявок за месяц</text>
+<text x="696" y="35" text-anchor="end" font-size="23" font-weight="400" fill="#193449">Условные затраты, ₽</text>
+<text x="20" y="100" text-anchor="start" font-size="23" font-weight="400" fill="#193449">Бумага</text>
+<rect x="155" y="72" width="350.0" height="41" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="330.0" y="101" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">4200</text>
+<text x="696" y="101" text-anchor="end" font-size="24" font-weight="700" fill="#193449">4200</text>
+<text x="20" y="178" text-anchor="start" font-size="23" font-weight="400" fill="#193449">CRM</text>
+<rect x="155" y="150" width="250.0" height="41" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="280.0" y="179" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">3000</text>
+<rect x="405.0" y="150" width="100.0" height="41" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="455.0" y="179" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">1200</text>
+<text x="696" y="179" text-anchor="end" font-size="24" font-weight="700" fill="#193449">4200</text>
+<text x="20" y="256" text-anchor="start" font-size="23" font-weight="400" fill="#193449">CRM и AI</text>
+<rect x="155" y="228" width="300.0" height="41" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="305.0" y="257" text-anchor="middle" font-size="23" font-weight="400" fill="#fffaf0">3600</text>
+<rect x="455.0" y="228" width="150.0" height="41" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="530.0" y="257" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">1800</text>
+<text x="696" y="257" text-anchor="end" font-size="24" font-weight="700" fill="#193449">5400</text>
+<rect x="22" y="310" width="24" height="24" fill="#193449" stroke="none" stroke-width="2"/>
+<text x="60" y="331" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Время Иры по 600 ₽/ч</text>
+<rect x="400" y="310" width="24" height="24" fill="#afd6df" stroke="none" stroke-width="2"/>
+<text x="438" y="331" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Оплата сервисов</text>
+</svg>

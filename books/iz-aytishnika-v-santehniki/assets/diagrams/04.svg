@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="378" viewBox="0 0 720 378" font-family="Arial, sans-serif">
+<title>Узкий и общий план одного участка подводки</title>
+<rect width="720" height="378" fill="#fffaf0"/>
+<text x="153" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#193449">В кадре</text>
+<text x="499" y="36" text-anchor="middle" font-size="26" font-weight="700" fill="#193449">За краем кадра</text>
+<path d="M145 134v140" stroke="#193449" stroke-width="34" fill="none" stroke-dasharray="none"/>
+<path d="M145 134v140" stroke="#e3e3dc" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M131 136l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 148l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 160l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 172l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 184l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 196l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 208l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 220l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 232l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 244l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M131 256l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<rect x="123" y="258" width="44" height="42" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<rect x="114" y="300" width="62" height="38" fill="#f3ead6" stroke="#193449" stroke-width="2"/>
+<rect x="129" y="300" width="32" height="38" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<path d="M163 199q-30 44 0 44q30 0 0 -44Z" stroke="#193449" stroke-width="2" fill="#afd6df" stroke-dasharray="none"/>
+<path d="M455 134v140" stroke="#193449" stroke-width="34" fill="none" stroke-dasharray="none"/>
+<path d="M455 134v140" stroke="#e3e3dc" stroke-width="29" fill="none" stroke-dasharray="none"/>
+<path d="M441 136l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 148l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 160l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 172l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 184l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 196l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 208l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 220l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 232l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 244l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<path d="M441 256l28 12m0 -12l-28 12" stroke="#193449" stroke-width="1.3" fill="none" stroke-dasharray="none"/>
+<rect x="433" y="258" width="44" height="42" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<rect x="424" y="300" width="62" height="38" fill="#f3ead6" stroke="#193449" stroke-width="2"/>
+<rect x="439" y="300" width="32" height="38" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<path d="M473 199q-30 44 0 44q30 0 0 -44Z" stroke="#193449" stroke-width="2" fill="#afd6df" stroke-dasharray="none"/>
+<path d="M455 134V85" stroke="#193449" stroke-width="33" fill="none" stroke-dasharray="none"/>
+<path d="M455 134V85" stroke="#d8d1c1" stroke-width="28" fill="none" stroke-dasharray="none"/>
+<rect x="324" y="73" width="262" height="13" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<rect x="404" y="55" width="102" height="18" fill="#d8d1c1" stroke="#193449" stroke-width="2"/>
+<path d="M32 135H235V356H32ZM350 135H553V356H350Z" stroke="#b54b1b" stroke-width="3" fill="none" stroke-dasharray="10 7"/>
+<path d="M170 226H221" stroke="#193449" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="174" y="213" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Капля</text>
+<path d="M481 111H558" stroke="#193449" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="564" y="117" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Верх</text>
+<path d="M481 185H541" stroke="#193449" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="571" y="190" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Оплётка</text>
+<path d="M490 316H541" stroke="#193449" stroke-width="2" fill="none" stroke-dasharray="none"/>
+<text x="571" y="323" text-anchor="start" font-size="22" font-weight="400" fill="#193449">Гайка</text>
+</svg>

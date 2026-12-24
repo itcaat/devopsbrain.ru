@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="427" viewBox="0 0 720 427" role="img" aria-labelledby="name desc">
+<title id="name">Пара подводок к учебному смесителю</title><desc id="desc">Одинаковая резьба на длинном и коротком ниппеле, но участки для захвата находятся на разной высоте.</desc>
+<defs>
+<pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse"><rect width="9" height="9" fill="#fffaf0"/><path d="M0 9L9 0" stroke="#193449" stroke-width="1"/></pattern>
+<pattern id="braid" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="13" height="13" fill="#fffaf0"/><path d="M0 13L13 0M0 0L13 13" stroke="#193449" stroke-width="1.25"/></pattern>
+</defs>
+<rect width="720" height="427" fill="#fffaf0"/>
+<g fill="none" stroke="#193449" stroke-linejoin="round" stroke-linecap="round" stroke-width="3">
+<text x="102" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">Гайка 1/2″</text>
+<text x="355" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="400" stroke="none" fill="#193449">Оплётка</text>
+<text x="594" y="40" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">Резьба М10×1</text>
+<g transform="translate(0 125) rotate(0)">
+<rect x="116" y="-17" width="376" height="34" rx="2" fill="url(#braid)" stroke="#193449" stroke-width="3"/>
+<rect x="54" y="-37" width="74" height="74" rx="4" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M54 -23H128M54 23H128M62 -35V-23M62 23V35" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="132" y="-21" width="56" height="42" rx="5" fill="#e1e9e9" stroke="#193449" stroke-width="3"/>
+<path d="M141 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M152 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M168 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M179 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="474" y="-21" width="56" height="42" rx="5" fill="#e1e9e9" stroke="#193449" stroke-width="3"/>
+<path d="M483 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M494 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M510 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M521 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="532" y="-23" width="34" height="46" rx="1" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M532 -15H566M532 15H566" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="566" y="-14" width="55" height="28" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<rect x="612" y="-17" width="9" height="34" rx="2" fill="#b54b1b" stroke="#193449" stroke-width="3"/>
+<rect x="621" y="-14" width="19" height="28" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M621 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M625 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M629 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M633 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M637 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M532 31V73M640 25V73M532 62H640" fill="none" stroke="#b54b1b" stroke-width="2" />
+<path d="M532 62l10 -5V67ZM640 62l-10 -5V67Z" fill="#b54b1b" stroke="#b54b1b" stroke-width="1" />
+<text x="586.0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#b54b1b">18 мм</text>
+<text x="55" y="74" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">VTf.003</text>
+</g>
+<g transform="translate(0 318) rotate(0)">
+<rect x="116" y="-17" width="274" height="34" rx="2" fill="url(#braid)" stroke="#193449" stroke-width="3"/>
+<rect x="54" y="-37" width="74" height="74" rx="4" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M54 -23H128M54 23H128M62 -35V-23M62 23V35" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="132" y="-21" width="56" height="42" rx="5" fill="#e1e9e9" stroke="#193449" stroke-width="3"/>
+<path d="M141 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M152 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M168 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M179 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="372" y="-21" width="56" height="42" rx="5" fill="#e1e9e9" stroke="#193449" stroke-width="3"/>
+<path d="M381 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M392 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M408 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<path d="M419 -20V20" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="430" y="-23" width="34" height="46" rx="1" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M430 -15H464M430 15H464" fill="none" stroke="#193449" stroke-width="2" />
+<rect x="464" y="-14" width="157" height="28" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<rect x="612" y="-17" width="9" height="34" rx="2" fill="#b54b1b" stroke="#193449" stroke-width="3"/>
+<rect x="621" y="-14" width="19" height="28" rx="0" fill="#fffaf0" stroke="#193449" stroke-width="3"/>
+<path d="M621 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M625 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M629 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M633 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M637 -14l3 28" fill="none" stroke="#193449" stroke-width="1.5" />
+<path d="M430 31V73M640 25V73M430 62H640" fill="none" stroke="#b54b1b" stroke-width="2" />
+<path d="M430 62l10 -5V67ZM640 62l-10 -5V67Z" fill="#b54b1b" stroke="#b54b1b" stroke-width="1" />
+<text x="535.0" y="96" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" stroke="none" fill="#b54b1b">35 мм</text>
+<text x="55" y="74" text-anchor="start" font-family="Arial, sans-serif" font-size="24" font-weight="700" stroke="none" fill="#193449">VTf.004</text>
+</g>
+<path d="M640 63V94M640 209V281" fill="none" stroke="#193449" stroke-width="1.5" stroke-dasharray="4 5"/>
+</g></svg>

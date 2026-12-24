@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="267" viewBox="0 0 720 267" font-family="Arial, sans-serif">
+<title>Два независимых расчёта при НПД в учебном примере</title>
+<rect width="720" height="267" fill="#fffaf0"/>
+<text x="96" y="60" text-anchor="middle" font-size="30" font-weight="700" fill="#193449">Тамара</text>
+<path d="M163 50h121" stroke="#b54b1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M269 40l16 10 -16 10" stroke="#b54b1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<text x="222" y="30" text-anchor="middle" font-size="24" font-weight="700" fill="#b54b1b">3 000 ₽</text>
+<text x="360" y="60" text-anchor="middle" font-size="30" font-weight="700" fill="#193449">Павел</text>
+<path d="M427 50h121" stroke="#b54b1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<path d="M533 40l16 10 -16 10" stroke="#b54b1b" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<text x="486" y="30" text-anchor="middle" font-size="24" font-weight="700" fill="#b54b1b">800 ₽</text>
+<path d="M360 77V130m-9 -14l9 15 9 -15" stroke="#193449" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<text x="360" y="167" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">Чек на 3 000 ₽</text>
+<text x="360" y="204" text-anchor="middle" font-size="24" font-weight="700" fill="#193449">Налог 120 ₽</text>
+<text x="360" y="240" text-anchor="middle" font-size="21" font-weight="400" fill="#193449">Вычет исчерпан</text>
+<text x="624" y="60" text-anchor="middle" font-size="30" font-weight="700" fill="#193449">Саша</text>
+<path d="M624 77V130m-9 -14l9 15 9 -15" stroke="#193449" stroke-width="3" fill="none" stroke-dasharray="none"/>
+<text x="624" y="167" text-anchor="middle" font-size="23" font-weight="400" fill="#193449">Чек на 800 ₽</text>
+<text x="624" y="204" text-anchor="middle" font-size="24" font-weight="700" fill="#193449">Налог 24 ₽</text>
+<text x="624" y="240" text-anchor="middle" font-size="21" font-weight="400" fill="#193449">Есть вычет</text>
+<text x="22" y="164" text-anchor="start" font-size="24" font-weight="400" fill="#193449">Каждый</text>
+<text x="22" y="195" text-anchor="start" font-size="24" font-weight="400" fill="#193449">учитывает</text>
+<text x="22" y="226" text-anchor="start" font-size="24" font-weight="400" fill="#193449">свой доход</text>
+</svg>
